@@ -1,0 +1,479 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: zh_CN\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Primary color"
+msgstr "主色"
+
+msgid "Main buttons and highlights."
+msgstr "主要按钮和高亮。"
+
+msgid "Text on primary"
+msgstr "主色上的文字"
+
+msgid "Text and icons on primary buttons."
+msgstr "主要按钮上的文字和图标。"
+
+msgid "Accent color"
+msgstr "强调色"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "徽章、爱心、进度和小型高亮。"
+
+msgid "Text color"
+msgstr "文字颜色"
+
+msgid "Secondary text"
+msgstr "次要文字"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Panels, drawers and popups."
+msgstr "面板、抽屉和弹窗。"
+
+msgid "Borders and dividers"
+msgstr "边框和分隔线"
+
+msgid "Font"
+msgstr "字体"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr "“跟随主题”使用主题字体，让插件融为一体。"
+
+msgid "Inherit from theme"
+msgstr "跟随主题"
+
+msgid "System UI"
+msgstr "系统界面字体"
+
+msgid "Serif"
+msgstr "衬线体"
+
+msgid "Rounded"
+msgstr "圆体"
+
+msgid "Custom font stack"
+msgstr "自定义字体栈"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr "例如：\"Heebo\", Arial, sans-serif。字体必须已由主题加载。"
+
+msgid "Base text size"
+msgstr "基础文字大小"
+
+msgid "Empty follows the theme."
+msgstr "留空则跟随主题。"
+
+msgid "Title size"
+msgstr "标题大小"
+
+msgid "Empty uses the default."
+msgstr "留空则使用默认值。"
+
+msgid "Corner radius"
+msgstr "圆角半径"
+
+msgid "Shadow"
+msgstr "阴影"
+
+msgid "Default"
+msgstr "默认"
+
+msgid "None"
+msgstr "无"
+
+msgid "Soft"
+msgstr "柔和"
+
+msgid "Medium"
+msgstr "中等"
+
+msgid "Strong"
+msgstr "强烈"
+
+msgid "Spacing"
+msgstr "间距"
+
+msgid "Compact"
+msgstr "紧凑"
+
+msgid "Normal"
+msgstr "正常"
+
+msgid "Roomy"
+msgstr "宽松"
+
+msgid "Minimal"
+msgstr "极简"
+
+msgid "Black and white, square corners, flat."
+msgstr "黑白、直角、扁平。"
+
+msgid "Luxe"
+msgstr "奢华"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "暖象牙色、金色点缀、衬线字体。"
+
+msgid "Bold"
+msgstr "粗体"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "浓烈色彩、大按钮、清晰阴影。"
+
+msgid "Pastel tones, round corners, airy."
+msgstr "粉彩色调、圆角、通透。"
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "请保留 %s 或 %d 占位符：它会被替换为实际数值。"
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "抱歉，您无权执行此操作。"
+
+msgid "Home page"
+msgstr "首页"
+
+msgid "Shop page"
+msgstr "商店页面"
+
+msgid "Product pages"
+msgstr "产品页面"
+
+msgid "Product categories and tags"
+msgstr "产品分类和标签"
+
+msgid "Cart"
+msgstr "购物车"
+
+msgid "My account"
+msgstr "我的账户"
+
+msgid "Other pages"
+msgstr "其他页面"
+
+msgid "Blog posts and archives"
+msgstr "博客文章和归档"
+
+msgid "Search results"
+msgstr "搜索结果"
+
+msgid "%s: Design & Texts"
+msgstr "%s：设计与文案"
+
+msgid "Design"
+msgstr "设计"
+
+msgid "Unsaved changes"
+msgstr "未保存的更改"
+
+msgid "All changes saved"
+msgstr "所有更改已保存"
+
+msgid "Template applied. Save to keep it."
+msgstr "已应用模板。保存后才会保留。"
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr "将此插件的所有设计设置和文案重置为默认值？此操作无法撤销。"
+
+msgid "Updating preview…"
+msgstr "正在更新预览…"
+
+msgid "customized"
+msgstr "已自定义"
+
+msgid "No texts match your search."
+msgstr "没有与搜索匹配的文案。"
+
+msgid "You have unsaved changes."
+msgstr "您有未保存的更改。"
+
+msgid "Clear %s"
+msgstr "清除 %s"
+
+msgid "Auto"
+msgstr "自动"
+
+msgid "Templates"
+msgstr "模板"
+
+msgid "Colors & type"
+msgstr "颜色与字体"
+
+msgid "Position"
+msgstr "位置"
+
+msgid "Display rules"
+msgstr "显示规则"
+
+msgid "Texts"
+msgstr "文本"
+
+msgid "Import & export"
+msgstr "导入与导出"
+
+msgid "Design and texts saved."
+msgstr "设计和文案已保存。"
+
+msgid "Everything is back to the defaults."
+msgstr "一切已恢复默认。"
+
+msgid "Settings imported."
+msgstr "设置已导入。"
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr "该文件不是此插件的有效导出文件。未做任何更改。"
+
+msgid "Design & Texts"
+msgstr "设计与文字"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr "可适配任何主题。更改会实时显示在预览中，只有保存后才会公开。"
+
+msgid "Other settings"
+msgstr "其他设置"
+
+msgid "Design sections"
+msgstr "设计分区"
+
+msgid "Start from a template"
+msgstr "从模板开始"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr "模板一键设置颜色、字体、圆角、阴影和间距。之后可在“颜色与字体”中微调。保存前不会公开任何内容。"
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr "提示：使用“跟随主题”字体并留空颜色，插件会自动跟随您的主题。"
+
+msgid "Colors"
+msgstr "颜色"
+
+msgid "Typography"
+msgstr "排版"
+
+msgid "Shape and depth"
+msgstr "形状与层次"
+
+msgid "Side offset"
+msgstr "侧边距离"
+
+msgid "Distance from the screen edge."
+msgstr "与屏幕边缘的距离。"
+
+msgid "Vertical offset"
+msgstr "垂直距离"
+
+msgid "Distance from the top or bottom edge."
+msgstr "与顶部或底部边缘的距离。"
+
+msgid "Stacking order (z-index)"
+msgstr "层叠顺序（z-index）"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr "如果主题页头或聊天组件遮住了此元素，请调高。留空则使用默认值。"
+
+msgid "Pages"
+msgstr "页面"
+
+msgid "Show on"
+msgstr "显示于"
+
+msgid "Every page"
+msgstr "所有页面"
+
+msgid "Only these"
+msgstr "仅这些"
+
+msgid "All except these"
+msgstr "除这些外的全部"
+
+msgid "Page types"
+msgstr "页面类型"
+
+msgid "Specific page, post or product IDs"
+msgstr "指定页面、文章或产品 ID"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "用逗号分隔，例如 12, 48。"
+
+msgid "Product categories"
+msgstr "产品分类"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr "适用于产品页和分类页。全部不勾选则适用于所有分类。"
+
+msgid "Ticked categories are"
+msgstr "勾选的分类为"
+
+msgid "The only ones shown"
+msgstr "唯一显示的分类"
+
+msgid "Hidden"
+msgstr "隐藏"
+
+msgid "Visitors and devices"
+msgstr "访客和设备"
+
+msgid "Show to"
+msgstr "显示给"
+
+msgid "Everyone"
+msgstr "所有人"
+
+msgid "Logged-in customers"
+msgstr "已登录客户"
+
+msgid "Guests"
+msgstr "访客"
+
+msgid "Devices"
+msgstr "设备"
+
+msgid "Desktop"
+msgstr "桌面"
+
+msgid "Tablet"
+msgstr "平板"
+
+msgid "Mobile"
+msgstr "移动端"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr "设备规则基于屏幕宽度，因此在页面缓存下也能正常工作。"
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr "预览始终显示插件，方便您继续设计。规则在保存后对访客生效。"
+
+msgid "Search texts"
+msgstr "搜索文案"
+
+msgid "Search texts…"
+msgstr "搜索文案…"
+
+msgid "Only changed"
+msgstr "仅已更改"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr "顾客看到的每一个词。留空则使用默认值，默认值跟随网站语言。"
+
+msgid "General"
+msgstr "常规"
+
+msgid "Export"
+msgstr "导出"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr "将已保存的设计、位置、规则和文案下载为 JSON 文件，以复制到其他网站。"
+
+msgid "Download JSON"
+msgstr "下载 JSON"
+
+msgid "Import"
+msgstr "导入"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr "选择导出的文件或粘贴其内容。只会更改文件中包含的内容。"
+
+msgid "JSON file"
+msgstr "JSON 文件"
+
+msgid "Or paste JSON"
+msgstr "或粘贴 JSON"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr "将此页面上的所有设计设置、位置、规则和文案恢复为默认值。插件的其他设置不受影响。"
+
+msgid "Reset to defaults"
+msgstr "恢复默认"
+
+msgid "Save changes"
+msgstr "保存更改"
+
+msgid "Live preview"
+msgstr "实时预览"
+
+msgid "Preview page"
+msgstr "预览页面"
+
+msgid "Preview width"
+msgstr "预览宽度"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Live preview of your store"
+msgstr "商店实时预览"
+
+msgid "Layout"
+msgstr "布局"
+
+msgid "Layout template"
+msgstr "布局模板"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr "每种布局都会改变页面上各部分的排列方式，而不仅是颜色。选择一种并查看预览；只有保存后才会公开。"
+
+msgid "Color and type presets"
+msgstr "颜色和字体预设"
+
+msgid "A product page"
+msgstr "商品页面"
+
+msgid "(one)"
+msgstr "（一个）"
+
+msgid "(several)"
+msgstr "（多个）"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Analytics"
+msgstr "分析"
+
+msgid "Insights"
+msgstr "洞察"
+
+msgid "Pro features"
+msgstr "Pro 功能"
+
+msgid "Widgets & placement"
+msgstr "小工具与位置"

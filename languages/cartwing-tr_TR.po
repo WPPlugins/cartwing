@@ -1,0 +1,512 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: tr_TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Primary color"
+msgstr "Ana renk"
+
+msgid "Main buttons and highlights."
+msgstr "Ana düğmeler ve vurgular."
+
+msgid "Text on primary"
+msgstr "Ana renk üzerindeki metin"
+
+msgid "Text and icons on primary buttons."
+msgstr "Ana düğmelerdeki metin ve simgeler."
+
+msgid "Accent color"
+msgstr "Vurgu rengi"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "Rozetler, kalpler, ilerleme ve küçük vurgular."
+
+msgid "Text color"
+msgstr "Metin rengi"
+
+msgid "Secondary text"
+msgstr "İkincil metin"
+
+msgid "Background"
+msgstr "Arka plan"
+
+msgid "Panels, drawers and popups."
+msgstr "Paneller, çekmeceler ve açılır pencereler."
+
+msgid "Borders and dividers"
+msgstr "Kenarlıklar ve ayırıcılar"
+
+msgid "Font"
+msgstr "Yazı tipi"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr ""
+"“Temadan al”, eklentinin uyum sağlaması için temanızın yazı tipini kullanır."
+
+msgid "Inherit from theme"
+msgstr "Temadan al"
+
+msgid "System UI"
+msgstr "Sistem arayüzü"
+
+msgid "Serif"
+msgstr "Tırnaklı"
+
+msgid "Rounded"
+msgstr "Yuvarlak"
+
+msgid "Custom font stack"
+msgstr "Özel yazı tipi yığını"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"Örneğin: \"Heebo\", Arial, sans-serif. Yazı tipi temanız tarafından zaten "
+"yüklenmiş olmalıdır."
+
+msgid "Base text size"
+msgstr "Temel metin boyutu"
+
+msgid "Empty follows the theme."
+msgstr "Boş bırakılırsa temayı izler."
+
+msgid "Title size"
+msgstr "Başlık boyutu"
+
+msgid "Empty uses the default."
+msgstr "Boş bırakılırsa varsayılan kullanılır."
+
+msgid "Corner radius"
+msgstr "Köşe yarıçapı"
+
+msgid "Shadow"
+msgstr "Gölge"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "Soft"
+msgstr "Yumuşak"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Strong"
+msgstr "Güçlü"
+
+msgid "Spacing"
+msgstr "Boşluk"
+
+msgid "Compact"
+msgstr "Sıkı"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Roomy"
+msgstr "Geniş"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Black and white, square corners, flat."
+msgstr "Siyah beyaz, köşeli, düz."
+
+msgid "Luxe"
+msgstr "Lüks"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "Sıcak fildişi, altın vurgu, tırnaklı yazı."
+
+msgid "Bold"
+msgstr "Kalın"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "Güçlü renk, büyük düğmeler, belirgin gölgeler."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "Pastel tonlar, yuvarlak köşeler, ferah."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "%s veya %d yer tutucusunu koruyun: bir değerle değiştirilir."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Üzgünüz, bunu yapma izniniz yok."
+
+msgid "Home page"
+msgstr "Ana sayfa"
+
+msgid "Shop page"
+msgstr "Mağaza sayfası"
+
+msgid "Product pages"
+msgstr "Ürün sayfaları"
+
+msgid "Product categories and tags"
+msgstr "Ürün kategorileri ve etiketleri"
+
+msgid "Cart"
+msgstr "Sepet"
+
+msgid "My account"
+msgstr "Hesabım"
+
+msgid "Other pages"
+msgstr "Diğer sayfalar"
+
+msgid "Blog posts and archives"
+msgstr "Blog yazıları ve arşivler"
+
+msgid "Search results"
+msgstr "Arama sonuçları"
+
+msgid "%s: Design & Texts"
+msgstr "%s: Tasarım ve metinler"
+
+msgid "Design"
+msgstr "Tasarım"
+
+msgid "Unsaved changes"
+msgstr "Kaydedilmemiş değişiklikler"
+
+msgid "All changes saved"
+msgstr "Tüm değişiklikler kaydedildi"
+
+msgid "Template applied. Save to keep it."
+msgstr "Şablon uygulandı. Korumak için kaydedin."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"Bu eklentinin tüm tasarım ayarları ve metinleri varsayılana sıfırlansın mı? "
+"Bu işlem geri alınamaz."
+
+msgid "Updating preview…"
+msgstr "Önizleme güncelleniyor…"
+
+msgid "customized"
+msgstr "özelleştirildi"
+
+msgid "No texts match your search."
+msgstr "Aramanızla eşleşen metin yok."
+
+msgid "You have unsaved changes."
+msgstr "Kaydedilmemiş değişiklikleriniz var."
+
+msgid "Clear %s"
+msgstr "%s temizle"
+
+msgid "Auto"
+msgstr "Otomatik"
+
+msgid "Templates"
+msgstr "Şablonlar"
+
+msgid "Colors & type"
+msgstr "Renkler ve yazı"
+
+msgid "Position"
+msgstr "Konum"
+
+msgid "Display rules"
+msgstr "Gösterim kuralları"
+
+msgid "Texts"
+msgstr "Metinler"
+
+msgid "Import & export"
+msgstr "İçe ve dışa aktarma"
+
+msgid "Design and texts saved."
+msgstr "Tasarım ve metinler kaydedildi."
+
+msgid "Everything is back to the defaults."
+msgstr "Her şey varsayılana döndü."
+
+msgid "Settings imported."
+msgstr "Ayarlar içe aktarıldı."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr ""
+"Bu dosya bu eklenti için geçerli bir dışa aktarma değil. Hiçbir şey "
+"değiştirilmedi."
+
+msgid "Design & Texts"
+msgstr "Tasarım ve Metinler"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr ""
+"Her temaya uydurun. Değişiklikler önizlemede canlı görünür ve yalnızca "
+"kaydettiğinizde yayına girer."
+
+msgid "Other settings"
+msgstr "Diğer ayarlar"
+
+msgid "Design sections"
+msgstr "Tasarım bölümleri"
+
+msgid "Start from a template"
+msgstr "Bir şablonla başlayın"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"Bir şablon renkleri, yazı tipini, köşeleri, gölgeyi ve boşlukları tek tıkla "
+"ayarlar. Ardından “Renkler ve yazı” bölümünde ince ayar yapın. Kaydedene "
+"kadar hiçbir şey yayında değildir."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"İpucu: “Temadan al” yazı tipleri ve boş renkler eklentinin temanızı otomatik"
+" izlemesini sağlar."
+
+msgid "Colors"
+msgstr "Renkler"
+
+msgid "Typography"
+msgstr "Tipografi"
+
+msgid "Shape and depth"
+msgstr "Şekil ve derinlik"
+
+msgid "Side offset"
+msgstr "Yan boşluk"
+
+msgid "Distance from the screen edge."
+msgstr "Ekran kenarına uzaklık."
+
+msgid "Vertical offset"
+msgstr "Dikey boşluk"
+
+msgid "Distance from the top or bottom edge."
+msgstr "Üst veya alt kenara uzaklık."
+
+msgid "Stacking order (z-index)"
+msgstr "Katman sırası (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"Tema başlığı veya bir sohbet aracı bu öğeyi kapatıyorsa artırın. Boş "
+"bırakılırsa varsayılan kullanılır."
+
+msgid "Pages"
+msgstr "Sayfalar"
+
+msgid "Show on"
+msgstr "Şurada göster"
+
+msgid "Every page"
+msgstr "Her sayfa"
+
+msgid "Only these"
+msgstr "Yalnızca bunlar"
+
+msgid "All except these"
+msgstr "Bunlar hariç tümü"
+
+msgid "Page types"
+msgstr "Sayfa türleri"
+
+msgid "Specific page, post or product IDs"
+msgstr "Belirli sayfa, yazı veya ürün kimlikleri"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "Virgülle ayrılmış, örneğin 12, 48."
+
+msgid "Product categories"
+msgstr "Ürün kategorileri"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"Ürün sayfalarında ve kategori sayfalarında geçerlidir. Tüm kategoriler için "
+"hepsini işaretsiz bırakın."
+
+msgid "Ticked categories are"
+msgstr "İşaretli kategoriler"
+
+msgid "The only ones shown"
+msgstr "Yalnızca gösterilenlerdir"
+
+msgid "Hidden"
+msgstr "Gizli"
+
+msgid "Visitors and devices"
+msgstr "Ziyaretçiler ve cihazlar"
+
+msgid "Show to"
+msgstr "Şunlara göster"
+
+msgid "Everyone"
+msgstr "Herkes"
+
+msgid "Logged-in customers"
+msgstr "Giriş yapmış müşteriler"
+
+msgid "Guests"
+msgstr "Misafirler"
+
+msgid "Devices"
+msgstr "Cihazlar"
+
+msgid "Desktop"
+msgstr "Masaüstü"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr ""
+"Cihaz kuralları ekran genişliğini kullanır, bu yüzden sayfa önbelleğiyle de "
+"çalışır."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"Önizleme, tasarıma devam edebilmeniz için eklentiyi her zaman gösterir. "
+"Kurallar kaydettikten sonra ziyaretçilere uygulanır."
+
+msgid "Search texts"
+msgstr "Metinlerde ara"
+
+msgid "Search texts…"
+msgstr "Metinlerde ara…"
+
+msgid "Only changed"
+msgstr "Yalnızca değişenler"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"Müşterilerin gördüğü her kelime. Sitenizin dilini izleyen varsayılanı "
+"kullanmak için alanı boş bırakın."
+
+msgid "General"
+msgstr "Genel"
+
+msgid "Export"
+msgstr "Dışa aktar"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr ""
+"Kaydedilmiş tasarımı, konumları, kuralları ve metinleri başka bir siteye "
+"kopyalamak için JSON dosyası olarak indirin."
+
+msgid "Download JSON"
+msgstr "JSON indir"
+
+msgid "Import"
+msgstr "İçe aktar"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr ""
+"Dışa aktarılmış bir dosya seçin veya içeriğini yapıştırın. Yalnızca dosyanın"
+" içerdikleri değişir."
+
+msgid "JSON file"
+msgstr "JSON dosyası"
+
+msgid "Or paste JSON"
+msgstr "Veya JSON yapıştırın"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"Bu sayfadaki tüm tasarım ayarlarını, konumları, kuralları ve metinleri "
+"varsayılana döndürür. Diğer eklenti ayarlarına dokunulmaz."
+
+msgid "Reset to defaults"
+msgstr "Varsayılana sıfırla"
+
+msgid "Save changes"
+msgstr "Değişiklikleri kaydet"
+
+msgid "Live preview"
+msgstr "Canlı önizleme"
+
+msgid "Preview page"
+msgstr "Önizleme sayfası"
+
+msgid "Preview width"
+msgstr "Önizleme genişliği"
+
+msgid "Refresh"
+msgstr "Yenile"
+
+msgid "Live preview of your store"
+msgstr "Mağazanızın canlı önizlemesi"
+
+msgid "Layout"
+msgstr "Düzen"
+
+msgid "Layout template"
+msgstr "Düzen şablonu"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"Her düzen yalnızca renkleri değil, sayfadaki parçaların yerleşimini de "
+"değiştirir. Birini seçip önizlemeyi izleyin; yalnızca kaydettiğinizde yayına"
+" girer."
+
+msgid "Color and type presets"
+msgstr "Renk ve yazı ön ayarları"
+
+msgid "A product page"
+msgstr "Bir ürün sayfası"
+
+msgid "(one)"
+msgstr "(bir)"
+
+msgid "(several)"
+msgstr "(birkaç)"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Analytics"
+msgstr "Analiz"
+
+msgid "Insights"
+msgstr "İçgörüler"
+
+msgid "Pro features"
+msgstr "Pro özellikleri"
+
+msgid "Widgets & placement"
+msgstr "Bileşenler ve yerleşim"

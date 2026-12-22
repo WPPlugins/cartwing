@@ -1,0 +1,480 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: ja\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Primary color"
+msgstr "メインカラー"
+
+msgid "Main buttons and highlights."
+msgstr "メインボタンとハイライト。"
+
+msgid "Text on primary"
+msgstr "メインカラー上の文字"
+
+msgid "Text and icons on primary buttons."
+msgstr "メインボタン上の文字とアイコン。"
+
+msgid "Accent color"
+msgstr "アクセントカラー"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "バッジ、ハート、進捗表示、小さなハイライト。"
+
+msgid "Text color"
+msgstr "文字色"
+
+msgid "Secondary text"
+msgstr "補助テキスト"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Panels, drawers and popups."
+msgstr "パネル、ドロワー、ポップアップ。"
+
+msgid "Borders and dividers"
+msgstr "枠線と区切り線"
+
+msgid "Font"
+msgstr "フォント"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr "「テーマに合わせる」はテーマのフォントを使うので、プラグインが自然になじみます。"
+
+msgid "Inherit from theme"
+msgstr "テーマに合わせる"
+
+msgid "System UI"
+msgstr "システムUI"
+
+msgid "Serif"
+msgstr "セリフ"
+
+msgid "Rounded"
+msgstr "丸ゴシック"
+
+msgid "Custom font stack"
+msgstr "カスタムフォント指定"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr "例: \"Heebo\", Arial, sans-serif。フォントはテーマ側で読み込まれている必要があります。"
+
+msgid "Base text size"
+msgstr "基本の文字サイズ"
+
+msgid "Empty follows the theme."
+msgstr "空欄ならテーマに従います。"
+
+msgid "Title size"
+msgstr "見出しサイズ"
+
+msgid "Empty uses the default."
+msgstr "空欄ならデフォルトを使用します。"
+
+msgid "Corner radius"
+msgstr "角の丸み"
+
+msgid "Shadow"
+msgstr "影"
+
+msgid "Default"
+msgstr "デフォルト"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Soft"
+msgstr "ソフト"
+
+msgid "Medium"
+msgstr "標準"
+
+msgid "Strong"
+msgstr "強め"
+
+msgid "Spacing"
+msgstr "余白"
+
+msgid "Compact"
+msgstr "コンパクト"
+
+msgid "Normal"
+msgstr "標準"
+
+msgid "Roomy"
+msgstr "ゆったり"
+
+msgid "Minimal"
+msgstr "ミニマル"
+
+msgid "Black and white, square corners, flat."
+msgstr "白黒、角ばった形、フラット。"
+
+msgid "Luxe"
+msgstr "ラグジュアリー"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "温かみのあるアイボリー、ゴールドのアクセント、セリフ書体。"
+
+msgid "Bold"
+msgstr "太字"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "鮮やかな色、大きなボタン、はっきりした影。"
+
+msgid "Pastel tones, round corners, airy."
+msgstr "パステルカラー、丸い角、軽やかな印象。"
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "%s または %d のプレースホルダーは残してください。値に置き換わります。"
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "申し訳ありませんが、この操作は許可されていません。"
+
+msgid "Home page"
+msgstr "トップページ"
+
+msgid "Shop page"
+msgstr "ショップページ"
+
+msgid "Product pages"
+msgstr "商品ページ"
+
+msgid "Product categories and tags"
+msgstr "商品カテゴリーとタグ"
+
+msgid "Cart"
+msgstr "カート"
+
+msgid "My account"
+msgstr "マイアカウント"
+
+msgid "Other pages"
+msgstr "その他のページ"
+
+msgid "Blog posts and archives"
+msgstr "ブログ記事とアーカイブ"
+
+msgid "Search results"
+msgstr "検索結果"
+
+msgid "%s: Design & Texts"
+msgstr "%s: デザインとテキスト"
+
+msgid "Design"
+msgstr "デザイン"
+
+msgid "Unsaved changes"
+msgstr "未保存の変更"
+
+msgid "All changes saved"
+msgstr "すべての変更を保存しました"
+
+msgid "Template applied. Save to keep it."
+msgstr "テンプレートを適用しました。保持するには保存してください。"
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr "このプラグインのデザイン設定とテキストをすべて初期値に戻しますか?元に戻せません。"
+
+msgid "Updating preview…"
+msgstr "プレビューを更新中…"
+
+msgid "customized"
+msgstr "カスタマイズ済み"
+
+msgid "No texts match your search."
+msgstr "検索に一致するテキストはありません。"
+
+msgid "You have unsaved changes."
+msgstr "保存されていない変更があります。"
+
+msgid "Clear %s"
+msgstr "%s をクリア"
+
+msgid "Auto"
+msgstr "自動"
+
+msgid "Templates"
+msgstr "テンプレート"
+
+msgid "Colors & type"
+msgstr "色と書体"
+
+msgid "Position"
+msgstr "位置"
+
+msgid "Display rules"
+msgstr "表示ルール"
+
+msgid "Texts"
+msgstr "テキスト"
+
+msgid "Import & export"
+msgstr "インポートとエクスポート"
+
+msgid "Design and texts saved."
+msgstr "デザインとテキストを保存しました。"
+
+msgid "Everything is back to the defaults."
+msgstr "すべて初期値に戻しました。"
+
+msgid "Settings imported."
+msgstr "設定をインポートしました。"
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr "このファイルはこのプラグインの有効なエクスポートではありません。何も変更されていません。"
+
+msgid "Design & Texts"
+msgstr "デザインとテキスト"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr "どんなテーマにも合わせられます。変更はプレビューにすぐ反映され、保存したときだけ公開されます。"
+
+msgid "Other settings"
+msgstr "その他の設定"
+
+msgid "Design sections"
+msgstr "デザインセクション"
+
+msgid "Start from a template"
+msgstr "テンプレートから始める"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"テンプレートは色、フォント、角、影、余白をワンクリックで設定します。その後「色と書体」で微調整してください。保存するまで何も公開されません。"
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr "ヒント: 「テーマに合わせる」フォントと空欄の色を使うと、プラグインが自動でテーマに追従します。"
+
+msgid "Colors"
+msgstr "色"
+
+msgid "Typography"
+msgstr "タイポグラフィ"
+
+msgid "Shape and depth"
+msgstr "形と奥行き"
+
+msgid "Side offset"
+msgstr "横の余白"
+
+msgid "Distance from the screen edge."
+msgstr "画面端からの距離。"
+
+msgid "Vertical offset"
+msgstr "縦の余白"
+
+msgid "Distance from the top or bottom edge."
+msgstr "上端または下端からの距離。"
+
+msgid "Stacking order (z-index)"
+msgstr "重なり順 (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr "テーマのヘッダーやチャットウィジェットがこの要素を覆う場合は値を上げてください。空欄ならデフォルトを使用します。"
+
+msgid "Pages"
+msgstr "ページ"
+
+msgid "Show on"
+msgstr "表示する場所"
+
+msgid "Every page"
+msgstr "すべてのページ"
+
+msgid "Only these"
+msgstr "これらのみ"
+
+msgid "All except these"
+msgstr "これら以外すべて"
+
+msgid "Page types"
+msgstr "ページの種類"
+
+msgid "Specific page, post or product IDs"
+msgstr "特定のページ、投稿、商品のID"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "カンマ区切り。例: 12, 48。"
+
+msgid "Product categories"
+msgstr "商品カテゴリー"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr "商品ページとカテゴリーページに適用されます。すべてのカテゴリーで表示するにはすべて未選択のままにしてください。"
+
+msgid "Ticked categories are"
+msgstr "チェックしたカテゴリーは"
+
+msgid "The only ones shown"
+msgstr "これらだけに表示"
+
+msgid "Hidden"
+msgstr "非表示"
+
+msgid "Visitors and devices"
+msgstr "訪問者とデバイス"
+
+msgid "Show to"
+msgstr "表示対象"
+
+msgid "Everyone"
+msgstr "全員"
+
+msgid "Logged-in customers"
+msgstr "ログイン中のお客様"
+
+msgid "Guests"
+msgstr "ゲスト"
+
+msgid "Devices"
+msgstr "デバイス"
+
+msgid "Desktop"
+msgstr "デスクトップ"
+
+msgid "Tablet"
+msgstr "タブレット"
+
+msgid "Mobile"
+msgstr "モバイル"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr "デバイスのルールは画面幅で判定するため、ページキャッシュがあっても機能します。"
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr "デザインを続けられるよう、プレビューには常にプラグインが表示されます。ルールは保存後に訪問者へ適用されます。"
+
+msgid "Search texts"
+msgstr "テキストを検索"
+
+msgid "Search texts…"
+msgstr "テキストを検索…"
+
+msgid "Only changed"
+msgstr "変更済みのみ"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr "お客様が目にするすべての言葉。空欄にするとサイトの言語に合わせたデフォルトが使われます。"
+
+msgid "General"
+msgstr "一般"
+
+msgid "Export"
+msgstr "エクスポート"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr "保存したデザイン、位置、ルール、テキストをJSONファイルとしてダウンロードし、別のサイトにコピーできます。"
+
+msgid "Download JSON"
+msgstr "JSONをダウンロード"
+
+msgid "Import"
+msgstr "インポート"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr "エクスポートしたファイルを選ぶか、内容を貼り付けてください。ファイルに含まれる項目だけが変更されます。"
+
+msgid "JSON file"
+msgstr "JSONファイル"
+
+msgid "Or paste JSON"
+msgstr "またはJSONを貼り付け"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr "このページのデザイン設定、位置、ルール、テキストをすべて初期値に戻します。プラグインの他の設定は変わりません。"
+
+msgid "Reset to defaults"
+msgstr "初期値に戻す"
+
+msgid "Save changes"
+msgstr "変更を保存"
+
+msgid "Live preview"
+msgstr "ライブプレビュー"
+
+msgid "Preview page"
+msgstr "プレビューページ"
+
+msgid "Preview width"
+msgstr "プレビュー幅"
+
+msgid "Refresh"
+msgstr "更新"
+
+msgid "Live preview of your store"
+msgstr "ストアのライブプレビュー"
+
+msgid "Layout"
+msgstr "レイアウト"
+
+msgid "Layout template"
+msgstr "レイアウトテンプレート"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr "レイアウトごとに色だけでなくページ上の配置も変わります。ひとつ選んでプレビューを確認してください。保存したときだけ公開されます。"
+
+msgid "Color and type presets"
+msgstr "色と書体のプリセット"
+
+msgid "A product page"
+msgstr "商品ページ"
+
+msgid "(one)"
+msgstr "(1つ)"
+
+msgid "(several)"
+msgstr "(複数)"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Analytics"
+msgstr "分析"
+
+msgid "Insights"
+msgstr "インサイト"
+
+msgid "Pro features"
+msgstr "Pro機能"
+
+msgid "Widgets & placement"
+msgstr "ウィジェットと配置"

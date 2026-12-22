@@ -1,0 +1,511 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: pl_PL\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Primary color"
+msgstr "Kolor główny"
+
+msgid "Main buttons and highlights."
+msgstr "Główne przyciski i wyróżnienia."
+
+msgid "Text on primary"
+msgstr "Tekst na kolorze głównym"
+
+msgid "Text and icons on primary buttons."
+msgstr "Tekst i ikony na głównych przyciskach."
+
+msgid "Accent color"
+msgstr "Kolor akcentu"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "Odznaki, serca, postęp i drobne wyróżnienia."
+
+msgid "Text color"
+msgstr "Kolor tekstu"
+
+msgid "Secondary text"
+msgstr "Tekst pomocniczy"
+
+msgid "Background"
+msgstr "Tło"
+
+msgid "Panels, drawers and popups."
+msgstr "Panele, szuflady i okna wyskakujące."
+
+msgid "Borders and dividers"
+msgstr "Obramowania i separatory"
+
+msgid "Font"
+msgstr "Czcionka"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr "„Dziedzicz z motywu” używa czcionki motywu, aby wtyczka się wtapiała."
+
+msgid "Inherit from theme"
+msgstr "Dziedzicz z motywu"
+
+msgid "System UI"
+msgstr "Interfejs systemowy"
+
+msgid "Serif"
+msgstr "Szeryfowa"
+
+msgid "Rounded"
+msgstr "Zaokrąglona"
+
+msgid "Custom font stack"
+msgstr "Własny zestaw czcionek"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"Na przykład: \"Heebo\", Arial, sans-serif. Czcionka musi być już wczytana "
+"przez motyw."
+
+msgid "Base text size"
+msgstr "Podstawowy rozmiar tekstu"
+
+msgid "Empty follows the theme."
+msgstr "Puste pole stosuje ustawienie motywu."
+
+msgid "Title size"
+msgstr "Rozmiar tytułu"
+
+msgid "Empty uses the default."
+msgstr "Puste pole stosuje wartość domyślną."
+
+msgid "Corner radius"
+msgstr "Promień narożników"
+
+msgid "Shadow"
+msgstr "Cień"
+
+msgid "Default"
+msgstr "Domyślny"
+
+msgid "None"
+msgstr "Brak"
+
+msgid "Soft"
+msgstr "Delikatny"
+
+msgid "Medium"
+msgstr "Średni"
+
+msgid "Strong"
+msgstr "Mocny"
+
+msgid "Spacing"
+msgstr "Odstępy"
+
+msgid "Compact"
+msgstr "Zwarte"
+
+msgid "Normal"
+msgstr "Normalne"
+
+msgid "Roomy"
+msgstr "Przestronne"
+
+msgid "Minimal"
+msgstr "Minimalny"
+
+msgid "Black and white, square corners, flat."
+msgstr "Czerń i biel, kwadratowe narożniki, płasko."
+
+msgid "Luxe"
+msgstr "Luksus"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "Ciepła kość słoniowa, złoty akcent, czcionka szeryfowa."
+
+msgid "Bold"
+msgstr "Pogrubiony"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "Mocny kolor, duże przyciski, wyraźne cienie."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "Pastelowe odcienie, zaokrąglone narożniki, lekkość."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "Zachowaj symbol %s lub %d: zostanie zastąpiony wartością."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Niestety nie masz uprawnień, aby to zrobić."
+
+msgid "Home page"
+msgstr "Strona główna"
+
+msgid "Shop page"
+msgstr "Strona sklepu"
+
+msgid "Product pages"
+msgstr "Strony produktów"
+
+msgid "Product categories and tags"
+msgstr "Kategorie i tagi produktów"
+
+msgid "Cart"
+msgstr "Koszyk"
+
+msgid "My account"
+msgstr "Moje konto"
+
+msgid "Other pages"
+msgstr "Inne strony"
+
+msgid "Blog posts and archives"
+msgstr "Wpisy na blogu i archiwa"
+
+msgid "Search results"
+msgstr "Wyniki wyszukiwania"
+
+msgid "%s: Design & Texts"
+msgstr "%s: Wygląd i teksty"
+
+msgid "Design"
+msgstr "Wygląd"
+
+msgid "Unsaved changes"
+msgstr "Niezapisane zmiany"
+
+msgid "All changes saved"
+msgstr "Wszystkie zmiany zapisane"
+
+msgid "Template applied. Save to keep it."
+msgstr "Szablon zastosowany. Zapisz, aby go zachować."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"Przywrócić wszystkie ustawienia wyglądu i teksty tej wtyczki do domyślnych? "
+"Tej operacji nie można cofnąć."
+
+msgid "Updating preview…"
+msgstr "Aktualizowanie podglądu…"
+
+msgid "customized"
+msgstr "zmienione"
+
+msgid "No texts match your search."
+msgstr "Żaden tekst nie pasuje do wyszukiwania."
+
+msgid "You have unsaved changes."
+msgstr "Masz niezapisane zmiany."
+
+msgid "Clear %s"
+msgstr "Wyczyść %s"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Templates"
+msgstr "Szablony"
+
+msgid "Colors & type"
+msgstr "Kolory i czcionki"
+
+msgid "Position"
+msgstr "Pozycja"
+
+msgid "Display rules"
+msgstr "Reguły wyświetlania"
+
+msgid "Texts"
+msgstr "Teksty"
+
+msgid "Import & export"
+msgstr "Import i eksport"
+
+msgid "Design and texts saved."
+msgstr "Wygląd i teksty zapisane."
+
+msgid "Everything is back to the defaults."
+msgstr "Wszystko wróciło do ustawień domyślnych."
+
+msgid "Settings imported."
+msgstr "Ustawienia zaimportowane."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr ""
+"Ten plik nie jest prawidłowym eksportem dla tej wtyczki. Niczego nie "
+"zmieniono."
+
+msgid "Design & Texts"
+msgstr "Wygląd i teksty"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr ""
+"Dopasuj do dowolnego motywu. Zmiany widać na żywo w podglądzie, a "
+"publikowane są dopiero po zapisaniu."
+
+msgid "Other settings"
+msgstr "Inne ustawienia"
+
+msgid "Design sections"
+msgstr "Sekcje wyglądu"
+
+msgid "Start from a template"
+msgstr "Zacznij od szablonu"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"Szablon ustawia kolory, czcionkę, narożniki, cień i odstępy jednym "
+"kliknięciem. Dopracuj potem w „Kolory i czcionki”. Nic nie jest publiczne, "
+"dopóki nie zapiszesz."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"Wskazówka: czcionki „Dziedzicz z motywu” i puste kolory sprawiają, że "
+"wtyczka automatycznie dopasowuje się do motywu."
+
+msgid "Colors"
+msgstr "Kolory"
+
+msgid "Typography"
+msgstr "Typografia"
+
+msgid "Shape and depth"
+msgstr "Kształt i głębia"
+
+msgid "Side offset"
+msgstr "Odstęp boczny"
+
+msgid "Distance from the screen edge."
+msgstr "Odległość od krawędzi ekranu."
+
+msgid "Vertical offset"
+msgstr "Odstęp pionowy"
+
+msgid "Distance from the top or bottom edge."
+msgstr "Odległość od górnej lub dolnej krawędzi."
+
+msgid "Stacking order (z-index)"
+msgstr "Kolejność nakładania (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"Zwiększ, jeśli nagłówek motywu lub widżet czatu zasłania ten element. Puste "
+"pole stosuje wartość domyślną."
+
+msgid "Pages"
+msgstr "Strony"
+
+msgid "Show on"
+msgstr "Pokazuj na"
+
+msgid "Every page"
+msgstr "Każdej stronie"
+
+msgid "Only these"
+msgstr "Tylko tych"
+
+msgid "All except these"
+msgstr "Wszystkich oprócz tych"
+
+msgid "Page types"
+msgstr "Typy stron"
+
+msgid "Specific page, post or product IDs"
+msgstr "Konkretne ID stron, wpisów lub produktów"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "Oddzielone przecinkami, na przykład 12, 48."
+
+msgid "Product categories"
+msgstr "Kategorie produktów"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"Dotyczy stron produktów i kategorii. Pozostaw wszystkie odznaczone dla "
+"każdej kategorii."
+
+msgid "Ticked categories are"
+msgstr "Zaznaczone kategorie są"
+
+msgid "The only ones shown"
+msgstr "Jedynymi wyświetlanymi"
+
+msgid "Hidden"
+msgstr "Ukryte"
+
+msgid "Visitors and devices"
+msgstr "Odwiedzający i urządzenia"
+
+msgid "Show to"
+msgstr "Pokazuj dla"
+
+msgid "Everyone"
+msgstr "Wszystkich"
+
+msgid "Logged-in customers"
+msgstr "Zalogowanych klientów"
+
+msgid "Guests"
+msgstr "Gości"
+
+msgid "Devices"
+msgstr "Urządzenia"
+
+msgid "Desktop"
+msgstr "Komputer"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Mobile"
+msgstr "Telefon"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr ""
+"Reguły urządzeń korzystają z szerokości ekranu, więc działają także z "
+"buforowaniem stron."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"Podgląd zawsze pokazuje wtyczkę, abyś mógł dalej projektować. Reguły "
+"obowiązują odwiedzających po zapisaniu."
+
+msgid "Search texts"
+msgstr "Szukaj tekstów"
+
+msgid "Search texts…"
+msgstr "Szukaj tekstów…"
+
+msgid "Only changed"
+msgstr "Tylko zmienione"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"Każde słowo, które widzą klienci. Pozostaw pole puste, aby użyć wartości "
+"domyślnej zgodnej z językiem witryny."
+
+msgid "General"
+msgstr "Ogólne"
+
+msgid "Export"
+msgstr "Eksportuj"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr ""
+"Pobierz zapisany wygląd, pozycje, reguły i teksty jako plik JSON, aby "
+"skopiować je do innej witryny."
+
+msgid "Download JSON"
+msgstr "Pobierz JSON"
+
+msgid "Import"
+msgstr "Importuj"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr ""
+"Wybierz wyeksportowany plik lub wklej jego zawartość. Zmienione zostanie "
+"tylko to, co zawiera plik."
+
+msgid "JSON file"
+msgstr "Plik JSON"
+
+msgid "Or paste JSON"
+msgstr "Lub wklej JSON"
+
+msgid "Reset"
+msgstr "Resetuj"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"Przywraca domyślne wartości wszystkich ustawień wyglądu, pozycji, reguł i "
+"tekstów na tej stronie. Inne ustawienia wtyczki pozostają bez zmian."
+
+msgid "Reset to defaults"
+msgstr "Przywróć domyślne"
+
+msgid "Save changes"
+msgstr "Zapisz zmiany"
+
+msgid "Live preview"
+msgstr "Podgląd na żywo"
+
+msgid "Preview page"
+msgstr "Strona podglądu"
+
+msgid "Preview width"
+msgstr "Szerokość podglądu"
+
+msgid "Refresh"
+msgstr "Odśwież"
+
+msgid "Live preview of your store"
+msgstr "Podgląd sklepu na żywo"
+
+msgid "Layout"
+msgstr "Układ"
+
+msgid "Layout template"
+msgstr "Szablon układu"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"Każdy układ inaczej rozmieszcza elementy na stronie, nie tylko kolory. "
+"Wybierz jeden i obserwuj podgląd; zostanie opublikowany dopiero po "
+"zapisaniu."
+
+msgid "Color and type presets"
+msgstr "Zestawy kolorów i czcionek"
+
+msgid "A product page"
+msgstr "Strona produktu"
+
+msgid "(one)"
+msgstr "(jeden)"
+
+msgid "(several)"
+msgstr "(kilka)"
+
+msgid "Settings"
+msgstr "Ustawienia"
+
+msgid "Analytics"
+msgstr "Analityka"
+
+msgid "Insights"
+msgstr "Statystyki"
+
+msgid "Pro features"
+msgstr "Funkcje Pro"
+
+msgid "Widgets & placement"
+msgstr "Widżety i położenie"

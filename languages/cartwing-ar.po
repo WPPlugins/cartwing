@@ -1,0 +1,2138 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cartwing\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cartwing\n"
+"POT-Creation-Date: 2026-12-01T05:56:53+00:00\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: ar\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: cartwing\n"
+
+#. Plugin Name of the plugin
+#: cartwing.php
+msgid "Cartwing"
+msgstr "Cartwing"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: cartwing.php
+msgid "https://gotopplugins.com/"
+msgstr "https://gotopplugins.com/"
+
+#. Description of the plugin
+#: cartwing.php
+msgid ""
+"Slide-out WooCommerce cart with a tiered rewards bar, free gifts, upsells, a "
+"coupon field and express checkout. Fast, accessible, cache-friendly."
+msgstr ""
+"سلة WooCommerce منزلقة مع شريط مكافآت متدرج وهدايا مجانية ومنتجات مقترحة "
+"وحقل قسيمة ودفع سريع. سريعة، سهلة الوصول، متوافقة مع التخزين المؤقت."
+
+#. Author of the plugin
+#: cartwing.php
+msgid "Go Top Plugins"
+msgstr "Go Top Plugins"
+
+#: cartwing.php:82
+msgid "Cartwing requires WooCommerce to be installed and active."
+msgstr "يتطلب Cartwing تثبيت WooCommerce وتفعيله."
+
+#: includes/class-gtsc-admin-ui.php:42
+msgid "Saving…"
+msgstr "جارٍ الحفظ…"
+
+#: includes/class-gtsc-admin-ui.php:43
+msgid "Changes discarded"
+msgstr "تم تجاهل التغييرات"
+
+#: includes/class-gtsc-admin-ui.php:52
+msgid "Unsaved changes"
+msgstr "تغييرات غير محفوظة"
+
+#: includes/class-gtsc-admin-ui.php:53
+msgid "Discard"
+msgstr "تجاهل"
+
+#: includes/class-gtsc-admin-ui.php:54
+msgid "Save changes"
+msgstr "حفظ التغييرات"
+
+#: includes/class-gtsc-admin-ui.php:77
+msgid "Active"
+msgstr "نشط"
+
+#: includes/class-gtsc-admin-ui.php:77
+msgid "Inactive"
+msgstr "غير نشط"
+
+#. translators: %s: version number
+#: includes/class-gtsc-admin-ui.php:84
+msgid "Version %s"
+msgstr "الإصدار %s"
+
+#: includes/class-gtsc-admin-ui.php:90
+msgid "Get Pro"
+msgstr "احصل على Pro"
+
+#: includes/class-gtsc-admin-ui.php:97
+msgid "Settings sections"
+msgstr "أقسام الإعدادات"
+
+#: includes/class-gtsc-admin-ui.php:110
+msgid "Preview"
+msgstr "معاينة"
+
+#: includes/class-gtsc-admin-ui.php:110
+msgid "Updates live"
+msgstr "تحديث مباشر"
+
+#: includes/class-gtsc-admin-ui.php:210
+msgid "Choose image"
+msgstr "اختيار صورة"
+
+#: includes/class-gtsc-admin-ui.php:210 includes/class-gtsc-settings.php:533
+msgid "Remove"
+msgstr "إزالة"
+
+#: includes/class-gtsc-admin-ui.php:221
+msgid "Drag to reorder (arrow keys work too)"
+msgstr "اسحب لإعادة الترتيب (مفاتيح الأسهم تعمل أيضًا)"
+
+#: includes/class-gtsc-admin-ui.php:225
+msgid "Delete row"
+msgstr "حذف الصف"
+
+#: includes/class-gtsc-admin-ui.php:234
+msgid "Add row"
+msgstr "إضافة صف"
+
+#: includes/class-gtsc-admin-ui.php:242
+msgid "Learn about Pro"
+msgstr "تعرّف على Pro"
+
+#: includes/class-gtsc-admin.php:90
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: includes/class-gtsc-admin.php:167 includes/class-gtsc-settings.php:254
+msgid "Automatic"
+msgstr "تلقائي"
+
+#: includes/class-gtsc-admin.php:170
+msgid "Use automatic"
+msgstr "استخدام التلقائي"
+
+#: includes/class-gtsc-admin.php:213
+msgid "Amber Noir Eau de Parfum"
+msgstr "Amber Noir Eau de Parfum"
+
+#: includes/class-gtsc-admin.php:213
+msgid "50 ml"
+msgstr "50 مل"
+
+#: includes/class-gtsc-admin.php:214
+msgid "Fleur Blanche Body Mist"
+msgstr "Fleur Blanche Body Mist"
+
+#: includes/class-gtsc-admin.php:214
+msgid "100 ml"
+msgstr "100 مل"
+
+#. translators: %s: price of one item
+#: includes/class-gtsc-admin.php:225 includes/class-gtsc-design.php:157
+#: includes/class-gtsc-frontend.php:479
+msgid "%s each"
+msgstr "%s للقطعة"
+
+#. translators: %s: price of one item
+#: includes/class-gtsc-admin.php:226 includes/class-gtsc-design.php:153
+#: includes/class-gtsc-frontend.php:475
+msgid "Quantity"
+msgstr "الكمية"
+
+#: includes/class-gtsc-admin.php:259
+msgid "Preview state"
+msgstr "حالة المعاينة"
+
+#: includes/class-gtsc-admin.php:260
+msgid "With products"
+msgstr "مع منتجات"
+
+#: includes/class-gtsc-admin.php:261
+msgid "No products"
+msgstr "لا منتجات"
+
+#: includes/class-gtsc-admin.php:265
+msgid "Floating button"
+msgstr "زر عائم"
+
+#: includes/class-gtsc-admin.php:307
+msgid "Settings imported."
+msgstr "تم استيراد الإعدادات."
+
+#: includes/class-gtsc-admin.php:309
+msgid "The file is not a valid Cartwing settings export."
+msgstr "الملف ليس تصديرًا صالحًا لإعدادات السلة الجانبية."
+
+#: includes/class-gtsc-admin.php:318
+msgid "Design & Texts"
+msgstr "التصميم والنصوص"
+
+#: includes/class-gtsc-admin.php:318
+msgid "Visit store"
+msgstr "زيارة المتجر"
+
+#. translators: %s: amount
+#: includes/class-gtsc-admin.php:338
+msgid "Detected free shipping threshold: %s"
+msgstr "حد الشحن المجاني المكتشف: %s"
+
+#: includes/class-gtsc-admin.php:340
+msgid "No free shipping method with a minimum order amount was found."
+msgstr "لم يتم العثور على طريقة شحن مجاني بحد أدنى للطلب."
+
+#: includes/class-gtsc-admin.php:345
+msgid "Shortcode:"
+msgstr "الرمز القصير:"
+
+#: includes/class-gtsc-admin.php:380
+msgid "Back up your settings"
+msgstr "نسخ احتياطي للإعدادات"
+
+#: includes/class-gtsc-admin.php:381
+msgid "Downloads a small file you can import on this or another store."
+msgstr "ينزّل ملفًا صغيرًا يمكنك استيراده في هذا المتجر أو متجر آخر."
+
+#: includes/class-gtsc-admin.php:382
+msgid "Export settings"
+msgstr "تصدير الإعدادات"
+
+#: includes/class-gtsc-admin.php:386
+msgid "Restore from a file"
+msgstr "الاستعادة من ملف"
+
+#: includes/class-gtsc-admin.php:387
+msgid "Replaces all current settings."
+msgstr "يستبدل كل الإعدادات الحالية."
+
+#: includes/class-gtsc-admin.php:388
+msgid "Import"
+msgstr "استيراد"
+
+#: includes/class-gtsc-admin.php:397 includes/class-gtsc-admin.php:418
+msgid "You are not allowed to do this."
+msgstr "غير مسموح لك بفعل ذلك."
+
+#: includes/class-gtsc-design.php:27
+msgid "Cartwing design"
+msgstr "تصميم السلة الجانبية"
+
+#: includes/class-gtsc-design.php:84
+msgid "Shop page"
+msgstr "صفحة المتجر"
+
+#: includes/class-gtsc-design.php:87
+msgid "A product page"
+msgstr "صفحة منتج"
+
+#: includes/class-gtsc-design.php:89
+msgid "Home page"
+msgstr "الصفحة الرئيسية"
+
+#: includes/class-gtsc-design.php:103
+msgid "Floating cart button"
+msgstr "زر سلة عائم"
+
+#: includes/class-gtsc-design.php:104
+msgid "The round button that stays in a corner of the screen."
+msgstr "الزر الدائري الذي يبقى في زاوية الشاشة."
+
+#: includes/class-gtsc-design.php:117
+msgid "Cart drawer"
+msgstr "درج السلة"
+
+#: includes/class-gtsc-design.php:147
+msgid "Screen reader and small texts"
+msgstr "قارئ الشاشة والنصوص الصغيرة"
+
+#. translators: %s: price
+#: includes/class-gtsc-design.php:150
+msgid "Price \"from\" text"
+msgstr "نص «ابتداءً من» في السعر"
+
+#. translators: %s: price
+#: includes/class-gtsc-design.php:150 includes/class-gtsc-frontend.php:456
+msgid "From %s"
+msgstr "ابتداءً من %s"
+
+#. translators: %s: price
+#: includes/class-gtsc-design.php:150
+msgid "%s is the price."
+msgstr "‏%s هو السعر."
+
+#. translators: %s: product name
+#: includes/class-gtsc-design.php:152
+msgid "Remove button (read aloud)"
+msgstr "زر الإزالة (يُقرأ صوتيًا)"
+
+#. translators: %s: product name
+#: includes/class-gtsc-design.php:152 includes/class-gtsc-frontend.php:474
+msgid "Remove %s from cart"
+msgstr "إزالة %s من السلة"
+
+#. translators: %s: product name
+#: includes/class-gtsc-design.php:152
+msgid "%s is the product name."
+msgstr "‏%s هو اسم المنتج."
+
+#: includes/class-gtsc-design.php:153
+msgid "Quantity label"
+msgstr "تسمية الكمية"
+
+#: includes/class-gtsc-design.php:154
+msgid "Plus button (read aloud)"
+msgstr "زر الإضافة (يُقرأ صوتيًا)"
+
+#: includes/class-gtsc-design.php:154 includes/class-gtsc-frontend.php:476
+msgid "Increase quantity"
+msgstr "زيادة الكمية"
+
+#: includes/class-gtsc-design.php:155
+msgid "Minus button (read aloud)"
+msgstr "زر الطرح (يُقرأ صوتيًا)"
+
+#: includes/class-gtsc-design.php:155 includes/class-gtsc-frontend.php:477
+msgid "Decrease quantity"
+msgstr "تقليل الكمية"
+
+#. translators: %s: price of one item
+#: includes/class-gtsc-design.php:157
+msgid "Unit price"
+msgstr "سعر الوحدة"
+
+#. translators: %s: price of one item
+#: includes/class-gtsc-design.php:157
+msgid "%s is the price of one item."
+msgstr "‏%s هو سعر القطعة الواحدة."
+
+#. translators: %s: coupon code
+#: includes/class-gtsc-design.php:159
+msgid "Remove coupon (read aloud)"
+msgstr "إزالة القسيمة (يُقرأ صوتيًا)"
+
+#. translators: %s: coupon code
+#: includes/class-gtsc-design.php:159 includes/class-gtsc-frontend.php:484
+msgid "Remove coupon %s"
+msgstr "إزالة القسيمة %s"
+
+#. translators: %s: coupon code
+#: includes/class-gtsc-design.php:159
+msgid "%s is the coupon code."
+msgstr "‏%s هو رمز القسيمة."
+
+#. translators: %d: number of items
+#: includes/class-gtsc-design.php:161
+msgid "Cart button (read aloud)"
+msgstr "زر السلة (يُقرأ صوتيًا)"
+
+#. translators: %d: number of items
+#: includes/class-gtsc-design.php:161 includes/class-gtsc-frontend.php:488
+msgid "Cart, %d items"
+msgstr "السلة، %d منتجات"
+
+#. translators: %d: number of items
+#: includes/class-gtsc-design.php:161
+msgid "%d is the number of items."
+msgstr "‏%d هو عدد العناصر."
+
+#. translators: %d: quantity
+#: includes/class-gtsc-design.php:163
+msgid "Quantity changed (read aloud)"
+msgstr "تغيّرت الكمية (يُقرأ صوتيًا)"
+
+#. translators: %d: quantity
+#: includes/class-gtsc-design.php:163 includes/class-gtsc-frontend.php:490
+msgid "Quantity updated to %d"
+msgstr "تم تحديث الكمية إلى %d"
+
+#: includes/class-gtsc-design.php:164
+msgid "Loading message"
+msgstr "رسالة التحميل"
+
+#: includes/class-gtsc-design.php:164 includes/class-gtsc-frontend.php:491
+msgid "Loading your cart"
+msgstr "جارٍ تحميل سلتك"
+
+#. translators: %d: number of payment methods not shown
+#: includes/class-gtsc-design.php:166
+msgid "More payment methods"
+msgstr "طرق دفع أخرى"
+
+#. translators: %d: number of payment methods not shown
+#: includes/class-gtsc-design.php:166 includes/class-gtsc-frontend.php:493
+msgid "%d more payment methods"
+msgstr "%d طرق دفع أخرى"
+
+#: includes/class-gtsc-design.php:167
+msgid "Cart emptied message"
+msgstr "رسالة إفراغ السلة"
+
+#: includes/class-gtsc-design.php:167 includes/class-gtsc-frontend.php:496
+msgid "Your cart is now empty"
+msgstr "أصبحت سلتك فارغة"
+
+#: includes/class-gtsc-design.php:168
+msgid "Apple Pay button (screen readers)"
+msgstr "زر Apple Pay (قارئات الشاشة)"
+
+#: includes/class-gtsc-design.php:168 includes/class-gtsc-frontend.php:464
+msgid "Pay with Apple Pay"
+msgstr "الدفع عبر Apple Pay"
+
+#: includes/class-gtsc-design.php:169
+msgid "Google Pay button (screen readers)"
+msgstr "زر Google Pay (قارئات الشاشة)"
+
+#: includes/class-gtsc-design.php:169 includes/class-gtsc-frontend.php:465
+msgid "Pay with Google Pay"
+msgstr "الدفع عبر Google Pay"
+
+#: includes/class-gtsc-design.php:170
+msgid "Divider under the express buttons"
+msgstr "فاصل تحت أزرار الدفع السريع"
+
+#: includes/class-gtsc-design.php:170 includes/class-gtsc-frontend.php:466
+msgid "or pay with card"
+msgstr "أو ادفع بالبطاقة"
+
+#: includes/class-gtsc-design.php:218
+msgid "Side drawer"
+msgstr "درج جانبي"
+
+#: includes/class-gtsc-design.php:219
+msgid "Full-height panel that slides in from the side. The classic."
+msgstr "لوحة بكامل الارتفاع تنزلق من الجانب. الخيار الكلاسيكي."
+
+#: includes/class-gtsc-design.php:223
+msgid "Floating card"
+msgstr "بطاقة عائمة"
+
+#: includes/class-gtsc-design.php:224
+msgid "A rounded card that floats above the page with space around it."
+msgstr "بطاقة مستديرة تطفو فوق الصفحة مع مساحة حولها."
+
+#: includes/class-gtsc-design.php:228
+msgid "Bottom sheet"
+msgstr "لوحة سفلية"
+
+#: includes/class-gtsc-design.php:229
+msgid ""
+"Rises from the bottom like an app. Products sit in two columns on wide "
+"screens."
+msgstr "ترتفع من الأسفل كتطبيق. تظهر المنتجات في عمودين على الشاشات العريضة."
+
+#: includes/class-gtsc-design.php:233
+msgid "Centered popup"
+msgstr "نافذة منبثقة في المنتصف"
+
+#: includes/class-gtsc-design.php:234
+msgid ""
+"A popup in the middle of the screen: products on one side, order summary on "
+"the other."
+msgstr ""
+"نافذة منبثقة في منتصف الشاشة: المنتجات في جهة وملخص الطلب في الجهة الأخرى."
+
+#: includes/class-gtsc-design.php:238
+msgid "Mini cart dropdown"
+msgstr "قائمة السلة المصغرة المنسدلة"
+
+#: includes/class-gtsc-design.php:239
+msgid ""
+"A compact card under the header. The page is not dimmed, good for quick "
+"checks."
+msgstr "بطاقة مدمجة تحت الترويسة. لا تُعتَّم الصفحة، مناسبة للنظرات السريعة."
+
+#: includes/class-gtsc-frontend.php:628
+msgid "Side cart button"
+msgstr "زر السلة الجانبية"
+
+#: includes/class-gtsc-rewards.php:64 includes/class-gtsc-settings.php:212
+msgid "Free shipping"
+msgstr "شحن مجاني"
+
+#. translators: %s: percent number
+#: includes/class-gtsc-rewards.php:67
+msgid "%s%% off"
+msgstr "خصم %s%%"
+
+#: includes/class-gtsc-rewards.php:69 includes/class-gtsc-settings.php:521
+msgid "Free gift"
+msgstr "هدية مجانية"
+
+#: includes/class-gtsc-settings.php:34
+msgid "How the cart opens"
+msgstr "طريقة فتح السلة"
+
+#: includes/class-gtsc-settings.php:35 assets/block.js:26
+msgid "Cart button"
+msgstr "زر السلة"
+
+#: includes/class-gtsc-settings.php:36
+msgid "Drawer header"
+msgstr "ترويسة الدرج"
+
+#: includes/class-gtsc-settings.php:37
+msgid "Products in the cart"
+msgstr "المنتجات في السلة"
+
+#: includes/class-gtsc-settings.php:38
+msgid "Totals"
+msgstr "الإجماليات"
+
+#: includes/class-gtsc-settings.php:39
+msgid "Buttons and checkout"
+msgstr "الأزرار والدفع"
+
+#: includes/class-gtsc-settings.php:40
+msgid "When the cart is empty"
+msgstr "عندما تكون السلة فارغة"
+
+#: includes/class-gtsc-settings.php:41
+msgid "Free shipping and recommendations"
+msgstr "الشحن المجاني والتوصيات"
+
+#: includes/class-gtsc-settings.php:42
+msgid "Rewards bar, free gift and express checkout"
+msgstr "شريط المكافآت والهدية المجانية والدفع السريع"
+
+#: includes/class-gtsc-settings.php:43
+msgid "Other texts"
+msgstr "نصوص أخرى"
+
+#: includes/class-gtsc-settings.php:44
+msgid "Look and feel"
+msgstr "المظهر والإحساس"
+
+#: includes/class-gtsc-settings.php:45
+msgid "Colors"
+msgstr "الألوان"
+
+#: includes/class-gtsc-settings.php:46
+msgid "Advanced"
+msgstr "متقدم"
+
+#: includes/class-gtsc-settings.php:60
+msgid "When the drawer opens, and how it closes."
+msgstr "متى يفتح الدرج، وكيف يُغلق."
+
+#: includes/class-gtsc-settings.php:61
+msgid "The button shoppers tap to see their cart."
+msgstr "الزر الذي ينقره المتسوقون لرؤية سلتهم."
+
+#: includes/class-gtsc-settings.php:62
+msgid "The top bar of the drawer."
+msgstr "الشريط العلوي للدرج."
+
+#: includes/class-gtsc-settings.php:63
+msgid "What each product row shows."
+msgstr "ما يعرضه كل صف منتج."
+
+#: includes/class-gtsc-settings.php:64
+msgid "The money lines above the checkout button."
+msgstr "أسطر المبالغ فوق زر الدفع."
+
+#: includes/class-gtsc-settings.php:65
+msgid "The buttons at the bottom of the drawer."
+msgstr "الأزرار في أسفل الدرج."
+
+#: includes/class-gtsc-settings.php:66
+msgid "What shoppers see when nothing is in the cart."
+msgstr "ما يراه المتسوقون عندما تكون السلة فارغة."
+
+#: includes/class-gtsc-settings.php:67
+msgid "Nudge shoppers to add a little more."
+msgstr "شجّع المتسوقين على إضافة المزيد قليلًا."
+
+#: includes/class-gtsc-settings.php:68
+msgid ""
+"Unlock rewards step by step as the cart grows. The rewards are applied for "
+"real: free shipping, a discount line and a free gift product."
+msgstr ""
+"افتح المكافآت خطوة بخطوة مع نمو السلة. تُطبَّق المكافآت فعليًا: شحن مجاني، وسطر "
+"خصم، ومنتج هدية مجاني."
+
+#: includes/class-gtsc-settings.php:69
+msgid ""
+"Small messages and button labels. Leave a field empty to use the default."
+msgstr "رسائل صغيرة وتسميات أزرار. اترك الحقل فارغًا لاستخدام الافتراضي."
+
+#: includes/class-gtsc-settings.php:70
+msgid "Shape, size and motion. Start from a preset, then fine-tune."
+msgstr "الشكل والحجم والحركة. ابدأ من نمط جاهز ثم اضبط بدقة."
+
+#: includes/class-gtsc-settings.php:71
+msgid "Leave optional colors empty and they follow your main colors."
+msgstr "اترك الألوان الاختيارية فارغة لتتبع ألوانك الرئيسية."
+
+#: includes/class-gtsc-settings.php:72
+msgid "Custom CSS, backups and clean-up."
+msgstr "CSS مخصص، ونسخ احتياطية، وتنظيف."
+
+#: includes/class-gtsc-settings.php:108
+msgid "Clean"
+msgstr "نظيف"
+
+#: includes/class-gtsc-settings.php:115 includes/class-gtsc-settings.php:396
+msgid "Minimal"
+msgstr "بسيط"
+
+#: includes/class-gtsc-settings.php:198
+msgid "From the preset"
+msgstr "من النمط الجاهز"
+
+#: includes/class-gtsc-settings.php:213
+msgid "Percent off the cart"
+msgstr "نسبة خصم على السلة"
+
+#: includes/class-gtsc-settings.php:214
+msgid "Free gift product"
+msgstr "منتج الهدية المجانية"
+
+#: includes/class-gtsc-settings.php:217
+msgid "Leave empty for the default size."
+msgstr "اتركه فارغًا للحجم الافتراضي."
+
+#: includes/class-gtsc-settings.php:231
+msgid "Turn on the side cart"
+msgstr "تفعيل السلة الجانبية"
+
+#: includes/class-gtsc-settings.php:231
+msgid "Switch off to hide the drawer and the button everywhere."
+msgstr "أوقفه لإخفاء الدرج والزر في كل مكان."
+
+#: includes/class-gtsc-settings.php:236
+msgid "After a product is added to the cart"
+msgstr "بعد إضافة منتج إلى السلة"
+
+#: includes/class-gtsc-settings.php:237
+msgid "Opening the drawer shows the shopper the product went in."
+msgstr "فتح الدرج يُري المتسوق أن المنتج أُضيف."
+
+#: includes/class-gtsc-settings.php:239
+msgid "Open the side cart"
+msgstr "فتح السلة الجانبية"
+
+#: includes/class-gtsc-settings.php:240
+msgid "Only update the cart count"
+msgstr "تحديث عدد السلة فقط"
+
+#: includes/class-gtsc-settings.php:241
+msgid "Do nothing"
+msgstr "لا تفعل شيئًا"
+
+#: includes/class-gtsc-settings.php:244
+msgid "Open when the mouse rests on the cart button"
+msgstr "الفتح عند توقف المؤشر على زر السلة"
+
+#: includes/class-gtsc-settings.php:244
+msgid "Desktop only. Phones and tablets always open with a tap."
+msgstr "سطح المكتب فقط. الهواتف والأجهزة اللوحية تفتح دائمًا بلمسة."
+
+#: includes/class-gtsc-settings.php:245
+msgid "Close when the shopper clicks outside the drawer"
+msgstr "الإغلاق عند نقر المتسوق خارج الدرج"
+
+#: includes/class-gtsc-settings.php:251
+msgid "Drawer side"
+msgstr "جهة الدرج"
+
+#: includes/class-gtsc-settings.php:252
+msgid ""
+"Automatic uses the right side on English sites and the left side on Hebrew "
+"sites."
+msgstr ""
+"الوضع التلقائي يستخدم الجهة اليمنى في المواقع الإنجليزية واليسرى في المواقع "
+"العبرية."
+
+#: includes/class-gtsc-settings.php:255
+msgid "Left"
+msgstr "يسار"
+
+#: includes/class-gtsc-settings.php:256
+msgid "Right"
+msgstr "يمين"
+
+#: includes/class-gtsc-settings.php:259
+msgid "Add to cart without a page reload on product pages"
+msgstr "الإضافة إلى السلة دون إعادة تحميل الصفحة في صفحات المنتجات"
+
+#: includes/class-gtsc-settings.php:259
+msgid ""
+"Simple and variable products. Forms with extra fields are submitted normally."
+msgstr ""
+"المنتجات البسيطة والمتغيرة. النماذج ذات الحقول الإضافية تُرسل بشكل عادي."
+
+#: includes/class-gtsc-settings.php:260
+msgid "Turn off the side cart on these pages"
+msgstr "إيقاف السلة الجانبية في هذه الصفحات"
+
+#: includes/class-gtsc-settings.php:260
+msgid ""
+"Page or post IDs, separated by commas. The checkout page is always excluded."
+msgstr "معرّفات الصفحات أو المقالات مفصولة بفواصل. صفحة الدفع مستثناة دائمًا."
+
+#: includes/class-gtsc-settings.php:263
+msgid "Show a floating cart button"
+msgstr "عرض زر سلة عائم"
+
+#: includes/class-gtsc-settings.php:263
+msgid "A round button that stays in a corner of the screen."
+msgstr "زر دائري يبقى في زاوية الشاشة."
+
+#: includes/class-gtsc-settings.php:269
+msgid "Button position"
+msgstr "موضع الزر"
+
+#: includes/class-gtsc-settings.php:270
+msgid "Pick the corner that does not clash with chat or accessibility buttons."
+msgstr "اختر الزاوية التي لا تتعارض مع أزرار الدردشة أو إمكانية الوصول."
+
+#: includes/class-gtsc-settings.php:272
+msgid "Automatic (bottom, same side as the drawer)"
+msgstr "تلقائي (أسفل، في جهة الدرج نفسها)"
+
+#: includes/class-gtsc-settings.php:273
+msgid "Bottom right"
+msgstr "أسفل اليمين"
+
+#: includes/class-gtsc-settings.php:274
+msgid "Bottom left"
+msgstr "أسفل اليسار"
+
+#: includes/class-gtsc-settings.php:283 includes/class-gtsc-settings.php:550
+msgid "Button shape"
+msgstr "شكل الزر"
+
+#: includes/class-gtsc-settings.php:285 includes/class-gtsc-settings.php:365
+msgid "Circle"
+msgstr "دائرة"
+
+#: includes/class-gtsc-settings.php:286 includes/class-gtsc-settings.php:364
+#: includes/class-gtsc-settings.php:553
+msgid "Rounded"
+msgstr "مستدير"
+
+#: includes/class-gtsc-settings.php:287 includes/class-gtsc-settings.php:363
+#: includes/class-gtsc-settings.php:555
+msgid "Square"
+msgstr "مربع"
+
+#: includes/class-gtsc-settings.php:290
+msgid "Button size"
+msgstr "حجم الزر"
+
+#: includes/class-gtsc-settings.php:291
+msgid "Distance from the side"
+msgstr "المسافة من الجانب"
+
+#: includes/class-gtsc-settings.php:292
+msgid "Distance from the bottom"
+msgstr "المسافة من الأسفل"
+
+#: includes/class-gtsc-settings.php:293
+msgid "Hide the button while the cart is empty"
+msgstr "إخفاء الزر ما دامت السلة فارغة"
+
+#: includes/class-gtsc-settings.php:294
+msgid "Show on phones"
+msgstr "العرض على الهواتف"
+
+#: includes/class-gtsc-settings.php:295
+msgid "Show on computers"
+msgstr "العرض على أجهزة الكمبيوتر"
+
+#: includes/class-gtsc-settings.php:296
+msgid "Hide the button on these pages"
+msgstr "إخفاء الزر في هذه الصفحات"
+
+#: includes/class-gtsc-settings.php:296
+msgid ""
+"Page or post IDs, separated by commas. It is always hidden on the cart page."
+msgstr "معرّفات الصفحات أو المقالات مفصولة بفواصل. يُخفى دائمًا في صفحة السلة."
+
+#: includes/class-gtsc-settings.php:302 assets/block.js:28
+msgid "Icon"
+msgstr "أيقونة"
+
+#: includes/class-gtsc-settings.php:304 assets/block.js:32
+msgid "Bag"
+msgstr "حقيبة"
+
+#: includes/class-gtsc-settings.php:305 assets/block.js:33
+msgid "Cart"
+msgstr "السلة"
+
+#: includes/class-gtsc-settings.php:306 assets/block.js:34
+msgid "Basket"
+msgstr "سلة تسوق"
+
+#: includes/class-gtsc-settings.php:314
+msgid "Number on the button"
+msgstr "الرقم على الزر"
+
+#: includes/class-gtsc-settings.php:315
+msgid "Two bottles of the same perfume count as 2 items, or as 1 product."
+msgstr "زجاجتان من العطر نفسه تُحتسبان عنصرين، أو منتجًا واحدًا."
+
+#: includes/class-gtsc-settings.php:317
+msgid "Items"
+msgstr "المنتجات"
+
+#: includes/class-gtsc-settings.php:318
+msgid "Products"
+msgstr "المنتجات"
+
+#: includes/class-gtsc-settings.php:319
+msgid "Hide"
+msgstr "إخفاء"
+
+#: includes/class-gtsc-settings.php:326
+msgid "Add a cart button to a menu"
+msgstr "إضافة زر السلة إلى قائمة"
+
+#: includes/class-gtsc-settings.php:327
+msgid ""
+"Or use the [gt_side_cart_button] shortcode, the \"Side cart button\" block, "
+"or the CSS class gtsc-open on any link."
+msgstr ""
+"أو استخدم الرمز القصير [gt_side_cart_button] أو مكوّن «Side cart button» أو "
+"الفئة CSS gtsc-open على أي رابط."
+
+#: includes/class-gtsc-settings.php:330
+msgid "Open the drawer from cart links in the header"
+msgstr "فتح الدرج من روابط السلة في الترويسة"
+
+#: includes/class-gtsc-settings.php:330
+msgid ""
+"Cart links in your theme header open the side cart instead of the cart page."
+msgstr "روابط السلة في ترويسة قالبك تفتح السلة الجانبية بدلًا من صفحة السلة."
+
+#: includes/class-gtsc-settings.php:333
+msgid "Your cart"
+msgstr "سلتك"
+
+#: includes/class-gtsc-settings.php:333
+msgid "Drawer title"
+msgstr "عنوان الدرج"
+
+#: includes/class-gtsc-settings.php:334
+msgid "Show the title"
+msgstr "عرض العنوان"
+
+#: includes/class-gtsc-settings.php:335
+msgid "Show the number of items next to the title"
+msgstr "عرض عدد العناصر بجوار العنوان"
+
+#: includes/class-gtsc-settings.php:336
+msgid "Show the cart icon before the title"
+msgstr "عرض أيقونة السلة قبل العنوان"
+
+#: includes/class-gtsc-settings.php:341
+msgid "Header style"
+msgstr "نمط الترويسة"
+
+#: includes/class-gtsc-settings.php:344
+msgid "Title and a line under it"
+msgstr "عنوان وخط تحته"
+
+#: includes/class-gtsc-settings.php:345
+msgid "Small title, no line"
+msgstr "عنوان صغير بلا خط"
+
+#: includes/class-gtsc-settings.php:346
+msgid "Centered title"
+msgstr "عنوان في المنتصف"
+
+#: includes/class-gtsc-settings.php:350
+msgid "Title text size"
+msgstr "حجم نص العنوان"
+
+#: includes/class-gtsc-settings.php:353
+msgid "Show product images"
+msgstr "عرض صور المنتجات"
+
+#: includes/class-gtsc-settings.php:354
+msgid "Image size"
+msgstr "حجم الصورة"
+
+#: includes/class-gtsc-settings.php:361
+msgid "Image shape"
+msgstr "شكل الصورة"
+
+#: includes/class-gtsc-settings.php:374
+msgid "Image fit"
+msgstr "ملاءمة الصورة"
+
+#: includes/class-gtsc-settings.php:375
+msgid "\"Whole image\" suits bottles and packshots on white."
+msgstr "«الصورة كاملة» تناسب الزجاجات وصور المنتجات على خلفية بيضاء."
+
+#: includes/class-gtsc-settings.php:377
+msgid "Fill the frame"
+msgstr "ملء الإطار"
+
+#: includes/class-gtsc-settings.php:378
+msgid "Whole image"
+msgstr "الصورة كاملة"
+
+#: includes/class-gtsc-settings.php:381
+msgid "Link product names to the product page"
+msgstr "ربط أسماء المنتجات بصفحة المنتج"
+
+#: includes/class-gtsc-settings.php:382
+msgid "Show the variation (for example size or color)"
+msgstr "عرض المتغير (مثل المقاس أو اللون)"
+
+#: includes/class-gtsc-settings.php:383
+msgid "Show the line price"
+msgstr "عرض سعر السطر"
+
+#: includes/class-gtsc-settings.php:384
+msgid "Show the price of one item under the name"
+msgstr "عرض سعر القطعة الواحدة تحت الاسم"
+
+#: includes/class-gtsc-settings.php:384
+msgid "Helpful when shoppers buy more than one of a product."
+msgstr "مفيد عندما يشتري المتسوقون أكثر من قطعة من منتج."
+
+#: includes/class-gtsc-settings.php:385
+msgid "Let shoppers change the quantity"
+msgstr "السماح للمتسوقين بتغيير الكمية"
+
+#: includes/class-gtsc-settings.php:392
+msgid "Quantity control"
+msgstr "التحكم في الكمية"
+
+#: includes/class-gtsc-settings.php:394 includes/class-gtsc-settings.php:554
+msgid "Pill"
+msgstr "بيضاوي"
+
+#: includes/class-gtsc-settings.php:395
+msgid "Box"
+msgstr "مربع"
+
+#: includes/class-gtsc-settings.php:399
+msgid "Show a remove button"
+msgstr "عرض زر الإزالة"
+
+#: includes/class-gtsc-settings.php:399
+msgid "Shoppers get 5 seconds to undo."
+msgstr "لدى المتسوقين 5 ثوانٍ للتراجع."
+
+#: includes/class-gtsc-settings.php:406 includes/class-gtsc-settings.php:604
+msgid "Remove button"
+msgstr "زر الإزالة"
+
+#: includes/class-gtsc-settings.php:408
+msgid "Trash icon"
+msgstr "أيقونة سلة المهملات"
+
+#: includes/class-gtsc-settings.php:409
+msgid "Cross icon"
+msgstr "أيقونة إغلاق"
+
+#: includes/class-gtsc-settings.php:410
+msgid "Text link"
+msgstr "رابط نصي"
+
+#: includes/class-gtsc-settings.php:413
+msgid "Show the newest product first"
+msgstr "عرض أحدث منتج أولًا"
+
+#: includes/class-gtsc-settings.php:414
+msgid "Product name size"
+msgstr "حجم اسم المنتج"
+
+#: includes/class-gtsc-settings.php:415
+msgid "Variation text size"
+msgstr "حجم نص المتغير"
+
+#: includes/class-gtsc-settings.php:416
+msgid "Price size"
+msgstr "حجم السعر"
+
+#: includes/class-gtsc-settings.php:419
+msgid "Show the subtotal"
+msgstr "عرض المجموع الفرعي"
+
+#: includes/class-gtsc-settings.php:420
+msgid "Subtotal"
+msgstr "المجموع الفرعي"
+
+#: includes/class-gtsc-settings.php:420
+msgid "Subtotal label"
+msgstr "تسمية المجموع الفرعي"
+
+#: includes/class-gtsc-settings.php:421
+msgid "Show a discount line when a coupon is applied"
+msgstr "عرض سطر الخصم عند تطبيق قسيمة"
+
+#: includes/class-gtsc-settings.php:422
+msgid "Show a shipping line"
+msgstr "عرض سطر الشحن"
+
+#: includes/class-gtsc-settings.php:422
+msgid "Works with or without the subtotal."
+msgstr "يعمل مع المجموع الفرعي أو بدونه."
+
+#: includes/class-gtsc-settings.php:423
+msgid "Shipping"
+msgstr "الشحن"
+
+#: includes/class-gtsc-settings.php:423
+msgid "Shipping line label"
+msgstr "تسمية سطر الشحن"
+
+#: includes/class-gtsc-settings.php:429
+msgid "Shipping line shows"
+msgstr "ما يعرضه سطر الشحن"
+
+#: includes/class-gtsc-settings.php:431
+msgid "A custom text"
+msgstr "نص مخصص"
+
+#: includes/class-gtsc-settings.php:432
+msgid "The cheapest available method"
+msgstr "أرخص طريقة متاحة"
+
+#: includes/class-gtsc-settings.php:433
+msgid "The chosen method and its cost"
+msgstr "الطريقة المختارة وتكلفتها"
+
+#: includes/class-gtsc-settings.php:434
+msgid "\"From\" the cheapest price when there are several methods"
+msgstr "«ابتداءً من» أرخص سعر عند وجود عدة طرق"
+
+#: includes/class-gtsc-settings.php:437
+msgid "Calculated at checkout"
+msgstr "يُحسب عند الدفع"
+
+#: includes/class-gtsc-settings.php:437
+msgid "Custom shipping text"
+msgstr "نص شحن مخصص"
+
+#: includes/class-gtsc-settings.php:438
+msgid "Hide the shipping cost until the shopper has an address"
+msgstr "إخفاء تكلفة الشحن حتى يُدخل المتسوق عنوانًا"
+
+#: includes/class-gtsc-settings.php:438
+msgid "Applies to the price modes. The custom text is always shown."
+msgstr "ينطبق على أوضاع السعر. النص المخصص يظهر دائمًا."
+
+#: includes/class-gtsc-settings.php:439
+msgid "Show shipping as an item in the cart list"
+msgstr "عرض الشحن كبند في قائمة السلة"
+
+#: includes/class-gtsc-settings.php:439
+msgid ""
+"A row with a delivery icon, the method name, a note and the cost, under the "
+"products."
+msgstr "صف بأيقونة توصيل واسم الطريقة وملاحظة والتكلفة، أسفل المنتجات."
+
+#: includes/class-gtsc-settings.php:440
+msgid "Shipping note"
+msgstr "ملاحظة الشحن"
+
+#: includes/class-gtsc-settings.php:440
+msgid "Short line under the shipping item, e.g. how the cost is calculated."
+msgstr "سطر قصير تحت بند الشحن، مثل طريقة حساب التكلفة."
+
+#: includes/class-gtsc-settings.php:441
+msgid "Show a tax line"
+msgstr "عرض سطر الضريبة"
+
+#: includes/class-gtsc-settings.php:442
+msgid "Show fees"
+msgstr "عرض الرسوم"
+
+#: includes/class-gtsc-settings.php:443
+msgid "Show the coupon field"
+msgstr "عرض حقل القسيمة"
+
+#: includes/class-gtsc-settings.php:443
+msgid ""
+"Only when coupons are on in WooCommerce. It opens when the shopper taps it."
+msgstr "فقط عند تفعيل القسائم في WooCommerce. يفتح عندما ينقر عليه المتسوق."
+
+#: includes/class-gtsc-settings.php:444
+msgid "Totals text size"
+msgstr "حجم نص الإجماليات"
+
+#: includes/class-gtsc-settings.php:447
+msgid "Checkout"
+msgstr "الدفع"
+
+#: includes/class-gtsc-settings.php:447 includes/class-gtsc-settings.php:601
+msgid "Checkout button text"
+msgstr "نص زر الدفع"
+
+#: includes/class-gtsc-settings.php:448
+msgid "Show the total on the checkout button"
+msgstr "عرض الإجمالي على زر الدفع"
+
+#: includes/class-gtsc-settings.php:449
+msgid "Checkout button text size"
+msgstr "حجم نص زر الدفع"
+
+#: includes/class-gtsc-settings.php:450
+msgid "Show a lock icon on the checkout button"
+msgstr "عرض أيقونة قفل على زر الدفع"
+
+#: includes/class-gtsc-settings.php:451
+msgid "Show a \"View cart\" link"
+msgstr "عرض رابط «عرض السلة»"
+
+#: includes/class-gtsc-settings.php:452
+msgid "View cart"
+msgstr "عرض السلة"
+
+#: includes/class-gtsc-settings.php:452
+msgid "\"View cart\" link text"
+msgstr "نص رابط «عرض السلة»"
+
+#: includes/class-gtsc-settings.php:453
+msgid "Show a \"Continue shopping\" link"
+msgstr "عرض رابط «متابعة التسوق»"
+
+#: includes/class-gtsc-settings.php:453
+msgid "Closes the drawer, or goes to the page below."
+msgstr "يغلق الدرج، أو ينتقل إلى الصفحة أدناه."
+
+#: includes/class-gtsc-settings.php:454 includes/class-gtsc-settings.php:466
+msgid "Continue shopping"
+msgstr "متابعة التسوق"
+
+#: includes/class-gtsc-settings.php:454
+msgid "\"Continue shopping\" text"
+msgstr "نص «متابعة التسوق»"
+
+#: includes/class-gtsc-settings.php:455
+msgid "\"Continue shopping\" goes to"
+msgstr "وجهة «متابعة التسوق»"
+
+#: includes/class-gtsc-settings.php:455
+msgid "Leave empty to just close the drawer."
+msgstr "اتركه فارغًا لإغلاق الدرج فقط."
+
+#: includes/class-gtsc-settings.php:456
+msgid "Show an \"Empty cart\" link"
+msgstr "عرض رابط «إفراغ السلة»"
+
+#: includes/class-gtsc-settings.php:456
+msgid "Asks once more before it removes everything."
+msgstr "يسأل مرة أخرى قبل إزالة كل شيء."
+
+#: includes/class-gtsc-settings.php:457
+msgid "Show a secure payment row under the button"
+msgstr "عرض صف الدفع الآمن تحت الزر"
+
+#: includes/class-gtsc-settings.php:458
+msgid "Payment methods to show"
+msgstr "طرق الدفع المعروضة"
+
+#: includes/class-gtsc-settings.php:458
+msgid "Up to 5 fit on one line, the rest appear as \"+N\"."
+msgstr "حتى 5 تتسع في سطر واحد، ويظهر الباقي كـ «+N»."
+
+#: includes/class-gtsc-settings.php:459
+msgid "Secure checkout"
+msgstr "دفع آمن"
+
+#: includes/class-gtsc-settings.php:459
+msgid "Secure payment text"
+msgstr "نص الدفع الآمن"
+
+#: includes/class-gtsc-settings.php:462
+msgid "Your cart is empty"
+msgstr "سلتك فارغة"
+
+#: includes/class-gtsc-settings.php:462
+msgid "Empty cart title"
+msgstr "عنوان السلة الفارغة"
+
+#: includes/class-gtsc-settings.php:463
+msgid "Find something you love and it will wait for you here."
+msgstr "اعثر على ما تحب وسينتظرك هنا."
+
+#: includes/class-gtsc-settings.php:463
+msgid "Empty cart message"
+msgstr "رسالة السلة الفارغة"
+
+#: includes/class-gtsc-settings.php:464
+msgid "Show the cart icon"
+msgstr "عرض أيقونة السلة"
+
+#: includes/class-gtsc-settings.php:465
+msgid "Show a button"
+msgstr "عرض زر"
+
+#: includes/class-gtsc-settings.php:466
+msgid "Button text"
+msgstr "نص الزر"
+
+#: includes/class-gtsc-settings.php:467
+msgid "Button goes to"
+msgstr "وجهة الزر"
+
+#: includes/class-gtsc-settings.php:467
+msgid "Leave empty for the shop page."
+msgstr "اتركه فارغًا لصفحة المتجر."
+
+#: includes/class-gtsc-settings.php:470
+msgid "Show a free shipping progress bar"
+msgstr "عرض شريط تقدم الشحن المجاني"
+
+#: includes/class-gtsc-settings.php:476
+msgid "Free shipping threshold"
+msgstr "حد الشحن المجاني"
+
+#: includes/class-gtsc-settings.php:478
+msgid "Detect from my WooCommerce free shipping method"
+msgstr "الاكتشاف من طريقة الشحن المجاني في WooCommerce"
+
+#: includes/class-gtsc-settings.php:479
+msgid "Use the amount below"
+msgstr "استخدام المبلغ أدناه"
+
+#: includes/class-gtsc-settings.php:482
+msgid "Threshold amount"
+msgstr "مبلغ الحد"
+
+#: includes/class-gtsc-settings.php:483
+msgid "You are {remaining} away from free shipping"
+msgstr "تبقّى {remaining} للحصول على شحن مجاني"
+
+#: includes/class-gtsc-settings.php:483
+msgid "Progress text"
+msgstr "نص التقدم"
+
+#: includes/class-gtsc-settings.php:483
+msgid "{remaining} is replaced with the amount left."
+msgstr "يُستبدل {remaining} بالمبلغ المتبقي."
+
+#: includes/class-gtsc-settings.php:484
+msgid "You have free shipping!"
+msgstr "حصلت على شحن مجاني!"
+
+#: includes/class-gtsc-settings.php:484
+msgid "Text when reached"
+msgstr "النص عند البلوغ"
+
+#: includes/class-gtsc-settings.php:485
+msgid "Show product recommendations (upsells and cross-sells)"
+msgstr "عرض توصيات المنتجات (منتجات أعلى ومكمّلة)"
+
+#: includes/class-gtsc-settings.php:491
+msgid "Recommendation source"
+msgstr "مصدر التوصيات"
+
+#: includes/class-gtsc-settings.php:493
+msgid "Cross-sells of the products in the cart"
+msgstr "المنتجات المكمّلة للمنتجات في السلة"
+
+#: includes/class-gtsc-settings.php:494
+msgid "Upsells of the products in the cart"
+msgstr "المنتجات الأعلى للمنتجات في السلة"
+
+#: includes/class-gtsc-settings.php:495
+msgid "Upsells first, then cross-sells"
+msgstr "المنتجات الأعلى أولًا، ثم المكمّلة"
+
+#: includes/class-gtsc-settings.php:496
+msgid "Another product of the same brand"
+msgstr "منتج آخر من العلامة التجارية نفسها"
+
+#: includes/class-gtsc-settings.php:499
+msgid "You may also like"
+msgstr "قد يعجبك أيضًا"
+
+#: includes/class-gtsc-settings.php:499
+msgid "Recommendation title"
+msgstr "عنوان التوصيات"
+
+#: includes/class-gtsc-settings.php:500
+msgid "How many products to suggest"
+msgstr "عدد المنتجات المقترحة"
+
+#: includes/class-gtsc-settings.php:500
+msgid "With more than one they appear as a swipeable row."
+msgstr "مع أكثر من واحد تظهر كصف قابل للسحب."
+
+#: includes/class-gtsc-settings.php:503
+msgid "Show a tiered rewards bar"
+msgstr "عرض شريط مكافآت متدرج"
+
+#: includes/class-gtsc-settings.php:503
+msgid ""
+"Up to 3 steps, for example free shipping, then 10% off, then a free gift. It "
+"replaces the free shipping bar above."
+msgstr ""
+"حتى 3 مراحل، مثلًا شحن مجاني ثم خصم 10% ثم هدية مجانية. يحل محل شريط الشحن "
+"المجاني أعلاه."
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:504 includes/class-gtsc-settings.php:509
+#: includes/class-gtsc-settings.php:514
+msgid "Step %d: cart amount"
+msgstr "المرحلة %d: مبلغ السلة"
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:504 includes/class-gtsc-settings.php:509
+#: includes/class-gtsc-settings.php:514
+msgid "Cart subtotal needed to unlock this step. 0 turns the step off."
+msgstr "المجموع الفرعي للسلة المطلوب لفتح هذه المرحلة. 0 يوقف المرحلة."
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:505 includes/class-gtsc-settings.php:510
+#: includes/class-gtsc-settings.php:515
+msgid "Step %d: reward"
+msgstr "المرحلة %d: المكافأة"
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:506 includes/class-gtsc-settings.php:511
+#: includes/class-gtsc-settings.php:516
+msgid "Step %d: discount percent"
+msgstr "المرحلة %d: نسبة الخصم"
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:507 includes/class-gtsc-settings.php:512
+#: includes/class-gtsc-settings.php:517
+msgid "Step %d: gift product ID"
+msgstr "المرحلة %d: معرّف منتج الهدية"
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:507 includes/class-gtsc-settings.php:512
+#: includes/class-gtsc-settings.php:517
+msgid ""
+"Find the ID under Products (hover a product). It is added to the cart for "
+"free once the amount is reached and removed if the cart drops below it."
+msgstr ""
+"تجد المعرّف في المنتجات (مرّر المؤشر فوق منتج). يُضاف إلى السلة مجانًا عند بلوغ "
+"المبلغ ويُزال إذا انخفضت السلة عنه."
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:508 includes/class-gtsc-settings.php:513
+#: includes/class-gtsc-settings.php:518
+msgid "Step %d: name shown on the bar"
+msgstr "المرحلة %d: الاسم الظاهر على الشريط"
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:508 includes/class-gtsc-settings.php:513
+#: includes/class-gtsc-settings.php:518
+msgid ""
+"Leave empty for an automatic name such as \"Free shipping\" or \"10% off\"."
+msgstr "اتركه فارغًا لاسم تلقائي مثل «شحن مجاني» أو «خصم 10%»."
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:519
+msgid "Spend {remaining} more to get {reward}"
+msgstr "أنفق {remaining} إضافية لتحصل على {reward}"
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:519
+msgid "Rewards bar text"
+msgstr "نص شريط المكافآت"
+
+#. translators: %d: step number
+#: includes/class-gtsc-settings.php:519
+msgid "{remaining} is the amount left, {reward} is the next reward."
+msgstr "{remaining} هو المبلغ المتبقي، و{reward} هي المكافأة التالية."
+
+#: includes/class-gtsc-settings.php:520
+msgid "You unlocked every reward!"
+msgstr "لقد فتحت كل المكافآت!"
+
+#: includes/class-gtsc-settings.php:520
+msgid "Text when every step is reached"
+msgstr "النص عند بلوغ كل المراحل"
+
+#: includes/class-gtsc-settings.php:521
+msgid "Label on the gift line"
+msgstr "تسمية سطر الهدية"
+
+#: includes/class-gtsc-settings.php:524
+msgid "Show Apple Pay / Google Pay express buttons"
+msgstr "عرض أزرار الدفع السريع Apple Pay / Google Pay"
+
+#: includes/class-gtsc-settings.php:524
+msgid ""
+"Only appears when an active payment method supports express checkout "
+"(WooPayments, Stripe or PayPal Payments) and only on devices that support "
+"it. The button takes the shopper to the checkout, where your payment method "
+"opens its express payment sheet."
+msgstr ""
+"يظهر فقط عندما تدعم طريقة دفع نشطة الدفع السريع (WooPayments أو Stripe أو "
+"PayPal Payments) وعلى الأجهزة الداعمة فقط. ينقل الزر المتسوق إلى صفحة الدفع، "
+"حيث تفتح طريقة الدفع نافذة الدفع السريع."
+
+#: includes/class-gtsc-settings.php:527
+msgid "Have a coupon?"
+msgstr "لديك قسيمة؟"
+
+#: includes/class-gtsc-settings.php:527
+msgid "Coupon link"
+msgstr "رابط القسيمة"
+
+#: includes/class-gtsc-settings.php:528
+msgid "Coupon code"
+msgstr "رمز القسيمة"
+
+#: includes/class-gtsc-settings.php:528
+msgid "Coupon field placeholder"
+msgstr "نص حقل القسيمة النائب"
+
+#: includes/class-gtsc-settings.php:529
+msgid "Apply"
+msgstr "تطبيق"
+
+#: includes/class-gtsc-settings.php:529
+msgid "Coupon button"
+msgstr "زر القسيمة"
+
+#: includes/class-gtsc-settings.php:530
+msgid "Discount"
+msgstr "الخصم"
+
+#: includes/class-gtsc-settings.php:530
+msgid "Discount line"
+msgstr "سطر الخصم"
+
+#: includes/class-gtsc-settings.php:531
+msgid "Tax"
+msgstr "الضريبة"
+
+#: includes/class-gtsc-settings.php:531
+msgid "Tax line"
+msgstr "سطر الضريبة"
+
+#: includes/class-gtsc-settings.php:532
+msgid "Free"
+msgstr "مجاني"
+
+#: includes/class-gtsc-settings.php:532
+msgid "Free shipping price"
+msgstr "عرض سعر الشحن المجاني"
+
+#: includes/class-gtsc-settings.php:533
+msgid "Remove link text"
+msgstr "نص رابط الإزالة"
+
+#: includes/class-gtsc-settings.php:533
+msgid "Used when the remove button is a text link."
+msgstr "يُستخدم عندما يكون زر الإزالة رابطًا نصيًا."
+
+#: includes/class-gtsc-settings.php:534
+msgid "Item removed"
+msgstr "تمت إزالة المنتج"
+
+#: includes/class-gtsc-settings.php:534
+msgid "Removed item message"
+msgstr "رسالة إزالة المنتج"
+
+#: includes/class-gtsc-settings.php:535
+msgid "Undo"
+msgstr "تراجع"
+
+#: includes/class-gtsc-settings.php:535
+msgid "Undo button"
+msgstr "زر التراجع"
+
+#: includes/class-gtsc-settings.php:536
+msgid "Empty cart"
+msgstr "إفراغ السلة"
+
+#: includes/class-gtsc-settings.php:536
+msgid "\"Empty cart\" link"
+msgstr "رابط «إفراغ السلة»"
+
+#: includes/class-gtsc-settings.php:537
+msgid "Tap again to remove everything"
+msgstr "اضغط مرة أخرى لإزالة كل شيء"
+
+#: includes/class-gtsc-settings.php:537
+msgid "\"Empty cart\" confirmation"
+msgstr "تأكيد «إفراغ السلة»"
+
+#: includes/class-gtsc-settings.php:538
+msgid "Add"
+msgstr "إضافة"
+
+#: includes/class-gtsc-settings.php:538
+msgid "Recommendation add button"
+msgstr "زر إضافة التوصية"
+
+#: includes/class-gtsc-settings.php:539
+msgid "View"
+msgstr "عرض"
+
+#: includes/class-gtsc-settings.php:539
+msgid "Recommendation view button"
+msgstr "زر عرض التوصية"
+
+#: includes/class-gtsc-settings.php:540
+msgid "Added to your cart"
+msgstr "تمت الإضافة إلى سلتك"
+
+#: includes/class-gtsc-settings.php:540
+msgid "Added to cart message"
+msgstr "رسالة الإضافة إلى السلة"
+
+#: includes/class-gtsc-settings.php:540
+msgid "Read aloud to screen reader users."
+msgstr "يُقرأ لمستخدمي قارئات الشاشة."
+
+#: includes/class-gtsc-settings.php:541
+msgid "Something went wrong. Please try again."
+msgstr "حدث خطأ ما. يرجى المحاولة مرة أخرى."
+
+#: includes/class-gtsc-settings.php:541
+msgid "Error message"
+msgstr "رسالة الخطأ"
+
+#: includes/class-gtsc-settings.php:542
+msgid "Close cart"
+msgstr "إغلاق السلة"
+
+#: includes/class-gtsc-settings.php:542
+msgid "Close button (read aloud)"
+msgstr "زر الإغلاق (يُقرأ)"
+
+#: includes/class-gtsc-settings.php:545
+msgid "Design preset"
+msgstr "نمط تصميم جاهز"
+
+#: includes/class-gtsc-settings.php:545
+msgid "Sets the corners, spacing, header and button shape in one go."
+msgstr "يضبط الزوايا والمسافات والترويسة وشكل الزر دفعة واحدة."
+
+#: includes/class-gtsc-settings.php:563
+msgid "Spacing"
+msgstr "المسافات"
+
+#: includes/class-gtsc-settings.php:566
+msgid "Comfortable"
+msgstr "مريح"
+
+#: includes/class-gtsc-settings.php:567
+msgid "Compact"
+msgstr "مضغوط"
+
+#: includes/class-gtsc-settings.php:571
+msgid "Corner radius"
+msgstr "استدارة الزوايا"
+
+#: includes/class-gtsc-settings.php:571
+msgid "Leave empty to use the preset."
+msgstr "اتركه فارغًا لاستخدام النمط الجاهز."
+
+#: includes/class-gtsc-settings.php:572
+msgid "Drawer width on computers"
+msgstr "عرض الدرج على أجهزة الكمبيوتر"
+
+#: includes/class-gtsc-settings.php:572
+msgid "On phones the drawer takes most of the screen."
+msgstr "على الهواتف يشغل الدرج معظم الشاشة."
+
+#: includes/class-gtsc-settings.php:578
+msgid "Opening animation"
+msgstr "حركة الفتح"
+
+#: includes/class-gtsc-settings.php:579
+msgid "Visitors who ask their device for less motion always get a simple fade."
+msgstr "الزوار الذين يطلبون من أجهزتهم حركة أقل يحصلون دائمًا على تلاشٍ بسيط."
+
+#: includes/class-gtsc-settings.php:581
+msgid "Slide"
+msgstr "انزلاق"
+
+#: includes/class-gtsc-settings.php:582
+msgid "Fade"
+msgstr "تلاشي"
+
+#: includes/class-gtsc-settings.php:583 includes/class-gtsc-settings.php:634
+msgid "None"
+msgstr "لا شيء"
+
+#: includes/class-gtsc-settings.php:586
+msgid "Page dimming behind the drawer"
+msgstr "تعتيم الصفحة خلف الدرج"
+
+#: includes/class-gtsc-settings.php:589
+msgid "Main color"
+msgstr "اللون الرئيسي"
+
+#: includes/class-gtsc-settings.php:589
+msgid "Buttons, progress bar and focus rings."
+msgstr "الأزرار وشريط التقدم وحلقات التركيز."
+
+#: includes/class-gtsc-settings.php:590
+msgid "Text on the main color"
+msgstr "النص على اللون الرئيسي"
+
+#: includes/class-gtsc-settings.php:591
+msgid "Drawer background"
+msgstr "خلفية الدرج"
+
+#: includes/class-gtsc-settings.php:592
+msgid "Text color"
+msgstr "لون النص"
+
+#: includes/class-gtsc-settings.php:593
+msgid "Page dimming color"
+msgstr "لون تعتيم الصفحة"
+
+#: includes/class-gtsc-settings.php:594
+msgid "Header background"
+msgstr "خلفية الترويسة"
+
+#: includes/class-gtsc-settings.php:595
+msgid "Header text"
+msgstr "نص الترويسة"
+
+#: includes/class-gtsc-settings.php:596
+msgid "Product names"
+msgstr "أسماء المنتجات"
+
+#: includes/class-gtsc-settings.php:597
+msgid "Prices"
+msgstr "الأسعار"
+
+#: includes/class-gtsc-settings.php:598
+msgid "Secondary text"
+msgstr "النص الثانوي"
+
+#: includes/class-gtsc-settings.php:598
+msgid "Variations and small print."
+msgstr "المتغيرات والنص الصغير."
+
+#: includes/class-gtsc-settings.php:599
+msgid "Lines and borders"
+msgstr "الخطوط والحدود"
+
+#: includes/class-gtsc-settings.php:600
+msgid "Checkout button background"
+msgstr "خلفية زر الدفع"
+
+#: includes/class-gtsc-settings.php:602
+msgid "Links"
+msgstr "الروابط"
+
+#: includes/class-gtsc-settings.php:603
+msgid "Quantity control border"
+msgstr "إطار التحكم في الكمية"
+
+#: includes/class-gtsc-settings.php:605
+msgid "Discount and success"
+msgstr "الخصم والنجاح"
+
+#: includes/class-gtsc-settings.php:606
+msgid "Count badge background"
+msgstr "خلفية شارة العدد"
+
+#: includes/class-gtsc-settings.php:607
+msgid "Count badge text"
+msgstr "نص شارة العدد"
+
+#: includes/class-gtsc-settings.php:608
+msgid "Floating button background"
+msgstr "خلفية الزر العائم"
+
+#: includes/class-gtsc-settings.php:609
+msgid "Floating button icon"
+msgstr "أيقونة الزر العائم"
+
+#: includes/class-gtsc-settings.php:610
+msgid "Progress bar fill"
+msgstr "تعبئة شريط التقدم"
+
+#: includes/class-gtsc-settings.php:611
+msgid "Message background"
+msgstr "خلفية الرسالة"
+
+#: includes/class-gtsc-settings.php:611
+msgid "The \"Item removed\" message."
+msgstr "رسالة «تمت إزالة المنتج»."
+
+#: includes/class-gtsc-settings.php:612
+msgid "Message text"
+msgstr "نص الرسالة"
+
+#: includes/class-gtsc-settings.php:615
+msgid "Custom CSS"
+msgstr "CSS مخصص"
+
+#: includes/class-gtsc-settings.php:615
+msgid ""
+"Loaded only where the side cart loads. Target classes that start with .gtsc"
+msgstr "يُحمَّل فقط حيث تُحمَّل السلة الجانبية. استهدف الفئات التي تبدأ بـ .gtsc"
+
+#: includes/class-gtsc-settings.php:616
+msgid "Turn off the WooCommerce cart fragments script"
+msgstr "إيقاف سكربت cart fragments في WooCommerce"
+
+#: includes/class-gtsc-settings.php:616
+msgid "Speeds up every page. Leave off if your theme header shows a mini cart."
+msgstr "يسرّع كل صفحة. اتركه متوقفًا إذا كانت ترويسة قالبك تعرض سلة مصغرة."
+
+#: includes/class-gtsc-settings.php:617
+msgid "Delete all plugin settings when the plugin is deleted"
+msgstr "حذف كل إعدادات الإضافة عند حذف الإضافة"
+
+#: assets/block.js:31
+msgid "From the Cartwing settings"
+msgstr "من إعدادات السلة الجانبية"
+
+#: assets/block.js:39
+msgid "Text next to the icon"
+msgstr "النص بجوار الأيقونة"
+
+#: assets/block.js:40
+msgid "Optional. Leave empty for an icon-only button."
+msgstr "اختياري. اتركه فارغًا لزر بأيقونة فقط."
+
+msgid "Primary color"
+msgstr "اللون الأساسي"
+
+msgid "Main buttons and highlights."
+msgstr "الأزرار الرئيسية والإبرازات."
+
+msgid "Text on primary"
+msgstr "النص على اللون الأساسي"
+
+msgid "Text and icons on primary buttons."
+msgstr "النص والأيقونات على الأزرار الأساسية."
+
+msgid "Accent color"
+msgstr "لون التمييز"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "الشارات والقلوب والتقدم والإبرازات الصغيرة."
+
+msgid "Background"
+msgstr "الخلفية"
+
+msgid "Panels, drawers and popups."
+msgstr "اللوحات والأدراج والنوافذ المنبثقة."
+
+msgid "Borders and dividers"
+msgstr "الحدود والفواصل"
+
+msgid "Font"
+msgstr "الخط"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr "\"من القالب\" يستخدم خط قالبك ليندمج الإضافة مع التصميم."
+
+msgid "Inherit from theme"
+msgstr "من القالب"
+
+msgid "System UI"
+msgstr "خط النظام"
+
+msgid "Serif"
+msgstr "خط مذيّل"
+
+msgid "Custom font stack"
+msgstr "مجموعة خطوط مخصصة"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"مثال: \"Heebo\", Arial, sans-serif. يجب أن يكون الخط محمّلًا مسبقًا من قالبك."
+
+msgid "Base text size"
+msgstr "حجم النص الأساسي"
+
+msgid "Empty follows the theme."
+msgstr "الفارغ يتبع القالب."
+
+msgid "Title size"
+msgstr "حجم العنوان"
+
+msgid "Empty uses the default."
+msgstr "الفارغ يستخدم الافتراضي."
+
+msgid "Shadow"
+msgstr "الظل"
+
+msgid "Default"
+msgstr "افتراضي"
+
+msgid "Soft"
+msgstr "ناعم"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Strong"
+msgstr "قوي"
+
+msgid "Normal"
+msgstr "عادية"
+
+msgid "Roomy"
+msgstr "واسعة"
+
+msgid "Black and white, square corners, flat."
+msgstr "أبيض وأسود، زوايا حادة، مسطح."
+
+msgid "Luxe"
+msgstr "فاخر"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "عاجي دافئ، لمسة ذهبية، خط مذيّل."
+
+msgid "Bold"
+msgstr "عريض"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "لون قوي، أزرار كبيرة، ظلال واضحة."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "ألوان باستيل، زوايا مستديرة، تصميم مريح."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "احتفظ بالعنصر النائب %s أو %d: سيُستبدل بقيمة."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "عذرًا، غير مسموح لك بفعل ذلك."
+
+msgid "Product pages"
+msgstr "صفحات المنتجات"
+
+msgid "Product categories and tags"
+msgstr "تصنيفات المنتجات ووسومها"
+
+msgid "My account"
+msgstr "حسابي"
+
+msgid "Other pages"
+msgstr "صفحات أخرى"
+
+msgid "Blog posts and archives"
+msgstr "مقالات المدونة والأرشيف"
+
+msgid "Search results"
+msgstr "نتائج البحث"
+
+msgid "%s: Design & Texts"
+msgstr "%s: التصميم والنصوص"
+
+msgid "Design"
+msgstr "التصميم"
+
+msgid "All changes saved"
+msgstr "تم حفظ كل التغييرات"
+
+msgid "Template applied. Save to keep it."
+msgstr "تم تطبيق القالب. احفظ للإبقاء عليه."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"إعادة كل إعدادات التصميم ونصوص هذه الإضافة إلى الافتراضي؟ لا يمكن التراجع عن "
+"ذلك."
+
+msgid "Updating preview…"
+msgstr "جارٍ تحديث المعاينة…"
+
+msgid "customized"
+msgstr "مخصّص"
+
+msgid "No texts match your search."
+msgstr "لا توجد نصوص تطابق بحثك."
+
+msgid "You have unsaved changes."
+msgstr "لديك تغييرات غير محفوظة."
+
+msgid "Clear %s"
+msgstr "مسح %s"
+
+msgid "Auto"
+msgstr "تلقائي"
+
+msgid "Templates"
+msgstr "القوالب"
+
+msgid "Colors & type"
+msgstr "الألوان والخط"
+
+msgid "Position"
+msgstr "الموضع"
+
+msgid "Display rules"
+msgstr "قواعد العرض"
+
+msgid "Texts"
+msgstr "النصوص"
+
+msgid "Import & export"
+msgstr "الاستيراد والتصدير"
+
+msgid "Design and texts saved."
+msgstr "تم حفظ التصميم والنصوص."
+
+msgid "Everything is back to the defaults."
+msgstr "عاد كل شيء إلى الافتراضي."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr "هذا الملف ليس تصديرًا صالحًا لهذه الإضافة. لم يتغير شيء."
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only "
+"when you save."
+msgstr ""
+"اجعله يناسب أي قالب. تظهر التغييرات مباشرة في المعاينة ولا تُنشر إلا عند "
+"الحفظ."
+
+msgid "Other settings"
+msgstr "إعدادات أخرى"
+
+msgid "Design sections"
+msgstr "أقسام التصميم"
+
+msgid "Start from a template"
+msgstr "ابدأ من قالب"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. Fine-"
+"tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"يضبط القالب الألوان والخط والزوايا والظل والمسافات بنقرة واحدة. عدّل بعدها في "
+"\"الألوان والخط\". لا شيء يُنشر حتى تحفظ."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"نصيحة: خطوط \"من القالب\" والألوان الفارغة تجعل الإضافة تتبع قالبك تلقائيًا."
+
+msgid "Typography"
+msgstr "الطباعة"
+
+msgid "Shape and depth"
+msgstr "الشكل والعمق"
+
+msgid "Side offset"
+msgstr "الإزاحة الجانبية"
+
+msgid "Distance from the screen edge."
+msgstr "المسافة من حافة الشاشة."
+
+msgid "Vertical offset"
+msgstr "الإزاحة العمودية"
+
+msgid "Distance from the top or bottom edge."
+msgstr "المسافة من الحافة العلوية أو السفلية."
+
+msgid "Stacking order (z-index)"
+msgstr "ترتيب التراكب (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"ارفعه إذا غطّى رأس القالب أو أداة الدردشة هذا العنصر. الفارغ يستخدم الافتراضي."
+
+msgid "Pages"
+msgstr "الصفحات"
+
+msgid "Show on"
+msgstr "العرض على"
+
+msgid "Every page"
+msgstr "كل الصفحات"
+
+msgid "Only these"
+msgstr "هذه فقط"
+
+msgid "All except these"
+msgstr "الكل عدا هذه"
+
+msgid "Page types"
+msgstr "أنواع الصفحات"
+
+msgid "Specific page, post or product IDs"
+msgstr "معرّفات صفحات أو مقالات أو منتجات محددة"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "مفصولة بفواصل، مثل 12، 48."
+
+msgid "Product categories"
+msgstr "تصنيفات المنتجات"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"يُطبّق على صفحات المنتجات وصفحات التصنيفات. اترك الكل دون تحديد لكل التصنيفات."
+
+msgid "Ticked categories are"
+msgstr "التصنيفات المحددة هي"
+
+msgid "The only ones shown"
+msgstr "الوحيدة المعروضة"
+
+msgid "Hidden"
+msgstr "مخفي"
+
+msgid "Visitors and devices"
+msgstr "الزوار والأجهزة"
+
+msgid "Show to"
+msgstr "العرض لـ"
+
+msgid "Everyone"
+msgstr "الجميع"
+
+msgid "Logged-in customers"
+msgstr "العملاء المسجلين"
+
+msgid "Guests"
+msgstr "الزوار"
+
+msgid "Devices"
+msgstr "الأجهزة"
+
+msgid "Desktop"
+msgstr "سطح المكتب"
+
+msgid "Tablet"
+msgstr "جهاز لوحي"
+
+msgid "Mobile"
+msgstr "الجوال"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr ""
+"تعتمد قواعد الأجهزة على عرض الشاشة، لذا تعمل مع التخزين المؤقت للصفحات."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"تعرض المعاينة الإضافة دائمًا لتواصل التصميم. تُطبَّق القواعد على الزوار بعد "
+"الحفظ."
+
+msgid "Search texts"
+msgstr "البحث في النصوص"
+
+msgid "Search texts…"
+msgstr "البحث في النصوص…"
+
+msgid "Only changed"
+msgstr "المعدّلة فقط"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"كل كلمة يراها المتسوقون. اترك الحقل فارغًا لاستخدام الافتراضي الذي يتبع لغة "
+"موقعك."
+
+msgid "General"
+msgstr "عام"
+
+msgid "Export"
+msgstr "تصدير"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy "
+"them to another site."
+msgstr ""
+"نزّل التصميم والمواضع والقواعد والنصوص المحفوظة كملف JSON لنسخها إلى موقع آخر."
+
+msgid "Download JSON"
+msgstr "تنزيل JSON"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr "اختر ملفًا مُصدّرًا أو الصق محتواه. يتغير فقط ما يحتويه الملف."
+
+msgid "JSON file"
+msgstr "ملف JSON"
+
+msgid "Or paste JSON"
+msgstr "أو الصق JSON"
+
+msgid "Reset"
+msgstr "إعادة التعيين"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"يعيد كل إعداد تصميم وموضع وقاعدة ونص في هذه الصفحة إلى الافتراضي. لا تتأثر "
+"إعدادات الإضافة الأخرى."
+
+msgid "Reset to defaults"
+msgstr "الإعادة إلى الافتراضي"
+
+msgid "Live preview"
+msgstr "معاينة مباشرة"
+
+msgid "Preview page"
+msgstr "صفحة المعاينة"
+
+msgid "Preview width"
+msgstr "عرض المعاينة"
+
+msgid "Refresh"
+msgstr "تحديث"
+
+msgid "Live preview of your store"
+msgstr "معاينة مباشرة لمتجرك"
+
+msgid "Layout"
+msgstr "التخطيط"
+
+msgid "Layout template"
+msgstr "قالب التخطيط"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors. "
+"Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"كل تخطيط يرتب الأجزاء في الصفحة بشكل مختلف، لا الألوان فقط. اختر واحدًا وراقب "
+"المعاينة؛ لا يُنشر إلا عند الحفظ."
+
+msgid "Color and type presets"
+msgstr "إعدادات الألوان والخطوط الجاهزة"
+
+msgid "(one)"
+msgstr "(واحد)"
+
+msgid "(several)"
+msgstr "(عدة)"
+
+msgid "Analytics"
+msgstr "التحليلات"
+
+msgid "Insights"
+msgstr "رؤى"
+
+msgid "Pro features"
+msgstr "ميزات Pro"
+
+msgid "Widgets & placement"
+msgstr "الأدوات والموضع"

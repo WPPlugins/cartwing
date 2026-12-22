@@ -1,0 +1,481 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: ko_KR\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Primary color"
+msgstr "기본 색상"
+
+msgid "Main buttons and highlights."
+msgstr "주요 버튼과 강조 요소."
+
+msgid "Text on primary"
+msgstr "기본 색상 위 텍스트"
+
+msgid "Text and icons on primary buttons."
+msgstr "기본 버튼 위의 텍스트와 아이콘."
+
+msgid "Accent color"
+msgstr "강조 색상"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "배지, 하트, 진행 표시, 작은 강조 요소."
+
+msgid "Text color"
+msgstr "텍스트 색상"
+
+msgid "Secondary text"
+msgstr "보조 텍스트"
+
+msgid "Background"
+msgstr "배경"
+
+msgid "Panels, drawers and popups."
+msgstr "패널, 서랍, 팝업."
+
+msgid "Borders and dividers"
+msgstr "테두리와 구분선"
+
+msgid "Font"
+msgstr "글꼴"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr "'테마 따르기'는 테마의 글꼴을 사용해 플러그인이 자연스럽게 어울리게 합니다."
+
+msgid "Inherit from theme"
+msgstr "테마 따르기"
+
+msgid "System UI"
+msgstr "시스템 UI"
+
+msgid "Serif"
+msgstr "세리프"
+
+msgid "Rounded"
+msgstr "둥근 글꼴"
+
+msgid "Custom font stack"
+msgstr "사용자 지정 글꼴 스택"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr "예: \"Heebo\", Arial, sans-serif. 글꼴은 테마에서 이미 불러와야 합니다."
+
+msgid "Base text size"
+msgstr "기본 텍스트 크기"
+
+msgid "Empty follows the theme."
+msgstr "비워 두면 테마를 따릅니다."
+
+msgid "Title size"
+msgstr "제목 크기"
+
+msgid "Empty uses the default."
+msgstr "비워 두면 기본값을 사용합니다."
+
+msgid "Corner radius"
+msgstr "모서리 반경"
+
+msgid "Shadow"
+msgstr "그림자"
+
+msgid "Default"
+msgstr "기본값"
+
+msgid "None"
+msgstr "없음"
+
+msgid "Soft"
+msgstr "부드럽게"
+
+msgid "Medium"
+msgstr "보통"
+
+msgid "Strong"
+msgstr "강하게"
+
+msgid "Spacing"
+msgstr "간격"
+
+msgid "Compact"
+msgstr "좁게"
+
+msgid "Normal"
+msgstr "보통"
+
+msgid "Roomy"
+msgstr "넓게"
+
+msgid "Minimal"
+msgstr "미니멀"
+
+msgid "Black and white, square corners, flat."
+msgstr "흑백, 각진 모서리, 평면."
+
+msgid "Luxe"
+msgstr "럭셔리"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "따뜻한 아이보리, 골드 포인트, 세리프 서체."
+
+msgid "Bold"
+msgstr "강렬"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "강한 색상, 큰 버튼, 선명한 그림자."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "파스텔 톤, 둥근 모서리, 여유로운 느낌."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "%s 또는 %d 자리 표시자는 그대로 두세요. 값으로 바뀝니다."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "죄송합니다. 이 작업을 할 권한이 없습니다."
+
+msgid "Home page"
+msgstr "홈페이지"
+
+msgid "Shop page"
+msgstr "상점 페이지"
+
+msgid "Product pages"
+msgstr "상품 페이지"
+
+msgid "Product categories and tags"
+msgstr "상품 카테고리와 태그"
+
+msgid "Cart"
+msgstr "장바구니"
+
+msgid "My account"
+msgstr "내 계정"
+
+msgid "Other pages"
+msgstr "기타 페이지"
+
+msgid "Blog posts and archives"
+msgstr "블로그 글과 아카이브"
+
+msgid "Search results"
+msgstr "검색 결과"
+
+msgid "%s: Design & Texts"
+msgstr "%s: 디자인 및 텍스트"
+
+msgid "Design"
+msgstr "디자인"
+
+msgid "Unsaved changes"
+msgstr "저장되지 않은 변경 사항"
+
+msgid "All changes saved"
+msgstr "모든 변경 사항이 저장되었습니다"
+
+msgid "Template applied. Save to keep it."
+msgstr "템플릿이 적용되었습니다. 유지하려면 저장하세요."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr "이 플러그인의 모든 디자인 설정과 텍스트를 기본값으로 재설정할까요? 되돌릴 수 없습니다."
+
+msgid "Updating preview…"
+msgstr "미리보기 업데이트 중…"
+
+msgid "customized"
+msgstr "사용자 지정됨"
+
+msgid "No texts match your search."
+msgstr "검색과 일치하는 텍스트가 없습니다."
+
+msgid "You have unsaved changes."
+msgstr "저장하지 않은 변경 사항이 있습니다."
+
+msgid "Clear %s"
+msgstr "%s 지우기"
+
+msgid "Auto"
+msgstr "자동"
+
+msgid "Templates"
+msgstr "템플릿"
+
+msgid "Colors & type"
+msgstr "색상 및 글꼴"
+
+msgid "Position"
+msgstr "위치"
+
+msgid "Display rules"
+msgstr "표시 규칙"
+
+msgid "Texts"
+msgstr "텍스트"
+
+msgid "Import & export"
+msgstr "가져오기 및 내보내기"
+
+msgid "Design and texts saved."
+msgstr "디자인과 텍스트가 저장되었습니다."
+
+msgid "Everything is back to the defaults."
+msgstr "모든 항목이 기본값으로 돌아갔습니다."
+
+msgid "Settings imported."
+msgstr "설정을 가져왔습니다."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr "이 파일은 이 플러그인의 유효한 내보내기 파일이 아닙니다. 변경된 것은 없습니다."
+
+msgid "Design & Texts"
+msgstr "디자인 및 텍스트"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr "어떤 테마에도 맞출 수 있습니다. 변경 사항은 미리보기에 바로 보이며 저장해야 공개됩니다."
+
+msgid "Other settings"
+msgstr "기타 설정"
+
+msgid "Design sections"
+msgstr "디자인 섹션"
+
+msgid "Start from a template"
+msgstr "템플릿으로 시작"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"템플릿은 색상, 글꼴, 모서리, 그림자, 간격을 한 번에 설정합니다. 이후 '색상 및 글꼴'에서 세부 조정하세요. 저장하기 전까지는 "
+"아무것도 공개되지 않습니다."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr "팁: '테마 따르기' 글꼴과 빈 색상을 사용하면 플러그인이 자동으로 테마를 따릅니다."
+
+msgid "Colors"
+msgstr "색상"
+
+msgid "Typography"
+msgstr "타이포그래피"
+
+msgid "Shape and depth"
+msgstr "모양과 깊이"
+
+msgid "Side offset"
+msgstr "측면 간격"
+
+msgid "Distance from the screen edge."
+msgstr "화면 가장자리로부터의 거리."
+
+msgid "Vertical offset"
+msgstr "세로 간격"
+
+msgid "Distance from the top or bottom edge."
+msgstr "위쪽 또는 아래쪽 가장자리로부터의 거리."
+
+msgid "Stacking order (z-index)"
+msgstr "쌓임 순서 (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr "테마 헤더나 채팅 위젯이 이 요소를 가리면 값을 높이세요. 비워 두면 기본값을 사용합니다."
+
+msgid "Pages"
+msgstr "페이지"
+
+msgid "Show on"
+msgstr "표시 위치"
+
+msgid "Every page"
+msgstr "모든 페이지"
+
+msgid "Only these"
+msgstr "이 페이지만"
+
+msgid "All except these"
+msgstr "이 페이지를 제외한 전체"
+
+msgid "Page types"
+msgstr "페이지 유형"
+
+msgid "Specific page, post or product IDs"
+msgstr "특정 페이지, 글 또는 상품 ID"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "쉼표로 구분, 예: 12, 48."
+
+msgid "Product categories"
+msgstr "상품 카테고리"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr "상품 페이지와 카테고리 페이지에 적용됩니다. 모든 카테고리에 표시하려면 모두 선택 해제하세요."
+
+msgid "Ticked categories are"
+msgstr "선택한 카테고리는"
+
+msgid "The only ones shown"
+msgstr "이 카테고리에만 표시"
+
+msgid "Hidden"
+msgstr "숨김"
+
+msgid "Visitors and devices"
+msgstr "방문자와 기기"
+
+msgid "Show to"
+msgstr "표시 대상"
+
+msgid "Everyone"
+msgstr "모든 사람"
+
+msgid "Logged-in customers"
+msgstr "로그인한 고객"
+
+msgid "Guests"
+msgstr "비회원"
+
+msgid "Devices"
+msgstr "기기"
+
+msgid "Desktop"
+msgstr "데스크톱"
+
+msgid "Tablet"
+msgstr "태블릿"
+
+msgid "Mobile"
+msgstr "모바일"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr "기기 규칙은 화면 너비를 사용하므로 페이지 캐시에서도 작동합니다."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr "디자인을 계속할 수 있도록 미리보기에는 항상 플러그인이 표시됩니다. 규칙은 저장 후 방문자에게 적용됩니다."
+
+msgid "Search texts"
+msgstr "텍스트 검색"
+
+msgid "Search texts…"
+msgstr "텍스트 검색…"
+
+msgid "Only changed"
+msgstr "변경된 항목만"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr "고객이 보는 모든 문구. 필드를 비워 두면 사이트 언어에 맞는 기본값이 사용됩니다."
+
+msgid "General"
+msgstr "일반"
+
+msgid "Export"
+msgstr "내보내기"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr "저장된 디자인, 위치, 규칙, 텍스트를 JSON 파일로 내려받아 다른 사이트에 복사할 수 있습니다."
+
+msgid "Download JSON"
+msgstr "JSON 다운로드"
+
+msgid "Import"
+msgstr "가져오기"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr "내보낸 파일을 선택하거나 내용을 붙여넣으세요. 파일에 포함된 항목만 변경됩니다."
+
+msgid "JSON file"
+msgstr "JSON 파일"
+
+msgid "Or paste JSON"
+msgstr "또는 JSON 붙여넣기"
+
+msgid "Reset"
+msgstr "재설정"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr "이 페이지의 모든 디자인 설정, 위치, 규칙, 텍스트를 기본값으로 되돌립니다. 플러그인의 다른 설정은 바뀌지 않습니다."
+
+msgid "Reset to defaults"
+msgstr "기본값으로 재설정"
+
+msgid "Save changes"
+msgstr "변경사항 저장"
+
+msgid "Live preview"
+msgstr "실시간 미리보기"
+
+msgid "Preview page"
+msgstr "미리보기 페이지"
+
+msgid "Preview width"
+msgstr "미리보기 너비"
+
+msgid "Refresh"
+msgstr "새로고침"
+
+msgid "Live preview of your store"
+msgstr "스토어 실시간 미리보기"
+
+msgid "Layout"
+msgstr "레이아웃"
+
+msgid "Layout template"
+msgstr "레이아웃 템플릿"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr "레이아웃마다 색상뿐 아니라 페이지 구성도 달라집니다. 하나를 고르고 미리보기를 확인하세요. 저장해야 공개됩니다."
+
+msgid "Color and type presets"
+msgstr "색상 및 글꼴 프리셋"
+
+msgid "A product page"
+msgstr "상품 페이지"
+
+msgid "(one)"
+msgstr "(하나)"
+
+msgid "(several)"
+msgstr "(여러 개)"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Analytics"
+msgstr "분석"
+
+msgid "Insights"
+msgstr "인사이트"
+
+msgid "Pro features"
+msgstr "Pro 기능"
+
+msgid "Widgets & placement"
+msgstr "위젯 및 배치"

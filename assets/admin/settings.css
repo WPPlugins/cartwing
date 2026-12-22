@@ -1,0 +1,31 @@
+/*! Cartwing: settings screen | GPLv2+ */
+.gtsc-admin .gta-layout--preview{grid-template-columns:208px minmax(0,1fr) 380px}
+@media (max-width:1400px){.gtsc-admin .gta-layout--preview{grid-template-columns:200px minmax(0,1fr) 340px}}
+@media (max-width:1280px){.gtsc-admin .gta-layout--preview{grid-template-columns:200px minmax(0,1fr)}}
+@media (max-width:960px){.gtsc-admin .gta-layout--preview{grid-template-columns:minmax(0,1fr)}}
+.gtsc-admin .gta-preview__stage{padding:0;display:flex;flex-direction:column;background:#fff}
+.gtsc-pv-tabs{align-self:stretch;margin:12px 12px 4px}
+.gtsc-pv-tabs label{flex:1;text-align:center}
+.gtsc-pv-wrap{display:flex;flex-direction:column}
+.gtsc-pv-wrap .gtsc--preview{height:600px;max-height:calc(100vh - 200px);min-height:460px}
+
+.gtsc-pv-wrap .gtsc-item{animation:none}
+.gtsc-pv-wrap .gtsc button,.gtsc-pv-wrap .gtsc .gtsc-cta,.gtsc-pv-wrap .gtsc-checkout{pointer-events:none}
+.gtsc-pv-fab{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-top:1px solid #EFEBE4;font-size:12.5px;font-weight:600;color:#5F5B53}
+.gtsc-pv-fab .gtsc-fab{position:relative;inset:auto;transform:none;flex:none;max-width:64px;max-height:64px}
+.gtsc-admin .gtsc-note{margin:0 0 12px;color:#5F5B53;font-size:13px}
+.gtsc-admin .gtsc-note code{font-size:12px;padding:2px 6px;border-radius:6px;background:#F8F5F0}
+.gtsc-checks{display:flex;flex-wrap:wrap;gap:6px}
+.gtsc-check{position:relative;display:inline-flex;cursor:pointer}
+.gtsc-check input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.gtsc-check span{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border:1px solid #E3DED5;border-radius:999px;background:#fff;font-size:13px;color:#16140F;transition:background-color .15s cubic-bezier(.22,1,.36,1),border-color .15s,color .15s}
+.gtsc-check input:checked+span{background:#16140F;border-color:#16140F;color:#fff}
+.gtsc-check input:focus-visible+span{box-shadow:0 0 0 2px #fff,0 0 0 4px #7D5D00}
+.gtsc-color-opt .gta-color__sw.is-auto{background:#fff!important;border-style:dashed}
+.gtsc-color-opt .gta-color__sw.is-auto input{opacity:0}
+.gtsc-admin .gta-input::placeholder,.gtsc-admin .gta-textarea::placeholder{color:#6B665D;opacity:1}
+.gtsc-color-opt .gta-input::placeholder{text-transform:none;font-family:inherit}
+.gtsc-import{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.gtsc-import input[type=file]{max-width:100%;font-size:13px}
+
+.gtsc-check--icon span{gap:8px;padding:0 12px 0 5px}.gtsc-check__ico{display:inline-flex;font-style:normal;line-height:0}.gtsc-check__ico svg{width:38px;height:24px;border-radius:4px;display:block}.gtsc-check--icon input:checked+span{background:#16140F}.gtsc-check--icon input:checked+span .gtsc-check__ico svg{box-shadow:0 0 0 1px #fff}

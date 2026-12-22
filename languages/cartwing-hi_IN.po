@@ -1,0 +1,508 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: hi_IN\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Primary color"
+msgstr "मुख्य रंग"
+
+msgid "Main buttons and highlights."
+msgstr "मुख्य बटन और हाइलाइट।"
+
+msgid "Text on primary"
+msgstr "मुख्य रंग पर टेक्स्ट"
+
+msgid "Text and icons on primary buttons."
+msgstr "मुख्य बटनों पर टेक्स्ट और आइकन।"
+
+msgid "Accent color"
+msgstr "एक्सेंट रंग"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "बैज, दिल, प्रगति और छोटे हाइलाइट।"
+
+msgid "Text color"
+msgstr "टेक्स्ट का रंग"
+
+msgid "Secondary text"
+msgstr "द्वितीयक टेक्स्ट"
+
+msgid "Background"
+msgstr "पृष्ठभूमि"
+
+msgid "Panels, drawers and popups."
+msgstr "पैनल, ड्रॉअर और पॉपअप।"
+
+msgid "Borders and dividers"
+msgstr "बॉर्डर और विभाजक"
+
+msgid "Font"
+msgstr "फ़ॉन्ट"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr ""
+"\"थीम से लें\" आपकी थीम का फ़ॉन्ट इस्तेमाल करता है, ताकि प्लगइन घुल-मिल जाए।"
+
+msgid "Inherit from theme"
+msgstr "थीम से लें"
+
+msgid "System UI"
+msgstr "सिस्टम UI"
+
+msgid "Serif"
+msgstr "सेरिफ़"
+
+msgid "Rounded"
+msgstr "गोलाकार"
+
+msgid "Custom font stack"
+msgstr "कस्टम फ़ॉन्ट स्टैक"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"उदाहरण: \"Heebo\", Arial, sans-serif. फ़ॉन्ट आपकी थीम द्वारा पहले से लोड "
+"होना चाहिए।"
+
+msgid "Base text size"
+msgstr "मूल टेक्स्ट आकार"
+
+msgid "Empty follows the theme."
+msgstr "खाली होने पर थीम का पालन करता है।"
+
+msgid "Title size"
+msgstr "शीर्षक आकार"
+
+msgid "Empty uses the default."
+msgstr "खाली होने पर डिफ़ॉल्ट इस्तेमाल होता है।"
+
+msgid "Corner radius"
+msgstr "कोनों की गोलाई"
+
+msgid "Shadow"
+msgstr "छाया"
+
+msgid "Default"
+msgstr "डिफ़ॉल्ट"
+
+msgid "None"
+msgstr "कोई नहीं"
+
+msgid "Soft"
+msgstr "हल्की"
+
+msgid "Medium"
+msgstr "मध्यम"
+
+msgid "Strong"
+msgstr "गहरी"
+
+msgid "Spacing"
+msgstr "अंतराल"
+
+msgid "Compact"
+msgstr "सघन"
+
+msgid "Normal"
+msgstr "सामान्य"
+
+msgid "Roomy"
+msgstr "खुला-खुला"
+
+msgid "Minimal"
+msgstr "मिनिमल"
+
+msgid "Black and white, square corners, flat."
+msgstr "काला-सफ़ेद, चौकोर कोने, सपाट।"
+
+msgid "Luxe"
+msgstr "लक्ज़री"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "गर्म हाथीदांत रंग, सुनहरा एक्सेंट, सेरिफ़ अक्षर।"
+
+msgid "Bold"
+msgstr "बोल्ड"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "गहरा रंग, बड़े बटन, साफ़ छायाएँ।"
+
+msgid "Pastel tones, round corners, airy."
+msgstr "पेस्टल रंग, गोल कोने, हवादार।"
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "%s या %d प्लेसहोल्डर रखें: इसे एक मान से बदला जाता है।"
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "क्षमा करें, आपको यह करने की अनुमति नहीं है।"
+
+msgid "Home page"
+msgstr "होम पेज"
+
+msgid "Shop page"
+msgstr "शॉप पेज"
+
+msgid "Product pages"
+msgstr "उत्पाद पेज"
+
+msgid "Product categories and tags"
+msgstr "उत्पाद श्रेणियाँ और टैग"
+
+msgid "Cart"
+msgstr "कार्ट"
+
+msgid "My account"
+msgstr "मेरा खाता"
+
+msgid "Other pages"
+msgstr "अन्य पेज"
+
+msgid "Blog posts and archives"
+msgstr "ब्लॉग पोस्ट और आर्काइव"
+
+msgid "Search results"
+msgstr "खोज परिणाम"
+
+msgid "%s: Design & Texts"
+msgstr "%s: डिज़ाइन और टेक्स्ट"
+
+msgid "Design"
+msgstr "डिज़ाइन"
+
+msgid "Unsaved changes"
+msgstr "बिना सहेजे बदलाव"
+
+msgid "All changes saved"
+msgstr "सभी बदलाव सहेजे गए"
+
+msgid "Template applied. Save to keep it."
+msgstr "टेम्पलेट लागू हुआ। इसे रखने के लिए सहेजें।"
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"इस प्लगइन की सभी डिज़ाइन सेटिंग्स और टेक्स्ट डिफ़ॉल्ट पर रीसेट करें? इसे "
+"पूर्ववत नहीं किया जा सकता।"
+
+msgid "Updating preview…"
+msgstr "पूर्वावलोकन अपडेट हो रहा है…"
+
+msgid "customized"
+msgstr "अनुकूलित"
+
+msgid "No texts match your search."
+msgstr "आपकी खोज से कोई टेक्स्ट मेल नहीं खाता।"
+
+msgid "You have unsaved changes."
+msgstr "आपके पास बिना सहेजे बदलाव हैं।"
+
+msgid "Clear %s"
+msgstr "%s साफ़ करें"
+
+msgid "Auto"
+msgstr "ऑटो"
+
+msgid "Templates"
+msgstr "टेम्पलेट"
+
+msgid "Colors & type"
+msgstr "रंग और फ़ॉन्ट"
+
+msgid "Position"
+msgstr "स्थिति"
+
+msgid "Display rules"
+msgstr "दिखाने के नियम"
+
+msgid "Texts"
+msgstr "टेक्स्ट"
+
+msgid "Import & export"
+msgstr "इम्पोर्ट और एक्सपोर्ट"
+
+msgid "Design and texts saved."
+msgstr "डिज़ाइन और टेक्स्ट सहेजे गए।"
+
+msgid "Everything is back to the defaults."
+msgstr "सब कुछ डिफ़ॉल्ट पर लौट आया है।"
+
+msgid "Settings imported."
+msgstr "सेटिंग्स इम्पोर्ट हुईं।"
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr "यह फ़ाइल इस प्लगइन के लिए मान्य एक्सपोर्ट नहीं है। कुछ नहीं बदला गया।"
+
+msgid "Design & Texts"
+msgstr "डिज़ाइन और टेक्स्ट"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr ""
+"इसे किसी भी थीम के अनुरूप बनाएँ। बदलाव पूर्वावलोकन में तुरंत दिखते हैं और "
+"केवल सहेजने पर सार्वजनिक होते हैं।"
+
+msgid "Other settings"
+msgstr "अन्य सेटिंग्स"
+
+msgid "Design sections"
+msgstr "डिज़ाइन अनुभाग"
+
+msgid "Start from a template"
+msgstr "टेम्पलेट से शुरू करें"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"टेम्पलेट एक क्लिक में रंग, फ़ॉन्ट, कोने, छाया और अंतराल सेट करता है। बाद में"
+" \"रंग और फ़ॉन्ट\" में बारीकी से बदलें। सहेजने तक कुछ भी सार्वजनिक नहीं "
+"होता।"
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"सुझाव: \"थीम से लें\" फ़ॉन्ट और खाली रंग प्लगइन को अपने आप आपकी थीम के "
+"अनुसार चलाते हैं।"
+
+msgid "Colors"
+msgstr "रंग"
+
+msgid "Typography"
+msgstr "टाइपोग्राफ़ी"
+
+msgid "Shape and depth"
+msgstr "आकार और गहराई"
+
+msgid "Side offset"
+msgstr "साइड दूरी"
+
+msgid "Distance from the screen edge."
+msgstr "स्क्रीन के किनारे से दूरी।"
+
+msgid "Vertical offset"
+msgstr "ऊर्ध्वाधर दूरी"
+
+msgid "Distance from the top or bottom edge."
+msgstr "ऊपरी या निचले किनारे से दूरी।"
+
+msgid "Stacking order (z-index)"
+msgstr "स्टैकिंग क्रम (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"अगर थीम हेडर या चैट विजेट इस तत्व को ढक रहा हो तो इसे बढ़ाएँ। खाली होने पर "
+"डिफ़ॉल्ट इस्तेमाल होता है।"
+
+msgid "Pages"
+msgstr "पेज"
+
+msgid "Show on"
+msgstr "यहाँ दिखाएँ"
+
+msgid "Every page"
+msgstr "हर पेज"
+
+msgid "Only these"
+msgstr "केवल ये"
+
+msgid "All except these"
+msgstr "इनके अलावा सभी"
+
+msgid "Page types"
+msgstr "पेज प्रकार"
+
+msgid "Specific page, post or product IDs"
+msgstr "विशिष्ट पेज, पोस्ट या उत्पाद ID"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "कॉमा से अलग, जैसे 12, 48।"
+
+msgid "Product categories"
+msgstr "उत्पाद श्रेणियाँ"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"उत्पाद पेजों और श्रेणी पेजों पर लागू। हर श्रेणी के लिए सभी को अनचेक छोड़ें।"
+
+msgid "Ticked categories are"
+msgstr "चुनी गई श्रेणियाँ"
+
+msgid "The only ones shown"
+msgstr "केवल यही दिखाई जाती हैं"
+
+msgid "Hidden"
+msgstr "छिपी हुई"
+
+msgid "Visitors and devices"
+msgstr "विज़िटर और डिवाइस"
+
+msgid "Show to"
+msgstr "इन्हें दिखाएँ"
+
+msgid "Everyone"
+msgstr "सभी"
+
+msgid "Logged-in customers"
+msgstr "लॉग-इन ग्राहक"
+
+msgid "Guests"
+msgstr "मेहमान"
+
+msgid "Devices"
+msgstr "डिवाइस"
+
+msgid "Desktop"
+msgstr "डेस्कटॉप"
+
+msgid "Tablet"
+msgstr "टैबलेट"
+
+msgid "Mobile"
+msgstr "मोबाइल"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr ""
+"डिवाइस नियम स्क्रीन की चौड़ाई इस्तेमाल करते हैं, इसलिए पेज कैशिंग के साथ भी "
+"काम करते हैं।"
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"पूर्वावलोकन हमेशा प्लगइन दिखाता है, ताकि आप डिज़ाइन जारी रख सकें। नियम "
+"सहेजने के बाद विज़िटरों पर लागू होते हैं।"
+
+msgid "Search texts"
+msgstr "टेक्स्ट खोजें"
+
+msgid "Search texts…"
+msgstr "टेक्स्ट खोजें…"
+
+msgid "Only changed"
+msgstr "केवल बदले हुए"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"ग्राहक जो भी शब्द देखते हैं। डिफ़ॉल्ट इस्तेमाल करने के लिए फ़ील्ड खाली "
+"छोड़ें, जो आपकी साइट की भाषा का पालन करता है।"
+
+msgid "General"
+msgstr "सामान्य"
+
+msgid "Export"
+msgstr "एक्सपोर्ट करें"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr ""
+"सहेजा गया डिज़ाइन, स्थितियाँ, नियम और टेक्स्ट किसी दूसरी साइट पर कॉपी करने "
+"के लिए JSON फ़ाइल के रूप में डाउनलोड करें।"
+
+msgid "Download JSON"
+msgstr "JSON डाउनलोड करें"
+
+msgid "Import"
+msgstr "इम्पोर्ट करें"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr ""
+"एक्सपोर्ट की गई फ़ाइल चुनें या उसकी सामग्री पेस्ट करें। केवल फ़ाइल में मौजूद"
+" चीज़ें बदलती हैं।"
+
+msgid "JSON file"
+msgstr "JSON फ़ाइल"
+
+msgid "Or paste JSON"
+msgstr "या JSON पेस्ट करें"
+
+msgid "Reset"
+msgstr "रीसेट"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"इस पेज की हर डिज़ाइन सेटिंग, स्थिति, नियम और टेक्स्ट को डिफ़ॉल्ट पर लौटाता "
+"है। प्लगइन की अन्य सेटिंग्स नहीं छुई जातीं।"
+
+msgid "Reset to defaults"
+msgstr "डिफ़ॉल्ट पर रीसेट करें"
+
+msgid "Save changes"
+msgstr "बदलाव सहेजें"
+
+msgid "Live preview"
+msgstr "लाइव प्रीव्यू"
+
+msgid "Preview page"
+msgstr "पूर्वावलोकन पेज"
+
+msgid "Preview width"
+msgstr "प्रीव्यू चौड़ाई"
+
+msgid "Refresh"
+msgstr "रीफ़्रेश"
+
+msgid "Live preview of your store"
+msgstr "आपके स्टोर का लाइव पूर्वावलोकन"
+
+msgid "Layout"
+msgstr "लेआउट"
+
+msgid "Layout template"
+msgstr "लेआउट टेम्पलेट"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"हर लेआउट पेज पर हिस्सों को अलग ढंग से रखता है, केवल रंग नहीं बदलता। एक चुनें"
+" और पूर्वावलोकन देखें; यह केवल सहेजने पर सार्वजनिक होता है।"
+
+msgid "Color and type presets"
+msgstr "रंग और फ़ॉन्ट प्रीसेट"
+
+msgid "A product page"
+msgstr "एक उत्पाद पेज"
+
+msgid "(one)"
+msgstr "(एक)"
+
+msgid "(several)"
+msgstr "(कई)"
+
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+msgid "Analytics"
+msgstr "एनालिटिक्स"
+
+msgid "Insights"
+msgstr "इनसाइट्स"
+
+msgid "Pro features"
+msgstr "Pro सुविधाएँ"
+
+msgid "Widgets & placement"
+msgstr "विजेट और स्थान"

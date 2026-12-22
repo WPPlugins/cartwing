@@ -1,0 +1,511 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: uk\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Primary color"
+msgstr "Основний колір"
+
+msgid "Main buttons and highlights."
+msgstr "Головні кнопки та виділення."
+
+msgid "Text on primary"
+msgstr "Текст на основному кольорі"
+
+msgid "Text and icons on primary buttons."
+msgstr "Текст і значки на основних кнопках."
+
+msgid "Accent color"
+msgstr "Акцентний колір"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "Значки, сердечка, прогрес і дрібні виділення."
+
+msgid "Text color"
+msgstr "Колір тексту"
+
+msgid "Secondary text"
+msgstr "Другорядний текст"
+
+msgid "Background"
+msgstr "Тло"
+
+msgid "Panels, drawers and popups."
+msgstr "Панелі, висувні вікна та спливні вікна."
+
+msgid "Borders and dividers"
+msgstr "Рамки та роздільники"
+
+msgid "Font"
+msgstr "Шрифт"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr ""
+"«Як у темі» використовує шрифт вашої теми, щоб плагін виглядав органічно."
+
+msgid "Inherit from theme"
+msgstr "Як у темі"
+
+msgid "System UI"
+msgstr "Системний"
+
+msgid "Serif"
+msgstr "Із зарубками"
+
+msgid "Rounded"
+msgstr "Заокруглений"
+
+msgid "Custom font stack"
+msgstr "Власний набір шрифтів"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"Наприклад: \"Heebo\", Arial, sans-serif. Шрифт уже має завантажуватися вашою"
+" темою."
+
+msgid "Base text size"
+msgstr "Базовий розмір тексту"
+
+msgid "Empty follows the theme."
+msgstr "Порожньо — як у темі."
+
+msgid "Title size"
+msgstr "Розмір заголовка"
+
+msgid "Empty uses the default."
+msgstr "Порожньо — значення за замовчуванням."
+
+msgid "Corner radius"
+msgstr "Радіус кутів"
+
+msgid "Shadow"
+msgstr "Тінь"
+
+msgid "Default"
+msgstr "За замовчуванням"
+
+msgid "None"
+msgstr "Немає"
+
+msgid "Soft"
+msgstr "М’яка"
+
+msgid "Medium"
+msgstr "Середня"
+
+msgid "Strong"
+msgstr "Сильна"
+
+msgid "Spacing"
+msgstr "Відступи"
+
+msgid "Compact"
+msgstr "Компактні"
+
+msgid "Normal"
+msgstr "Звичайні"
+
+msgid "Roomy"
+msgstr "Просторі"
+
+msgid "Minimal"
+msgstr "Мінімалізм"
+
+msgid "Black and white, square corners, flat."
+msgstr "Чорно-білий, прямі кути, пласкі елементи."
+
+msgid "Luxe"
+msgstr "Люкс"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "Тепла слонова кістка, золотий акцент, шрифт із зарубками."
+
+msgid "Bold"
+msgstr "Яскравий"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "Насичений колір, великі кнопки, чіткі тіні."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "Пастельні тони, заокруглені кути, легкість."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "Збережіть заповнювач %s або %d: його буде замінено значенням."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Вибачте, у вас немає прав на цю дію."
+
+msgid "Home page"
+msgstr "Головна сторінка"
+
+msgid "Shop page"
+msgstr "Сторінка магазину"
+
+msgid "Product pages"
+msgstr "Сторінки товарів"
+
+msgid "Product categories and tags"
+msgstr "Категорії та мітки товарів"
+
+msgid "Cart"
+msgstr "Кошик"
+
+msgid "My account"
+msgstr "Мій обліковий запис"
+
+msgid "Other pages"
+msgstr "Інші сторінки"
+
+msgid "Blog posts and archives"
+msgstr "Записи блогу та архіви"
+
+msgid "Search results"
+msgstr "Результати пошуку"
+
+msgid "%s: Design & Texts"
+msgstr "%s: Дизайн і тексти"
+
+msgid "Design"
+msgstr "Дизайн"
+
+msgid "Unsaved changes"
+msgstr "Незбережені зміни"
+
+msgid "All changes saved"
+msgstr "Усі зміни збережено"
+
+msgid "Template applied. Save to keep it."
+msgstr "Шаблон застосовано. Збережіть, щоб залишити його."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"Скинути всі налаштування дизайну й тексти цього плагіна до типових? Цю дію "
+"не можна скасувати."
+
+msgid "Updating preview…"
+msgstr "Оновлення попереднього перегляду…"
+
+msgid "customized"
+msgstr "змінено"
+
+msgid "No texts match your search."
+msgstr "Жоден текст не відповідає пошуку."
+
+msgid "You have unsaved changes."
+msgstr "У вас є незбережені зміни."
+
+msgid "Clear %s"
+msgstr "Очистити %s"
+
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Templates"
+msgstr "Шаблони"
+
+msgid "Colors & type"
+msgstr "Кольори та шрифт"
+
+msgid "Position"
+msgstr "Положення"
+
+msgid "Display rules"
+msgstr "Правила показу"
+
+msgid "Texts"
+msgstr "Тексти"
+
+msgid "Import & export"
+msgstr "Імпорт і експорт"
+
+msgid "Design and texts saved."
+msgstr "Дизайн і тексти збережено."
+
+msgid "Everything is back to the defaults."
+msgstr "Усе повернуто до типових значень."
+
+msgid "Settings imported."
+msgstr "Налаштування імпортовано."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr ""
+"Цей файл не є коректним експортом для цього плагіна. Нічого не змінено."
+
+msgid "Design & Texts"
+msgstr "Дизайн і тексти"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr ""
+"Підлаштуйте під будь-яку тему. Зміни одразу видно в попередньому перегляді, "
+"а публікуються вони лише після збереження."
+
+msgid "Other settings"
+msgstr "Інші налаштування"
+
+msgid "Design sections"
+msgstr "Розділи дизайну"
+
+msgid "Start from a template"
+msgstr "Почати з шаблону"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"Шаблон задає кольори, шрифт, кути, тінь і відступи одним кліком. Потім "
+"доналаштуйте в «Кольори та шрифт». Нічого не публікується, доки ви не "
+"збережете."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"Порада: шрифт «Як у темі» та порожні кольори змушують плагін автоматично "
+"слідувати вашій темі."
+
+msgid "Colors"
+msgstr "Кольори"
+
+msgid "Typography"
+msgstr "Типографіка"
+
+msgid "Shape and depth"
+msgstr "Форма та глибина"
+
+msgid "Side offset"
+msgstr "Бічний відступ"
+
+msgid "Distance from the screen edge."
+msgstr "Відстань від краю екрана."
+
+msgid "Vertical offset"
+msgstr "Вертикальний відступ"
+
+msgid "Distance from the top or bottom edge."
+msgstr "Відстань від верхнього або нижнього краю."
+
+msgid "Stacking order (z-index)"
+msgstr "Порядок накладання (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"Збільште, якщо шапка теми або віджет чату перекриває цей елемент. Порожньо —"
+" значення за замовчуванням."
+
+msgid "Pages"
+msgstr "Сторінки"
+
+msgid "Show on"
+msgstr "Показувати на"
+
+msgid "Every page"
+msgstr "Усіх сторінках"
+
+msgid "Only these"
+msgstr "Лише цих"
+
+msgid "All except these"
+msgstr "Усіх, крім цих"
+
+msgid "Page types"
+msgstr "Типи сторінок"
+
+msgid "Specific page, post or product IDs"
+msgstr "ID конкретних сторінок, записів або товарів"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "Через кому, наприклад 12, 48."
+
+msgid "Product categories"
+msgstr "Категорії товарів"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"Діє на сторінках товарів і категорій. Не позначайте нічого, щоб показувати в"
+" усіх категоріях."
+
+msgid "Ticked categories are"
+msgstr "Позначені категорії"
+
+msgid "The only ones shown"
+msgstr "Єдині показані"
+
+msgid "Hidden"
+msgstr "Приховані"
+
+msgid "Visitors and devices"
+msgstr "Відвідувачі та пристрої"
+
+msgid "Show to"
+msgstr "Показувати"
+
+msgid "Everyone"
+msgstr "Усім"
+
+msgid "Logged-in customers"
+msgstr "Покупцям, що увійшли"
+
+msgid "Guests"
+msgstr "Гостям"
+
+msgid "Devices"
+msgstr "Пристрої"
+
+msgid "Desktop"
+msgstr "Комп’ютер"
+
+msgid "Tablet"
+msgstr "Планшет"
+
+msgid "Mobile"
+msgstr "Мобільний"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr ""
+"Правила пристроїв використовують ширину екрана, тож працюють і з кешуванням "
+"сторінок."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"Попередній перегляд завжди показує плагін, щоб ви могли продовжувати "
+"оформлення. Правила діють для відвідувачів після збереження."
+
+msgid "Search texts"
+msgstr "Пошук текстів"
+
+msgid "Search texts…"
+msgstr "Пошук текстів…"
+
+msgid "Only changed"
+msgstr "Лише змінені"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"Кожне слово, яке бачать покупці. Залиште поле порожнім, щоб використати "
+"типове значення мовою сайту."
+
+msgid "General"
+msgstr "Загальні"
+
+msgid "Export"
+msgstr "Експорт"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr ""
+"Завантажте збережені дизайн, положення, правила й тексти як JSON-файл, щоб "
+"перенести їх на інший сайт."
+
+msgid "Download JSON"
+msgstr "Завантажити JSON"
+
+msgid "Import"
+msgstr "Імпорт"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr ""
+"Виберіть експортований файл або вставте його вміст. Зміниться лише те, що є "
+"у файлі."
+
+msgid "JSON file"
+msgstr "JSON-файл"
+
+msgid "Or paste JSON"
+msgstr "Або вставте JSON"
+
+msgid "Reset"
+msgstr "Скидання"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"Повертає до типових значень усі налаштування дизайну, положення, правила й "
+"тексти на цій сторінці. Інші налаштування плагіна не змінюються."
+
+msgid "Reset to defaults"
+msgstr "Скинути до типових"
+
+msgid "Save changes"
+msgstr "Зберегти зміни"
+
+msgid "Live preview"
+msgstr "Живий перегляд"
+
+msgid "Preview page"
+msgstr "Сторінка попереднього перегляду"
+
+msgid "Preview width"
+msgstr "Ширина превʼю"
+
+msgid "Refresh"
+msgstr "Оновити"
+
+msgid "Live preview of your store"
+msgstr "Живий перегляд вашого магазину"
+
+msgid "Layout"
+msgstr "Макет"
+
+msgid "Layout template"
+msgstr "Шаблон макета"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"Кожен макет по-своєму розташовує елементи на сторінці, а не лише змінює "
+"кольори. Виберіть один і дивіться перегляд; він стане публічним лише після "
+"збереження."
+
+msgid "Color and type presets"
+msgstr "Набори кольорів і шрифтів"
+
+msgid "A product page"
+msgstr "Сторінка товару"
+
+msgid "(one)"
+msgstr "(один)"
+
+msgid "(several)"
+msgstr "(кілька)"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Analytics"
+msgstr "Аналітика"
+
+msgid "Insights"
+msgstr "Інсайти"
+
+msgid "Pro features"
+msgstr "Функції Pro"
+
+msgid "Widgets & placement"
+msgstr "Віджети та розміщення"

@@ -1,0 +1,2031 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Side Cart by Go Top 1.2.0\n"
+"Report-Msgid-Bugs-To: https://gotopplugins.com/\n"
+"Language: he_IL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: cartwing\n"
+
+#. Plugin Name of the plugin
+#: cartwing.php includes/class-gtsc-admin.php:100
+#: includes/class-gtsc-admin.php:305
+msgid "Cartwing"
+msgstr "Cartwing"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: cartwing.php
+msgid "https://gotopplugins.com/"
+msgstr "https://gotopplugins.com/"
+
+#. Description of the plugin
+#: cartwing.php
+msgid ""
+"A fast, accessible slide-out cart for WooCommerce built on the Store API. No "
+"cart fragments, no requests on page load."
+msgstr ""
+"סל צד מהיר ונגיש ל-WooCommerce המבוסס על ה-Store API. בלי cart fragments "
+"ובלי בקשות בטעינת העמוד."
+
+#. Author of the plugin
+#: cartwing.php
+msgid "Go Top Plugins"
+msgstr "Go Top Plugins"
+
+#: cartwing.php:67
+msgid "Cartwing requires WooCommerce to be installed and active."
+msgstr "התוסף Cartwing דורש ש-WooCommerce יהיה מותקן ופעיל."
+
+#: includes/class-gtsc-admin-ui.php:42
+msgid "Saving…"
+msgstr "שומר…"
+
+#: includes/class-gtsc-admin-ui.php:43
+msgid "Changes discarded"
+msgstr "השינויים בוטלו"
+
+#: includes/class-gtsc-admin-ui.php:52
+msgid "Unsaved changes"
+msgstr "יש שינויים שלא נשמרו"
+
+#: includes/class-gtsc-admin-ui.php:53
+msgid "Discard"
+msgstr "ביטול"
+
+#: includes/class-gtsc-admin-ui.php:54
+msgid "Save changes"
+msgstr "שמירת שינויים"
+
+#: includes/class-gtsc-admin-ui.php:77
+msgid "Active"
+msgstr "פעיל"
+
+#: includes/class-gtsc-admin-ui.php:77
+msgid "Inactive"
+msgstr "כבוי"
+
+#. translators: %s: version number
+#: includes/class-gtsc-admin-ui.php:84
+msgid "Version %s"
+msgstr "גרסה %s"
+
+#: includes/class-gtsc-admin-ui.php:90
+msgid "Get Pro"
+msgstr "לגרסת Pro"
+
+#: includes/class-gtsc-admin-ui.php:97
+msgid "Settings sections"
+msgstr "אזורי ההגדרות"
+
+#: includes/class-gtsc-admin-ui.php:110
+msgid "Preview"
+msgstr "תצוגה מקדימה"
+
+#: includes/class-gtsc-admin-ui.php:110
+msgid "Updates live"
+msgstr "מתעדכנת בזמן אמת"
+
+#: includes/class-gtsc-admin-ui.php:210
+msgid "Choose image"
+msgstr "בחירת תמונה"
+
+#: includes/class-gtsc-admin-ui.php:210 includes/class-gtsc-settings.php:497
+msgid "Remove"
+msgstr "הסרה"
+
+#: includes/class-gtsc-admin-ui.php:221
+msgid "Drag to reorder (arrow keys work too)"
+msgstr "גררו כדי לשנות סדר (אפשר גם עם החיצים)"
+
+#: includes/class-gtsc-admin-ui.php:225
+msgid "Delete row"
+msgstr "מחיקת שורה"
+
+#: includes/class-gtsc-admin-ui.php:234
+msgid "Add row"
+msgstr "הוספת שורה"
+
+#: includes/class-gtsc-admin-ui.php:242
+msgid "Learn about Pro"
+msgstr "על גרסת Pro"
+
+#: includes/class-gtsc-admin.php:90
+msgid "Settings"
+msgstr "הגדרות"
+
+#: includes/class-gtsc-admin.php:167 includes/class-gtsc-settings.php:247
+msgid "Automatic"
+msgstr "אוטומטי"
+
+#: includes/class-gtsc-admin.php:170
+msgid "Use automatic"
+msgstr "חזרה לאוטומטי"
+
+#: includes/class-gtsc-admin.php:213
+msgid "Amber Noir Eau de Parfum"
+msgstr "Amber Noir Eau de Parfum"
+
+#: includes/class-gtsc-admin.php:213
+msgid "50 ml"
+msgstr "50 מ״ל"
+
+#: includes/class-gtsc-admin.php:214
+msgid "Fleur Blanche Body Mist"
+msgstr "Fleur Blanche Body Mist"
+
+#: includes/class-gtsc-admin.php:214
+msgid "100 ml"
+msgstr "100 מ״ל"
+
+#. translators: %s: price of one item
+#: includes/class-gtsc-admin.php:225 includes/class-gtsc-frontend.php:429
+msgid "%s each"
+msgstr "%s ליחידה"
+
+#. translators: %s: price of one item
+#: includes/class-gtsc-admin.php:226 includes/class-gtsc-frontend.php:425
+msgid "Quantity"
+msgstr "כמות"
+
+#: includes/class-gtsc-admin.php:259
+msgid "Preview state"
+msgstr "מצב התצוגה"
+
+#: includes/class-gtsc-admin.php:260
+msgid "With products"
+msgstr "עם מוצרים"
+
+#: includes/class-gtsc-admin.php:261
+msgid "No products"
+msgstr "בלי מוצרים"
+
+#: includes/class-gtsc-admin.php:265
+msgid "Floating button"
+msgstr "כפתור צף"
+
+#: includes/class-gtsc-admin.php:307
+msgid "Settings imported."
+msgstr "ההגדרות יובאו."
+
+#: includes/class-gtsc-admin.php:309
+msgid "The file is not a valid Cartwing settings export."
+msgstr "הקובץ אינו קובץ ייצוא הגדרות תקין של סל הצד."
+
+#: includes/class-gtsc-admin.php:318
+msgid "Visit store"
+msgstr "לחנות"
+
+#. translators: %s: amount
+#: includes/class-gtsc-admin.php:338
+msgid "Detected free shipping threshold: %s"
+msgstr "סף משלוח חינם שזוהה: %s"
+
+#: includes/class-gtsc-admin.php:340
+msgid "No free shipping method with a minimum order amount was found."
+msgstr "לא נמצאה שיטת משלוח חינם עם סכום הזמנה מינימלי."
+
+#: includes/class-gtsc-admin.php:345
+msgid "Shortcode:"
+msgstr "שורטקוד:"
+
+#: includes/class-gtsc-admin.php:380
+msgid "Back up your settings"
+msgstr "גיבוי ההגדרות"
+
+#: includes/class-gtsc-admin.php:381
+msgid "Downloads a small file you can import on this or another store."
+msgstr "מוריד קובץ קטן שאפשר לייבא בחנות הזו או בחנות אחרת."
+
+#: includes/class-gtsc-admin.php:382
+msgid "Export settings"
+msgstr "ייצוא הגדרות"
+
+#: includes/class-gtsc-admin.php:386
+msgid "Restore from a file"
+msgstr "שחזור מקובץ"
+
+#: includes/class-gtsc-admin.php:387
+msgid "Replaces all current settings."
+msgstr "מחליף את כל ההגדרות הנוכחיות."
+
+#: includes/class-gtsc-admin.php:388
+msgid "Import"
+msgstr "ייבוא"
+
+#: includes/class-gtsc-admin.php:397 includes/class-gtsc-admin.php:418
+msgid "You are not allowed to do this."
+msgstr "אין לך הרשאה לבצע פעולה זו."
+
+#. translators: %s: price
+#: includes/class-gtsc-frontend.php:412
+msgid "From %s"
+msgstr "החל מ-%s"
+
+#. translators: %s: product name
+#: includes/class-gtsc-frontend.php:424
+msgid "Remove %s from cart"
+msgstr "הסרת %s מהסל"
+
+#: includes/class-gtsc-frontend.php:426
+msgid "Increase quantity"
+msgstr "הגדלת הכמות"
+
+#: includes/class-gtsc-frontend.php:427
+msgid "Decrease quantity"
+msgstr "הקטנת הכמות"
+
+#. translators: %s: coupon code
+#: includes/class-gtsc-frontend.php:434
+msgid "Remove coupon %s"
+msgstr "הסרת הקופון %s"
+
+#. translators: %d: number of items
+#: includes/class-gtsc-frontend.php:438
+msgid "Cart, %d items"
+msgstr "סל קניות, %d פריטים"
+
+#. translators: %d: quantity
+#: includes/class-gtsc-frontend.php:440
+msgid "Quantity updated to %d"
+msgstr "הכמות עודכנה ל-%d"
+
+#: includes/class-gtsc-frontend.php:441
+msgid "Loading your cart"
+msgstr "טוען את הסל"
+
+#. translators: %d: number of payment methods not shown
+#: includes/class-gtsc-frontend.php:443
+msgid "%d more payment methods"
+msgstr "עוד %d אמצעי תשלום"
+
+#: includes/class-gtsc-frontend.php:446
+msgid "Your cart is now empty"
+msgstr "הסל ריק עכשיו"
+
+#: includes/class-gtsc-frontend.php:578
+msgid "Side cart button"
+msgstr "כפתור סל צד"
+
+#: includes/class-gtsc-settings.php:34
+msgid "How the cart opens"
+msgstr "פתיחת הסל"
+
+#: includes/class-gtsc-settings.php:35 assets/block.js:26
+msgid "Cart button"
+msgstr "כפתור הסל"
+
+#: includes/class-gtsc-settings.php:36
+msgid "Drawer header"
+msgstr "כותרת המגירה"
+
+#: includes/class-gtsc-settings.php:37
+msgid "Products in the cart"
+msgstr "מוצרים בסל"
+
+#: includes/class-gtsc-settings.php:38
+msgid "Totals"
+msgstr "סיכומים"
+
+#: includes/class-gtsc-settings.php:39
+msgid "Buttons and checkout"
+msgstr "כפתורים ותשלום"
+
+#: includes/class-gtsc-settings.php:40
+msgid "When the cart is empty"
+msgstr "כשהסל ריק"
+
+#: includes/class-gtsc-settings.php:41
+msgid "Free shipping and recommendations"
+msgstr "משלוח חינם והמלצות"
+
+#: includes/class-gtsc-settings.php:42
+msgid "Other texts"
+msgstr "טקסטים נוספים"
+
+#: includes/class-gtsc-settings.php:43
+msgid "Look and feel"
+msgstr "עיצוב ותנועה"
+
+#: includes/class-gtsc-settings.php:44
+msgid "Colors"
+msgstr "צבעים"
+
+#: includes/class-gtsc-settings.php:45
+msgid "Advanced"
+msgstr "מתקדם"
+
+#: includes/class-gtsc-settings.php:59
+msgid "When the drawer opens, and how it closes."
+msgstr "מתי המגירה נפתחת ואיך היא נסגרת."
+
+#: includes/class-gtsc-settings.php:60
+msgid "The button shoppers tap to see their cart."
+msgstr "הכפתור שהקונים לוחצים עליו כדי לראות את הסל."
+
+#: includes/class-gtsc-settings.php:61
+msgid "The top bar of the drawer."
+msgstr "הפס העליון של המגירה."
+
+#: includes/class-gtsc-settings.php:62
+msgid "What each product row shows."
+msgstr "מה מוצג בכל שורת מוצר."
+
+#: includes/class-gtsc-settings.php:63
+msgid "The money lines above the checkout button."
+msgstr "שורות הסכומים מעל כפתור התשלום."
+
+#: includes/class-gtsc-settings.php:64
+msgid "The buttons at the bottom of the drawer."
+msgstr "הכפתורים בתחתית המגירה."
+
+#: includes/class-gtsc-settings.php:65
+msgid "What shoppers see when nothing is in the cart."
+msgstr "מה הקונים רואים כשהסל ריק."
+
+#: includes/class-gtsc-settings.php:66
+msgid "Nudge shoppers to add a little more."
+msgstr "עידוד עדין להוסיף עוד קצת."
+
+#: includes/class-gtsc-settings.php:67
+msgid ""
+"Small messages and button labels. Leave a field empty to use the default."
+msgstr "הודעות קצרות ותוויות כפתורים. שדה ריק משתמש בברירת המחדל."
+
+#: includes/class-gtsc-settings.php:68
+msgid "Shape, size and motion. Start from a preset, then fine-tune."
+msgstr "צורה, גודל ותנועה. בחרו סגנון מוכן ואז כווננו."
+
+#: includes/class-gtsc-settings.php:69
+msgid "Leave optional colors empty and they follow your main colors."
+msgstr "צבעים אופציונליים שנשארים ריקים נגזרים מהצבעים הראשיים."
+
+#: includes/class-gtsc-settings.php:70
+msgid "Custom CSS, backups and clean-up."
+msgstr "CSS מותאם, גיבוי וניקוי."
+
+#: includes/class-gtsc-settings.php:106
+msgid "Clean"
+msgstr "נקי"
+
+#: includes/class-gtsc-settings.php:113 includes/class-gtsc-settings.php:389
+msgid "Minimal"
+msgstr "מינימלי"
+
+#: includes/class-gtsc-settings.php:196
+msgid "From the preset"
+msgstr "לפי הסגנון המוכן"
+
+#: includes/class-gtsc-settings.php:210
+msgid "Leave empty for the default size."
+msgstr "השאירו ריק לגודל ברירת המחדל."
+
+#: includes/class-gtsc-settings.php:224
+msgid "Turn on the side cart"
+msgstr "הפעלת סל הצד"
+
+#: includes/class-gtsc-settings.php:224
+msgid "Switch off to hide the drawer and the button everywhere."
+msgstr "כיבוי מסתיר את המגירה ואת הכפתור בכל האתר."
+
+#: includes/class-gtsc-settings.php:229
+msgid "After a product is added to the cart"
+msgstr "אחרי הוספת מוצר לסל"
+
+#: includes/class-gtsc-settings.php:230
+msgid "Opening the drawer shows the shopper the product went in."
+msgstr "פתיחת המגירה מראה לקונה שהמוצר נכנס לסל."
+
+#: includes/class-gtsc-settings.php:232
+msgid "Open the side cart"
+msgstr "פתיחת סל הצד"
+
+#: includes/class-gtsc-settings.php:233
+msgid "Only update the cart count"
+msgstr "עדכון מונה הסל בלבד"
+
+#: includes/class-gtsc-settings.php:234
+msgid "Do nothing"
+msgstr "לא לעשות דבר"
+
+#: includes/class-gtsc-settings.php:237
+msgid "Open when the mouse rests on the cart button"
+msgstr "פתיחה כשהעכבר עומד על כפתור הסל"
+
+#: includes/class-gtsc-settings.php:237
+msgid "Desktop only. Phones and tablets always open with a tap."
+msgstr "במחשב בלבד. בטלפון ובטאבלט פותחים בלחיצה."
+
+#: includes/class-gtsc-settings.php:238
+msgid "Close when the shopper clicks outside the drawer"
+msgstr "סגירה בלחיצה מחוץ למגירה"
+
+#: includes/class-gtsc-settings.php:244
+msgid "Drawer side"
+msgstr "צד המגירה"
+
+#: includes/class-gtsc-settings.php:245
+msgid ""
+"Automatic uses the right side on English sites and the left side on Hebrew "
+"sites."
+msgstr "באוטומטי המגירה בצד ימין באתרים באנגלית ובצד שמאל באתרים בעברית."
+
+#: includes/class-gtsc-settings.php:248
+msgid "Left"
+msgstr "שמאל"
+
+#: includes/class-gtsc-settings.php:249
+msgid "Right"
+msgstr "ימין"
+
+#: includes/class-gtsc-settings.php:252
+msgid "Add to cart without a page reload on product pages"
+msgstr "הוספה לסל בלי טעינה מחדש בעמודי מוצר"
+
+#: includes/class-gtsc-settings.php:252
+msgid ""
+"Simple and variable products. Forms with extra fields are submitted normally."
+msgstr "מוצרים פשוטים ומוצרים עם וריאציות. טפסים עם שדות נוספים נשלחים כרגיל."
+
+#: includes/class-gtsc-settings.php:253
+msgid "Turn off the side cart on these pages"
+msgstr "כיבוי סל הצד בעמודים האלה"
+
+#: includes/class-gtsc-settings.php:253
+msgid ""
+"Page or post IDs, separated by commas. The checkout page is always excluded."
+msgstr "מזהי עמודים או פוסטים מופרדים בפסיקים. עמוד התשלום תמיד מוחרג."
+
+#: includes/class-gtsc-settings.php:256
+msgid "Show a floating cart button"
+msgstr "הצגת כפתור סל צף"
+
+#: includes/class-gtsc-settings.php:256
+msgid "A round button that stays in a corner of the screen."
+msgstr "כפתור עגול שנשאר בפינת המסך."
+
+#: includes/class-gtsc-settings.php:262
+msgid "Button position"
+msgstr "מיקום הכפתור"
+
+#: includes/class-gtsc-settings.php:263
+msgid "Pick the corner that does not clash with chat or accessibility buttons."
+msgstr "בחרו פינה שלא מתנגשת בכפתורי צ׳אט או נגישות."
+
+#: includes/class-gtsc-settings.php:265
+msgid "Automatic (bottom, same side as the drawer)"
+msgstr "אוטומטי (למטה, באותו צד של הסל)"
+
+#: includes/class-gtsc-settings.php:266
+msgid "Bottom right"
+msgstr "למטה מימין"
+
+#: includes/class-gtsc-settings.php:267
+msgid "Bottom left"
+msgstr "למטה משמאל"
+
+#: includes/class-gtsc-settings.php:276 includes/class-gtsc-settings.php:514
+msgid "Button shape"
+msgstr "צורת הכפתור"
+
+#: includes/class-gtsc-settings.php:278 includes/class-gtsc-settings.php:358
+msgid "Circle"
+msgstr "עיגול"
+
+#: includes/class-gtsc-settings.php:279 includes/class-gtsc-settings.php:357
+#: includes/class-gtsc-settings.php:517
+msgid "Rounded"
+msgstr "מעוגל"
+
+#: includes/class-gtsc-settings.php:280 includes/class-gtsc-settings.php:356
+#: includes/class-gtsc-settings.php:519
+msgid "Square"
+msgstr "מרובע"
+
+#: includes/class-gtsc-settings.php:283
+msgid "Button size"
+msgstr "גודל הכפתור"
+
+#: includes/class-gtsc-settings.php:284
+msgid "Distance from the side"
+msgstr "מרחק מהצד"
+
+#: includes/class-gtsc-settings.php:285
+msgid "Distance from the bottom"
+msgstr "מרחק מהתחתית"
+
+#: includes/class-gtsc-settings.php:286
+msgid "Hide the button while the cart is empty"
+msgstr "הסתרת הכפתור כשהסל ריק"
+
+#: includes/class-gtsc-settings.php:287
+msgid "Show on phones"
+msgstr "הצגה בטלפונים"
+
+#: includes/class-gtsc-settings.php:288
+msgid "Show on computers"
+msgstr "הצגה במחשבים"
+
+#: includes/class-gtsc-settings.php:289
+msgid "Hide the button on these pages"
+msgstr "הסתרת הכפתור בעמודים אלה"
+
+#: includes/class-gtsc-settings.php:289
+msgid ""
+"Page or post IDs, separated by commas. It is always hidden on the cart page."
+msgstr "מזהי עמודים או פוסטים מופרדים בפסיקים. בעמוד הסל הכפתור תמיד מוסתר."
+
+#: includes/class-gtsc-settings.php:295 assets/block.js:28
+msgid "Icon"
+msgstr "אייקון"
+
+#: includes/class-gtsc-settings.php:297 assets/block.js:32
+msgid "Bag"
+msgstr "תיק"
+
+#: includes/class-gtsc-settings.php:298 assets/block.js:33
+msgid "Cart"
+msgstr "עגלה"
+
+#: includes/class-gtsc-settings.php:299 assets/block.js:34
+msgid "Basket"
+msgstr "סל"
+
+#: includes/class-gtsc-settings.php:307
+msgid "Number on the button"
+msgstr "המספר על הכפתור"
+
+#: includes/class-gtsc-settings.php:308
+msgid "Two bottles of the same perfume count as 2 items, or as 1 product."
+msgstr "שני בקבוקים מאותו בושם נספרים כ־2 פריטים, או כמוצר אחד."
+
+#: includes/class-gtsc-settings.php:310
+msgid "Items"
+msgstr "פריטים"
+
+#: includes/class-gtsc-settings.php:311
+msgid "Products"
+msgstr "מוצרים"
+
+#: includes/class-gtsc-settings.php:312
+msgid "Hide"
+msgstr "הסתרה"
+
+#: includes/class-gtsc-settings.php:319
+msgid "Add a cart button to a menu"
+msgstr "הוספת כפתור סל לתפריט"
+
+#: includes/class-gtsc-settings.php:320
+msgid ""
+"Or use the [gt_side_cart_button] shortcode, the \"Side cart button\" block, "
+"or the CSS class gtsc-open on any link."
+msgstr ""
+"או השתמשו בשורטקוד [gt_side_cart_button], בבלוק \"כפתור סל צד\", או במחלקת "
+"ה־CSS gtsc-open על כל קישור."
+
+#: includes/class-gtsc-settings.php:323
+msgid "Open the drawer from cart links in the header"
+msgstr "פתיחת סל הצד מקישורי הסל בכותרת האתר"
+
+#: includes/class-gtsc-settings.php:323
+msgid ""
+"Cart links in your theme header open the side cart instead of the cart page."
+msgstr "קישורי סל בכותרת התבנית פותחים את סל הצד במקום את עמוד הסל."
+
+#: includes/class-gtsc-settings.php:326
+msgid "Your cart"
+msgstr "הסל שלך"
+
+#: includes/class-gtsc-settings.php:326
+msgid "Drawer title"
+msgstr "כותרת המגירה"
+
+#: includes/class-gtsc-settings.php:327
+msgid "Show the title"
+msgstr "הצגת הכותרת"
+
+#: includes/class-gtsc-settings.php:328
+msgid "Show the number of items next to the title"
+msgstr "הצגת מספר הפריטים ליד הכותרת"
+
+#: includes/class-gtsc-settings.php:329
+msgid "Show the cart icon before the title"
+msgstr "הצגת אייקון הסל לפני הכותרת"
+
+#: includes/class-gtsc-settings.php:334
+msgid "Header style"
+msgstr "סגנון הכותרת"
+
+#: includes/class-gtsc-settings.php:337
+msgid "Title and a line under it"
+msgstr "כותרת וקו מתחתיה"
+
+#: includes/class-gtsc-settings.php:338
+msgid "Small title, no line"
+msgstr "כותרת קטנה בלי קו"
+
+#: includes/class-gtsc-settings.php:339
+msgid "Centered title"
+msgstr "כותרת ממורכזת"
+
+#: includes/class-gtsc-settings.php:343
+msgid "Title text size"
+msgstr "גודל הכותרת"
+
+#: includes/class-gtsc-settings.php:346
+msgid "Show product images"
+msgstr "הצגת תמונות מוצר"
+
+#: includes/class-gtsc-settings.php:347
+msgid "Image size"
+msgstr "גודל התמונה"
+
+#: includes/class-gtsc-settings.php:354
+msgid "Image shape"
+msgstr "צורת התמונה"
+
+#: includes/class-gtsc-settings.php:367
+msgid "Image fit"
+msgstr "התאמת התמונה"
+
+#: includes/class-gtsc-settings.php:368
+msgid "\"Whole image\" suits bottles and packshots on white."
+msgstr "\"תמונה מלאה\" מתאים לבקבוקים ולצילומי מוצר על רקע לבן."
+
+#: includes/class-gtsc-settings.php:370
+msgid "Fill the frame"
+msgstr "מילוי המסגרת"
+
+#: includes/class-gtsc-settings.php:371
+msgid "Whole image"
+msgstr "תמונה מלאה"
+
+#: includes/class-gtsc-settings.php:374
+msgid "Link product names to the product page"
+msgstr "קישור שם המוצר לעמוד המוצר"
+
+#: includes/class-gtsc-settings.php:375
+msgid "Show the variation (for example size or color)"
+msgstr "הצגת הווריאציה (למשל גודל או צבע)"
+
+#: includes/class-gtsc-settings.php:376
+msgid "Show the line price"
+msgstr "הצגת מחיר השורה"
+
+#: includes/class-gtsc-settings.php:377
+msgid "Show the price of one item under the name"
+msgstr "הצגת מחיר ליחידה מתחת לשם"
+
+#: includes/class-gtsc-settings.php:377
+msgid "Helpful when shoppers buy more than one of a product."
+msgstr "שימושי כשקונים יותר מיחידה אחת של מוצר."
+
+#: includes/class-gtsc-settings.php:378
+msgid "Let shoppers change the quantity"
+msgstr "אפשרות לשנות כמות"
+
+#: includes/class-gtsc-settings.php:385
+msgid "Quantity control"
+msgstr "בורר הכמות"
+
+#: includes/class-gtsc-settings.php:387 includes/class-gtsc-settings.php:518
+msgid "Pill"
+msgstr "גלולה"
+
+#: includes/class-gtsc-settings.php:388
+msgid "Box"
+msgstr "קופסה"
+
+#: includes/class-gtsc-settings.php:392
+msgid "Show a remove button"
+msgstr "הצגת כפתור הסרה"
+
+#: includes/class-gtsc-settings.php:392
+msgid "Shoppers get 5 seconds to undo."
+msgstr "לקונים יש 5 שניות לבטל."
+
+#: includes/class-gtsc-settings.php:399 includes/class-gtsc-settings.php:568
+msgid "Remove button"
+msgstr "כפתור הסרה"
+
+#: includes/class-gtsc-settings.php:401
+msgid "Trash icon"
+msgstr "פח"
+
+#: includes/class-gtsc-settings.php:402
+msgid "Cross icon"
+msgstr "איקס"
+
+#: includes/class-gtsc-settings.php:403
+msgid "Text link"
+msgstr "קישור טקסט"
+
+#: includes/class-gtsc-settings.php:406
+msgid "Show the newest product first"
+msgstr "המוצר האחרון שנוסף מופיע ראשון"
+
+#: includes/class-gtsc-settings.php:407
+msgid "Product name size"
+msgstr "גודל שם המוצר"
+
+#: includes/class-gtsc-settings.php:408
+msgid "Variation text size"
+msgstr "גודל טקסט הווריאציה"
+
+#: includes/class-gtsc-settings.php:409
+msgid "Price size"
+msgstr "גודל המחיר"
+
+#: includes/class-gtsc-settings.php:412
+msgid "Show the subtotal"
+msgstr "הצגת סכום הביניים"
+
+#: includes/class-gtsc-settings.php:413
+msgid "Subtotal"
+msgstr "סכום ביניים"
+
+#: includes/class-gtsc-settings.php:413
+msgid "Subtotal label"
+msgstr "כותרת סכום הביניים"
+
+#: includes/class-gtsc-settings.php:414
+msgid "Show a discount line when a coupon is applied"
+msgstr "הצגת שורת הנחה כשמוחל קופון"
+
+#: includes/class-gtsc-settings.php:415
+msgid "Show a shipping line"
+msgstr "הצגת שורת משלוח"
+
+#: includes/class-gtsc-settings.php:415
+msgid "Works with or without the subtotal."
+msgstr "עובד עם סכום ביניים או בלעדיו."
+
+#: includes/class-gtsc-settings.php:416
+msgid "Shipping"
+msgstr "משלוח"
+
+#: includes/class-gtsc-settings.php:416
+msgid "Shipping line label"
+msgstr "כותרת שורת המשלוח"
+
+#: includes/class-gtsc-settings.php:422
+msgid "Shipping line shows"
+msgstr "שורת המשלוח מציגה"
+
+#: includes/class-gtsc-settings.php:424
+msgid "A custom text"
+msgstr "טקסט מותאם"
+
+#: includes/class-gtsc-settings.php:425
+msgid "The cheapest available method"
+msgstr "את השיטה הזולה ביותר"
+
+#: includes/class-gtsc-settings.php:426
+msgid "The chosen method and its cost"
+msgstr "את השיטה שנבחרה ואת עלותה"
+
+#: includes/class-gtsc-settings.php:427
+msgid "\"From\" the cheapest price when there are several methods"
+msgstr "\"החל מ\" המחיר הזול ביותר כשיש כמה שיטות"
+
+#: includes/class-gtsc-settings.php:430
+msgid "Calculated at checkout"
+msgstr "יחושב בתשלום"
+
+#: includes/class-gtsc-settings.php:430
+msgid "Custom shipping text"
+msgstr "טקסט משלוח מותאם"
+
+#: includes/class-gtsc-settings.php:431
+msgid "Hide the shipping cost until the shopper has an address"
+msgstr "הסתרת עלות המשלוח עד שיש לקונה כתובת"
+
+#: includes/class-gtsc-settings.php:431
+msgid "Applies to the price modes. The custom text is always shown."
+msgstr "חל על מצבי המחיר. הטקסט המותאם מוצג תמיד."
+
+#: includes/class-gtsc-settings.php:432
+msgid "Show a tax line"
+msgstr "הצגת שורת מע\"מ"
+
+#: includes/class-gtsc-settings.php:433
+msgid "Show fees"
+msgstr "הצגת עמלות"
+
+#: includes/class-gtsc-settings.php:434
+msgid "Show the coupon field"
+msgstr "הצגת שדה קופון"
+
+#: includes/class-gtsc-settings.php:434
+msgid ""
+"Only when coupons are on in WooCommerce. It opens when the shopper taps it."
+msgstr "רק כשקופונים פעילים ב־WooCommerce. השדה נפתח בלחיצה."
+
+#: includes/class-gtsc-settings.php:435
+msgid "Totals text size"
+msgstr "גודל טקסט הסיכומים"
+
+#: includes/class-gtsc-settings.php:438
+msgid "Checkout"
+msgstr "לתשלום"
+
+#: includes/class-gtsc-settings.php:438 includes/class-gtsc-settings.php:565
+msgid "Checkout button text"
+msgstr "טקסט כפתור התשלום"
+
+#: includes/class-gtsc-settings.php:439
+msgid "Show the total on the checkout button"
+msgstr "הצגת הסכום הכולל על כפתור התשלום"
+
+#: includes/class-gtsc-settings.php:440
+msgid "Checkout button text size"
+msgstr "גודל הטקסט בכפתור התשלום"
+
+#: includes/class-gtsc-settings.php:441
+msgid "Show a lock icon on the checkout button"
+msgstr "הצגת מנעול על כפתור התשלום"
+
+#: includes/class-gtsc-settings.php:442
+msgid "Show a \"View cart\" link"
+msgstr "הצגת קישור \"לצפייה בסל\""
+
+#: includes/class-gtsc-settings.php:443
+msgid "View cart"
+msgstr "לצפייה בסל"
+
+#: includes/class-gtsc-settings.php:443
+msgid "\"View cart\" link text"
+msgstr "טקסט הקישור \"לצפייה בסל\""
+
+#: includes/class-gtsc-settings.php:444
+msgid "Show a \"Continue shopping\" link"
+msgstr "הצגת קישור \"להמשך קנייה\""
+
+#: includes/class-gtsc-settings.php:444
+msgid "Closes the drawer, or goes to the page below."
+msgstr "סוגר את המגירה, או עובר לעמוד שלמטה."
+
+#: includes/class-gtsc-settings.php:445 includes/class-gtsc-settings.php:457
+msgid "Continue shopping"
+msgstr "להמשך קנייה"
+
+#: includes/class-gtsc-settings.php:445
+msgid "\"Continue shopping\" text"
+msgstr "טקסט \"להמשך קנייה\""
+
+#: includes/class-gtsc-settings.php:446
+msgid "\"Continue shopping\" goes to"
+msgstr "\"להמשך קנייה\" מוביל אל"
+
+#: includes/class-gtsc-settings.php:446
+msgid "Leave empty to just close the drawer."
+msgstr "השאירו ריק כדי רק לסגור את המגירה."
+
+#: includes/class-gtsc-settings.php:447
+msgid "Show an \"Empty cart\" link"
+msgstr "הצגת קישור \"ריקון הסל\""
+
+#: includes/class-gtsc-settings.php:447
+msgid "Asks once more before it removes everything."
+msgstr "שואל פעם נוספת לפני שמסיר הכול."
+
+#: includes/class-gtsc-settings.php:448
+msgid "Show a secure payment row under the button"
+msgstr "הצגת שורת תשלום מאובטח מתחת לכפתור"
+
+#: includes/class-gtsc-settings.php:449
+msgid "Payment methods to show"
+msgstr "אמצעי תשלום להצגה"
+
+#: includes/class-gtsc-settings.php:449
+msgid "Up to 5 fit on one line, the rest appear as \"+N\"."
+msgstr "עד 5 בשורה אחת, השאר מוצגים כ־\"+N\"."
+
+#: includes/class-gtsc-settings.php:450
+msgid "Secure checkout"
+msgstr "תשלום מאובטח"
+
+#: includes/class-gtsc-settings.php:450
+msgid "Secure payment text"
+msgstr "טקסט תשלום מאובטח"
+
+#: includes/class-gtsc-settings.php:453
+msgid "Your cart is empty"
+msgstr "הסל שלך ריק"
+
+#: includes/class-gtsc-settings.php:453
+msgid "Empty cart title"
+msgstr "כותרת לסל ריק"
+
+#: includes/class-gtsc-settings.php:454
+msgid "Find something you love and it will wait for you here."
+msgstr "מצאו משהו שאתם אוהבים, והוא יחכה לכם כאן."
+
+#: includes/class-gtsc-settings.php:454
+msgid "Empty cart message"
+msgstr "הודעה לסל ריק"
+
+#: includes/class-gtsc-settings.php:455
+msgid "Show the cart icon"
+msgstr "הצגת אייקון הסל"
+
+#: includes/class-gtsc-settings.php:456
+msgid "Show a button"
+msgstr "הצגת כפתור"
+
+#: includes/class-gtsc-settings.php:457
+msgid "Button text"
+msgstr "טקסט הכפתור"
+
+#: includes/class-gtsc-settings.php:458
+msgid "Button goes to"
+msgstr "הכפתור מוביל אל"
+
+#: includes/class-gtsc-settings.php:458
+msgid "Leave empty for the shop page."
+msgstr "השאירו ריק לעמוד החנות."
+
+#: includes/class-gtsc-settings.php:461
+msgid "Show a free shipping progress bar"
+msgstr "הצגת פס התקדמות למשלוח חינם"
+
+#: includes/class-gtsc-settings.php:467
+msgid "Free shipping threshold"
+msgstr "סף משלוח חינם"
+
+#: includes/class-gtsc-settings.php:469
+msgid "Detect from my WooCommerce free shipping method"
+msgstr "זיהוי משיטת המשלוח החינם שלי ב-WooCommerce"
+
+#: includes/class-gtsc-settings.php:470
+msgid "Use the amount below"
+msgstr "שימוש בסכום שלמטה"
+
+#: includes/class-gtsc-settings.php:473
+msgid "Threshold amount"
+msgstr "סכום הסף"
+
+#: includes/class-gtsc-settings.php:474
+msgid "You are {remaining} away from free shipping"
+msgstr "נשארו לך עוד {remaining} למשלוח חינם"
+
+#: includes/class-gtsc-settings.php:474
+msgid "Progress text"
+msgstr "טקסט ההתקדמות"
+
+#: includes/class-gtsc-settings.php:474
+msgid "{remaining} is replaced with the amount left."
+msgstr "‏{remaining} מוחלף בסכום שנותר."
+
+#: includes/class-gtsc-settings.php:475
+msgid "You have free shipping!"
+msgstr "יש לך משלוח חינם!"
+
+#: includes/class-gtsc-settings.php:475
+msgid "Text when reached"
+msgstr "טקסט כשהסף הושג"
+
+#: includes/class-gtsc-settings.php:476
+msgid "Show one product recommendation"
+msgstr "הצגת המלצה על מוצר אחד"
+
+#: includes/class-gtsc-settings.php:482
+msgid "Recommendation source"
+msgstr "מקור ההמלצה"
+
+#: includes/class-gtsc-settings.php:484
+msgid "Cross-sells of the products in the cart"
+msgstr "מוצרי Cross-sell של המוצרים בסל"
+
+#: includes/class-gtsc-settings.php:485
+msgid "Another product of the same brand"
+msgstr "מוצר אחר של אותו מותג"
+
+#: includes/class-gtsc-settings.php:488
+msgid "You may also like"
+msgstr "אולי יעניין אותך גם"
+
+#: includes/class-gtsc-settings.php:488
+msgid "Recommendation title"
+msgstr "כותרת ההמלצה"
+
+#: includes/class-gtsc-settings.php:491
+msgid "Have a coupon?"
+msgstr "יש לך קופון?"
+
+#: includes/class-gtsc-settings.php:491
+msgid "Coupon link"
+msgstr "קישור קופון"
+
+#: includes/class-gtsc-settings.php:492
+msgid "Coupon code"
+msgstr "קוד קופון"
+
+#: includes/class-gtsc-settings.php:492
+msgid "Coupon field placeholder"
+msgstr "טקסט בשדה הקופון"
+
+#: includes/class-gtsc-settings.php:493
+msgid "Apply"
+msgstr "החלה"
+
+#: includes/class-gtsc-settings.php:493
+msgid "Coupon button"
+msgstr "כפתור הקופון"
+
+#: includes/class-gtsc-settings.php:494
+msgid "Discount"
+msgstr "הנחה"
+
+#: includes/class-gtsc-settings.php:494
+msgid "Discount line"
+msgstr "שורת הנחה"
+
+#: includes/class-gtsc-settings.php:495
+msgid "Tax"
+msgstr "מע\"מ"
+
+#: includes/class-gtsc-settings.php:495
+msgid "Tax line"
+msgstr "שורת מע״מ"
+
+#: includes/class-gtsc-settings.php:496
+msgid "Free"
+msgstr "חינם"
+
+#: includes/class-gtsc-settings.php:496
+msgid "Free shipping price"
+msgstr "מחיר למשלוח חינם"
+
+#: includes/class-gtsc-settings.php:497
+msgid "Remove link text"
+msgstr "טקסט קישור ההסרה"
+
+#: includes/class-gtsc-settings.php:497
+msgid "Used when the remove button is a text link."
+msgstr "בשימוש כשכפתור ההסרה הוא קישור טקסט."
+
+#: includes/class-gtsc-settings.php:498
+msgid "Item removed"
+msgstr "הפריט הוסר"
+
+#: includes/class-gtsc-settings.php:498
+msgid "Removed item message"
+msgstr "הודעת הסרת פריט"
+
+#: includes/class-gtsc-settings.php:499
+msgid "Undo"
+msgstr "ביטול"
+
+#: includes/class-gtsc-settings.php:499
+msgid "Undo button"
+msgstr "כפתור ביטול"
+
+#: includes/class-gtsc-settings.php:500
+msgid "Empty cart"
+msgstr "ריקון הסל"
+
+#: includes/class-gtsc-settings.php:500
+msgid "\"Empty cart\" link"
+msgstr "קישור \"ריקון הסל\""
+
+#: includes/class-gtsc-settings.php:501
+msgid "Tap again to remove everything"
+msgstr "לחצו שוב כדי להסיר הכול"
+
+#: includes/class-gtsc-settings.php:501
+msgid "\"Empty cart\" confirmation"
+msgstr "אישור \"ריקון הסל\""
+
+#: includes/class-gtsc-settings.php:502
+msgid "Add"
+msgstr "הוספה"
+
+#: includes/class-gtsc-settings.php:502
+msgid "Recommendation add button"
+msgstr "כפתור הוספה בהמלצה"
+
+#: includes/class-gtsc-settings.php:503
+msgid "View"
+msgstr "לצפייה"
+
+#: includes/class-gtsc-settings.php:503
+msgid "Recommendation view button"
+msgstr "כפתור צפייה בהמלצה"
+
+#: includes/class-gtsc-settings.php:504
+msgid "Added to your cart"
+msgstr "נוסף לסל"
+
+#: includes/class-gtsc-settings.php:504
+msgid "Added to cart message"
+msgstr "הודעת הוספה לסל"
+
+#: includes/class-gtsc-settings.php:504
+msgid "Read aloud to screen reader users."
+msgstr "מוקרא למשתמשי קורא מסך."
+
+#: includes/class-gtsc-settings.php:505
+msgid "Something went wrong. Please try again."
+msgstr "משהו השתבש. נא לנסות שוב."
+
+#: includes/class-gtsc-settings.php:505
+msgid "Error message"
+msgstr "הודעת שגיאה"
+
+#: includes/class-gtsc-settings.php:506
+msgid "Close cart"
+msgstr "סגירת הסל"
+
+#: includes/class-gtsc-settings.php:506
+msgid "Close button (read aloud)"
+msgstr "כפתור סגירה (מוקרא)"
+
+#: includes/class-gtsc-settings.php:509
+msgid "Design preset"
+msgstr "ערכת עיצוב"
+
+#: includes/class-gtsc-settings.php:509
+msgid "Sets the corners, spacing, header and button shape in one go."
+msgstr "קובע פינות, מרווחים, כותרת וצורת כפתורים בבת אחת."
+
+#: includes/class-gtsc-settings.php:527
+msgid "Spacing"
+msgstr "מרווחים"
+
+#: includes/class-gtsc-settings.php:530
+msgid "Comfortable"
+msgstr "מרווח"
+
+#: includes/class-gtsc-settings.php:531
+msgid "Compact"
+msgstr "צפוף"
+
+#: includes/class-gtsc-settings.php:535
+msgid "Corner radius"
+msgstr "עיגול פינות"
+
+#: includes/class-gtsc-settings.php:535
+msgid "Leave empty to use the preset."
+msgstr "השאירו ריק כדי להשתמש בערכת העיצוב."
+
+#: includes/class-gtsc-settings.php:536
+msgid "Drawer width on computers"
+msgstr "רוחב המגירה במחשב"
+
+#: includes/class-gtsc-settings.php:536
+msgid "On phones the drawer takes most of the screen."
+msgstr "בטלפון המגירה תופסת את רוב המסך."
+
+#: includes/class-gtsc-settings.php:542
+msgid "Opening animation"
+msgstr "אנימציית פתיחה"
+
+#: includes/class-gtsc-settings.php:543
+msgid "Visitors who ask their device for less motion always get a simple fade."
+msgstr "מבקרים שביקשו מהמכשיר פחות תנועה יקבלו תמיד דהייה פשוטה."
+
+#: includes/class-gtsc-settings.php:545
+msgid "Slide"
+msgstr "החלקה"
+
+#: includes/class-gtsc-settings.php:546
+msgid "Fade"
+msgstr "דהייה"
+
+#: includes/class-gtsc-settings.php:547 includes/class-gtsc-settings.php:598
+msgid "None"
+msgstr "ללא"
+
+#: includes/class-gtsc-settings.php:550
+msgid "Page dimming behind the drawer"
+msgstr "החשכת העמוד מאחורי המגירה"
+
+#: includes/class-gtsc-settings.php:553
+msgid "Main color"
+msgstr "צבע ראשי"
+
+#: includes/class-gtsc-settings.php:553
+msgid "Buttons, progress bar and focus rings."
+msgstr "כפתורים, פס התקדמות ומסגרות פוקוס."
+
+#: includes/class-gtsc-settings.php:554
+msgid "Text on the main color"
+msgstr "טקסט על הצבע הראשי"
+
+#: includes/class-gtsc-settings.php:555
+msgid "Drawer background"
+msgstr "רקע המגירה"
+
+#: includes/class-gtsc-settings.php:556
+msgid "Text color"
+msgstr "צבע טקסט"
+
+#: includes/class-gtsc-settings.php:557
+msgid "Page dimming color"
+msgstr "צבע ההחשכה"
+
+#: includes/class-gtsc-settings.php:558
+msgid "Header background"
+msgstr "רקע הכותרת"
+
+#: includes/class-gtsc-settings.php:559
+msgid "Header text"
+msgstr "טקסט הכותרת"
+
+#: includes/class-gtsc-settings.php:560
+msgid "Product names"
+msgstr "שמות מוצרים"
+
+#: includes/class-gtsc-settings.php:561
+msgid "Prices"
+msgstr "מחירים"
+
+#: includes/class-gtsc-settings.php:562
+msgid "Secondary text"
+msgstr "טקסט משני"
+
+#: includes/class-gtsc-settings.php:562
+msgid "Variations and small print."
+msgstr "וריאציות וטקסט קטן."
+
+#: includes/class-gtsc-settings.php:563
+msgid "Lines and borders"
+msgstr "קווים ומסגרות"
+
+#: includes/class-gtsc-settings.php:564
+msgid "Checkout button background"
+msgstr "רקע כפתור התשלום"
+
+#: includes/class-gtsc-settings.php:566
+msgid "Links"
+msgstr "קישורים"
+
+#: includes/class-gtsc-settings.php:567
+msgid "Quantity control border"
+msgstr "מסגרת בורר הכמות"
+
+#: includes/class-gtsc-settings.php:569
+msgid "Discount and success"
+msgstr "הנחה והצלחה"
+
+#: includes/class-gtsc-settings.php:570
+msgid "Count badge background"
+msgstr "רקע תגית הכמות"
+
+#: includes/class-gtsc-settings.php:571
+msgid "Count badge text"
+msgstr "טקסט תגית הכמות"
+
+#: includes/class-gtsc-settings.php:572
+msgid "Floating button background"
+msgstr "רקע הכפתור הצף"
+
+#: includes/class-gtsc-settings.php:573
+msgid "Floating button icon"
+msgstr "אייקון הכפתור הצף"
+
+#: includes/class-gtsc-settings.php:574
+msgid "Progress bar fill"
+msgstr "מילוי סרגל ההתקדמות"
+
+#: includes/class-gtsc-settings.php:575
+msgid "Message background"
+msgstr "רקע ההודעה"
+
+#: includes/class-gtsc-settings.php:575
+msgid "The \"Item removed\" message."
+msgstr "ההודעה \"הפריט הוסר\"."
+
+#: includes/class-gtsc-settings.php:576
+msgid "Message text"
+msgstr "טקסט ההודעה"
+
+#: includes/class-gtsc-settings.php:579
+msgid "Custom CSS"
+msgstr "CSS מותאם"
+
+#: includes/class-gtsc-settings.php:579
+msgid ""
+"Loaded only where the side cart loads. Target classes that start with .gtsc"
+msgstr "נטען רק איפה שסל הצד נטען. השתמשו במחלקות שמתחילות ב־.gtsc"
+
+#: includes/class-gtsc-settings.php:580
+msgid "Turn off the WooCommerce cart fragments script"
+msgstr "כיבוי סקריפט ה-cart fragments של WooCommerce"
+
+#: includes/class-gtsc-settings.php:580
+msgid "Speeds up every page. Leave off if your theme header shows a mini cart."
+msgstr "מאיץ כל עמוד. השאירו כבוי אם בכותרת התבנית יש מיני־סל."
+
+#: includes/class-gtsc-settings.php:581
+msgid "Delete all plugin settings when the plugin is deleted"
+msgstr "מחיקת כל הגדרות התוסף כשהתוסף נמחק"
+
+#: assets/block.js:31
+msgid "From the Cartwing settings"
+msgstr "לפי הגדרות סל הצד"
+
+#: assets/block.js:39
+msgid "Text next to the icon"
+msgstr "טקסט ליד האייקון"
+
+#: assets/block.js:40
+msgid "Optional. Leave empty for an icon-only button."
+msgstr "לא חובה. ריק = כפתור אייקון בלבד."
+
+msgid "Cartwing design"
+msgstr "עיצוב עגלת הצד"
+
+msgid "Shop page"
+msgstr "עמוד החנות"
+
+msgid "A product page"
+msgstr "עמוד מוצר"
+
+msgid "Home page"
+msgstr "עמוד הבית"
+
+msgid "Floating cart button"
+msgstr "כפתור עגלה צף"
+
+msgid "The round button that stays in a corner of the screen."
+msgstr "הכפתור העגול שנשאר בפינת המסך."
+
+msgid "Cart drawer"
+msgstr "מגירת העגלה"
+
+msgid "Screen reader and small texts"
+msgstr "טקסטים קטנים וקוראי מסך"
+
+msgid "Price \"from\" text"
+msgstr "טקסט \"החל מ\""
+
+msgid "%s is the price."
+msgstr "%s מוחלף במחיר."
+
+msgid "Remove button (read aloud)"
+msgstr "כפתור הסרה (מוקרא)"
+
+msgid "%s is the product name."
+msgstr "%s מוחלף בשם המוצר."
+
+msgid "Quantity label"
+msgstr "תווית כמות"
+
+msgid "Plus button (read aloud)"
+msgstr "כפתור פלוס (מוקרא)"
+
+msgid "Minus button (read aloud)"
+msgstr "כפתור מינוס (מוקרא)"
+
+msgid "Unit price"
+msgstr "מחיר ליחידה"
+
+msgid "%s is the price of one item."
+msgstr "%s הוא מחיר יחידה אחת."
+
+msgid "Remove coupon (read aloud)"
+msgstr "הסרת קופון (מוקרא)"
+
+msgid "%s is the coupon code."
+msgstr "%s הוא קוד הקופון."
+
+msgid "Cart button (read aloud)"
+msgstr "כפתור העגלה (מוקרא)"
+
+msgid "%d is the number of items."
+msgstr "%d הוא מספר הפריטים."
+
+msgid "Quantity changed (read aloud)"
+msgstr "הכמות עודכנה (מוקרא)"
+
+msgid "Loading message"
+msgstr "הודעת טעינה"
+
+msgid "More payment methods"
+msgstr "אמצעי תשלום נוספים"
+
+msgid "Cart emptied message"
+msgstr "הודעת עגלה שהתרוקנה"
+
+msgid "Design & Texts"
+msgstr "עיצוב וטקסטים"
+
+msgid ""
+"Slide-out WooCommerce cart with a tiered rewards bar, free gifts, upsells, a "
+"coupon field and express checkout. Fast, accessible, cache-friendly."
+msgstr ""
+"סל צד נשלף ל-WooCommerce עם פס תגמולים מדורג, מתנות חינם, המלצות מוצרים, שדה "
+"קופון ותשלום מהיר. מהיר, נגיש ועובד עם מטמון."
+
+msgid "Rewards bar, free gift and express checkout"
+msgstr "פס תגמולים, מתנה ותשלום מהיר"
+
+msgid ""
+"Unlock rewards step by step as the cart grows. The rewards are applied for "
+"real: free shipping, a discount line and a free gift product."
+msgstr ""
+"הקונים פותחים תגמולים בשלבים ככל שהעגלה גדלה. התגמולים מוחלים בפועל: משלוח "
+"חינם, שורת הנחה ומוצר מתנה."
+
+msgid "Free shipping"
+msgstr "משלוח חינם"
+
+msgid "Percent off the cart"
+msgstr "אחוז הנחה על העגלה"
+
+msgid "Free gift product"
+msgstr "מוצר מתנה"
+
+msgid "Show shipping as an item in the cart list"
+msgstr "הצגת המשלוח כשורה ברשימת המוצרים"
+
+msgid ""
+"A row with a delivery icon, the method name, a note and the cost, under the "
+"products."
+msgstr "שורה עם אייקון משלוח, שם השיטה, הערה והמחיר, מתחת למוצרים."
+
+msgid "Shipping note"
+msgstr "הערת משלוח"
+
+msgid "Short line under the shipping item, e.g. how the cost is calculated."
+msgstr "שורה קצרה מתחת לשורת המשלוח, למשל איך מחושבת העלות."
+
+msgid "Show product recommendations (upsells and cross-sells)"
+msgstr "הצגת המלצות מוצרים (אפסייל וקרוס-סייל)"
+
+msgid "Upsells of the products in the cart"
+msgstr "מוצרי אפסייל של המוצרים בעגלה"
+
+msgid "Upsells first, then cross-sells"
+msgstr "קודם אפסייל, אחר כך קרוס-סייל"
+
+msgid "How many products to suggest"
+msgstr "כמה מוצרים להציע"
+
+msgid "With more than one they appear as a swipeable row."
+msgstr "כשיש יותר מאחד הם מוצגים בשורה שאפשר לגלול."
+
+msgid "Show a tiered rewards bar"
+msgstr "הצגת פס תגמולים מדורג"
+
+msgid ""
+"Up to 3 steps, for example free shipping, then 10% off, then a free gift. It "
+"replaces the free shipping bar above."
+msgstr ""
+"עד 3 שלבים, למשל משלוח חינם, אחר כך 10% הנחה ואז מתנה. הפס מחליף את פס "
+"המשלוח החינם שלמעלה."
+
+msgid "Step %d: cart amount"
+msgstr "שלב %d: סכום בעגלה"
+
+msgid "Cart subtotal needed to unlock this step. 0 turns the step off."
+msgstr "סכום הביניים בעגלה שנדרש כדי לפתוח את השלב. 0 מכבה את השלב."
+
+msgid "Step %d: reward"
+msgstr "שלב %d: תגמול"
+
+msgid "Step %d: discount percent"
+msgstr "שלב %d: אחוז הנחה"
+
+msgid "Step %d: gift product ID"
+msgstr "שלב %d: מזהה מוצר המתנה"
+
+msgid ""
+"Find the ID under Products (hover a product). It is added to the cart for "
+"free once the amount is reached and removed if the cart drops below it."
+msgstr ""
+"את המזהה מוצאים במסך המוצרים (בריחוף מעל מוצר). המוצר נוסף לעגלה בחינם "
+"כשהסכום מושג, ויוצא ממנה אם העגלה יורדת מתחתיו."
+
+msgid "Step %d: name shown on the bar"
+msgstr "שלב %d: השם שמוצג על הפס"
+
+msgid ""
+"Leave empty for an automatic name such as \"Free shipping\" or \"10% off\"."
+msgstr "השאירו ריק לשם אוטומטי כמו \"משלוח חינם\" או \"10% הנחה\"."
+
+msgid "Spend {remaining} more to get {reward}"
+msgstr "עוד {remaining} ומקבלים {reward}"
+
+msgid "Rewards bar text"
+msgstr "טקסט פס התגמולים"
+
+msgid "{remaining} is the amount left, {reward} is the next reward."
+msgstr "{remaining} הוא הסכום שנשאר, {reward} הוא התגמול הבא."
+
+msgid "You unlocked every reward!"
+msgstr "פתחתם את כל התגמולים!"
+
+msgid "Text when every step is reached"
+msgstr "טקסט כשכל השלבים הושגו"
+
+msgid "Free gift"
+msgstr "מתנה"
+
+msgid "Label on the gift line"
+msgstr "תווית בשורת המתנה"
+
+msgid "Show Apple Pay / Google Pay express buttons"
+msgstr "הצגת כפתורי תשלום מהיר Apple Pay / Google Pay"
+
+msgid ""
+"Only appears when an active payment method supports express checkout "
+"(WooPayments, Stripe or PayPal Payments) and only on devices that support "
+"it. The button takes the shopper to the checkout, where your payment method "
+"opens its express payment sheet."
+msgstr ""
+"מופיע רק כשאמצעי תשלום פעיל תומך בתשלום מהיר (WooPayments, Stripe או PayPal "
+"Payments), ורק במכשירים שתומכים בכך. הכפתור מעביר את הקונה לקופה, ושם אמצעי "
+"התשלום פותח את חלון התשלום המהיר."
+
+msgid "%s%% off"
+msgstr "%s%% הנחה"
+
+msgid "Apple Pay button (screen readers)"
+msgstr "כפתור Apple Pay (לקוראי מסך)"
+
+msgid "Pay with Apple Pay"
+msgstr "תשלום ב-Apple Pay"
+
+msgid "Google Pay button (screen readers)"
+msgstr "כפתור Google Pay (לקוראי מסך)"
+
+msgid "Pay with Google Pay"
+msgstr "תשלום ב-Google Pay"
+
+msgid "Divider under the express buttons"
+msgstr "קו מפריד מתחת לכפתורי התשלום המהיר"
+
+msgid "or pay with card"
+msgstr "או תשלום בכרטיס"
+
+msgid "Side drawer"
+msgstr "מגירה צדדית"
+
+msgid "Full-height panel that slides in from the side. The classic."
+msgstr "לוח בגובה המסך שנפתח מהצד. הקלאסי."
+
+msgid "Floating card"
+msgstr "כרטיס צף"
+
+msgid "A rounded card that floats above the page with space around it."
+msgstr "כרטיס מעוגל שמרחף מעל העמוד עם מרווח מסביב."
+
+msgid "Bottom sheet"
+msgstr "גיליון תחתון"
+
+msgid ""
+"Rises from the bottom like an app. Products sit in two columns on wide "
+"screens."
+msgstr "עולה מלמטה כמו באפליקציה. במסכים רחבים המוצרים מסודרים בשתי עמודות."
+
+msgid "Centered popup"
+msgstr "חלון קופץ במרכז"
+
+msgid ""
+"A popup in the middle of the screen: products on one side, order summary on "
+"the other."
+msgstr "חלון במרכז המסך: המוצרים בצד אחד וסיכום ההזמנה בצד השני."
+
+msgid "Mini cart dropdown"
+msgstr "עגלה מוקטנת נפתחת"
+
+msgid ""
+"A compact card under the header. The page is not dimmed, good for quick "
+"checks."
+msgstr "כרטיס קומפקטי מתחת לכותרת. העמוד לא מוחשך, טוב להצצה מהירה."
+
+msgid "Design"
+msgstr "עיצוב"
+
+msgid "Docs"
+msgstr "מדריך"
+
+msgid "Primary color"
+msgstr "צבע ראשי"
+
+msgid "Main buttons and highlights."
+msgstr "כפתורים ראשיים והדגשות."
+
+msgid "Text on primary"
+msgstr "טקסט על הצבע הראשי"
+
+msgid "Text and icons on primary buttons."
+msgstr "טקסט ואייקונים על כפתורים ראשיים."
+
+msgid "Accent color"
+msgstr "צבע הדגשה"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "תגיות, לבבות, פס התקדמות והדגשות קטנות."
+
+msgid "Background"
+msgstr "רקע"
+
+msgid "Panels, drawers and popups."
+msgstr "פאנלים, מגירות וחלונות קופצים."
+
+msgid "Borders and dividers"
+msgstr "גבולות וקווי הפרדה"
+
+msgid "Font"
+msgstr "גופן"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr "\"ירושה מהתבנית\" משתמש בגופן של האתר, כך שהתוסף משתלב."
+
+msgid "Inherit from theme"
+msgstr "ירושה מהתבנית"
+
+msgid "System UI"
+msgstr "גופן מערכת"
+
+msgid "Serif"
+msgstr "סריף"
+
+msgid "Custom font stack"
+msgstr "גופן מותאם"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"לדוגמה: \"Heebo\", Arial, sans-serif. הגופן צריך להיות טעון כבר על ידי "
+"התבנית."
+
+msgid "Base text size"
+msgstr "גודל טקסט בסיסי"
+
+msgid "Empty follows the theme."
+msgstr "ריק = לפי התבנית."
+
+msgid "Title size"
+msgstr "גודל כותרת"
+
+msgid "Empty uses the default."
+msgstr "ריק = ברירת המחדל."
+
+msgid "Shadow"
+msgstr "צל"
+
+msgid "Default"
+msgstr "ברירת מחדל"
+
+msgid "Soft"
+msgstr "רך"
+
+msgid "Medium"
+msgstr "בינוני"
+
+msgid "Strong"
+msgstr "חזק"
+
+msgid "Normal"
+msgstr "רגיל"
+
+msgid "Roomy"
+msgstr "מרווח"
+
+msgid "Black and white, square corners, flat."
+msgstr "שחור-לבן, פינות ישרות, שטוח."
+
+msgid "Luxe"
+msgstr "יוקרתי"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "שנהב חם, נגיעות זהב, גופן סריף."
+
+msgid "Bold"
+msgstr "נועז"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "צבע חזק, כפתורים בולטים, צללים ברורים."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "גוני פסטל, פינות מעוגלות, אוורירי."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "השאירו את %s או %d: הם מוחלפים בערך."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "אין לך הרשאה לבצע פעולה זו."
+
+msgid "Product pages"
+msgstr "עמודי מוצר"
+
+msgid "Product categories and tags"
+msgstr "קטגוריות ותגיות מוצרים"
+
+msgid "My account"
+msgstr "החשבון שלי"
+
+msgid "Other pages"
+msgstr "עמודים אחרים"
+
+msgid "Blog posts and archives"
+msgstr "פוסטים וארכיונים"
+
+msgid "Search results"
+msgstr "תוצאות חיפוש"
+
+msgid "%s: Design & Texts"
+msgstr "%s: עיצוב וטקסטים"
+
+msgid "All changes saved"
+msgstr "כל השינויים נשמרו"
+
+msgid "Template applied. Save to keep it."
+msgstr "התבנית הוחלה. שמרו כדי להשאיר אותה."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr "לאפס את כל הגדרות העיצוב והטקסטים של התוסף לברירת המחדל? אי אפשר לבטל."
+
+msgid "Updating preview…"
+msgstr "מעדכן תצוגה מקדימה…"
+
+msgid "customized"
+msgstr "מותאם"
+
+msgid "No texts match your search."
+msgstr "אין טקסטים שתואמים לחיפוש."
+
+msgid "You have unsaved changes."
+msgstr "יש שינויים שלא נשמרו."
+
+msgid "Clear %s"
+msgstr "ניקוי %s"
+
+msgid "Auto"
+msgstr "אוטומטי"
+
+msgid "Templates"
+msgstr "תבניות"
+
+msgid "Colors & type"
+msgstr "צבעים וגופנים"
+
+msgid "Position"
+msgstr "מיקום"
+
+msgid "Display rules"
+msgstr "כללי תצוגה"
+
+msgid "Texts"
+msgstr "טקסטים"
+
+msgid "Import & export"
+msgstr "ייבוא וייצוא"
+
+msgid "Design and texts saved."
+msgstr "העיצוב והטקסטים נשמרו."
+
+msgid "Everything is back to the defaults."
+msgstr "הכל חזר לברירת המחדל."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr "הקובץ אינו ייצוא תקין של התוסף. לא שונה דבר."
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only "
+"when you save."
+msgstr ""
+"התאימו לכל תבנית. השינויים מוצגים מיד בתצוגה המקדימה ועולים לאתר רק בשמירה."
+
+msgid "Other settings"
+msgstr "הגדרות נוספות"
+
+msgid "Design sections"
+msgstr "חלקי העיצוב"
+
+msgid "Start from a template"
+msgstr "התחילו מתבנית"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. Fine-"
+"tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"תבנית קובעת צבעים, גופן, פינות, צל ומרווחים בלחיצה אחת. אפשר לדייק אחר כך "
+"ב\"צבעים וגופנים\". שום דבר לא עולה לאתר עד השמירה."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"טיפ: גופן \"ירושה מהתבנית\" וצבעים ריקים גורמים לתוסף להתאים את עצמו לתבנית "
+"באופן אוטומטי."
+
+msgid "Typography"
+msgstr "טיפוגרפיה"
+
+msgid "Shape and depth"
+msgstr "צורה ועומק"
+
+msgid "Side offset"
+msgstr "מרחק מהצד"
+
+msgid "Distance from the screen edge."
+msgstr "המרחק מקצה המסך."
+
+msgid "Vertical offset"
+msgstr "מרחק אנכי"
+
+msgid "Distance from the top or bottom edge."
+msgstr "המרחק מהקצה העליון או התחתון."
+
+msgid "Stacking order (z-index)"
+msgstr "סדר שכבות (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"הגדילו אם כותרת התבנית או וידג'ט צ'אט מסתירים את הרכיב. ריק = ברירת מחדל."
+
+msgid "Pages"
+msgstr "עמודים"
+
+msgid "Show on"
+msgstr "היכן להציג"
+
+msgid "Every page"
+msgstr "כל העמודים"
+
+msgid "Only these"
+msgstr "רק באלה"
+
+msgid "All except these"
+msgstr "בכולם חוץ מאלה"
+
+msgid "Page types"
+msgstr "סוגי עמודים"
+
+msgid "Specific page, post or product IDs"
+msgstr "מזהי עמודים, פוסטים או מוצרים"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "מופרדים בפסיקים, לדוגמה 12, 48."
+
+msgid "Product categories"
+msgstr "קטגוריות מוצרים"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr "חל על עמודי מוצר ועמודי קטגוריה. השאירו הכל לא מסומן לכל הקטגוריות."
+
+msgid "Ticked categories are"
+msgstr "הקטגוריות המסומנות"
+
+msgid "The only ones shown"
+msgstr "הן היחידות שיוצגו"
+
+msgid "Hidden"
+msgstr "מוסתרות"
+
+msgid "Visitors and devices"
+msgstr "מבקרים ומכשירים"
+
+msgid "Show to"
+msgstr "למי להציג"
+
+msgid "Everyone"
+msgstr "כולם"
+
+msgid "Logged-in customers"
+msgstr "לקוחות מחוברים"
+
+msgid "Guests"
+msgstr "אורחים"
+
+msgid "Devices"
+msgstr "מכשירים"
+
+msgid "Desktop"
+msgstr "מחשב"
+
+msgid "Tablet"
+msgstr "טאבלט"
+
+msgid "Mobile"
+msgstr "נייד"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr "כללי מכשירים מבוססים על רוחב המסך, כך שהם עובדים גם עם מטמון עמודים."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"התצוגה המקדימה תמיד מציגה את התוסף כדי שתוכלו להמשיך לעצב. הכללים חלים על "
+"מבקרים אחרי השמירה."
+
+msgid "Search texts"
+msgstr "חיפוש טקסטים"
+
+msgid "Search texts…"
+msgstr "חיפוש טקסטים…"
+
+msgid "Only changed"
+msgstr "רק ששונו"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"כל מילה שהקונים רואים. השאירו שדה ריק לשימוש בברירת המחדל, שמתאימה לשפת האתר."
+
+msgid "General"
+msgstr "כללי"
+
+msgid "Export"
+msgstr "ייצוא"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy "
+"them to another site."
+msgstr ""
+"הורידו את העיצוב, המיקומים, הכללים והטקסטים השמורים כקובץ JSON כדי להעתיק "
+"לאתר אחר."
+
+msgid "Download JSON"
+msgstr "הורדת JSON"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr "בחרו קובץ ייצוא או הדביקו את תוכנו. רק מה שבקובץ ישתנה."
+
+msgid "JSON file"
+msgstr "קובץ JSON"
+
+msgid "Or paste JSON"
+msgstr "או הדביקו JSON"
+
+msgid "Reset"
+msgstr "איפוס"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"החזרת כל הגדרות העיצוב, המיקומים, הכללים והטקסטים בעמוד זה לברירת המחדל. "
+"הגדרות אחרות של התוסף לא ישתנו."
+
+msgid "Reset to defaults"
+msgstr "איפוס לברירת המחדל"
+
+msgid "Live preview"
+msgstr "תצוגה מקדימה חיה"
+
+msgid "Preview page"
+msgstr "עמוד לתצוגה"
+
+msgid "Preview width"
+msgstr "רוחב תצוגה"
+
+msgid "Refresh"
+msgstr "רענון"
+
+msgid "Live preview of your store"
+msgstr "תצוגה מקדימה חיה של החנות"
+
+msgid "Layout"
+msgstr "פריסה"
+
+msgid "Layout template"
+msgstr "תבנית פריסה"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors. "
+"Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"כל תבנית מסדרת את החלקים בעמוד אחרת, לא רק את הצבעים. בחרו אחת וצפו בתצוגה "
+"המקדימה; השינוי עולה לאתר רק כששומרים."
+
+msgid "Color and type presets"
+msgstr "ערכות צבע וגופן"
+
+msgid "(one)"
+msgstr "(יחיד)"
+
+msgid "(several)"
+msgstr "(רבים)"
+
+msgid "Analytics"
+msgstr "נתונים"
+
+msgid "Insights"
+msgstr "תובנות"
+
+msgid "Pro features"
+msgstr "תכונות Pro"
+
+msgid "Widgets & placement"
+msgstr "ווידג׳טים ומיקום"

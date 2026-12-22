@@ -1,0 +1,513 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: el\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Primary color"
+msgstr "Κύριο χρώμα"
+
+msgid "Main buttons and highlights."
+msgstr "Κύρια κουμπιά και επισημάνσεις."
+
+msgid "Text on primary"
+msgstr "Κείμενο στο κύριο χρώμα"
+
+msgid "Text and icons on primary buttons."
+msgstr "Κείμενο και εικονίδια στα κύρια κουμπιά."
+
+msgid "Accent color"
+msgstr "Χρώμα έμφασης"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "Σήματα, καρδιές, πρόοδος και μικρές επισημάνσεις."
+
+msgid "Text color"
+msgstr "Χρώμα κειμένου"
+
+msgid "Secondary text"
+msgstr "Δευτερεύον κείμενο"
+
+msgid "Background"
+msgstr "Φόντο"
+
+msgid "Panels, drawers and popups."
+msgstr "Πάνελ, συρτάρια και αναδυόμενα παράθυρα."
+
+msgid "Borders and dividers"
+msgstr "Περιγράμματα και διαχωριστικά"
+
+msgid "Font"
+msgstr "Γραμματοσειρά"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr ""
+"Η «Από το θέμα» χρησιμοποιεί τη γραμματοσειρά του θέματός σας, ώστε το "
+"πρόσθετο να ταιριάζει."
+
+msgid "Inherit from theme"
+msgstr "Από το θέμα"
+
+msgid "System UI"
+msgstr "Γραμματοσειρά συστήματος"
+
+msgid "Serif"
+msgstr "Με πατούρες"
+
+msgid "Rounded"
+msgstr "Στρογγυλεμένη"
+
+msgid "Custom font stack"
+msgstr "Προσαρμοσμένη σειρά γραμματοσειρών"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"Για παράδειγμα: \"Heebo\", Arial, sans-serif. Η γραμματοσειρά πρέπει να "
+"φορτώνεται ήδη από το θέμα σας."
+
+msgid "Base text size"
+msgstr "Βασικό μέγεθος κειμένου"
+
+msgid "Empty follows the theme."
+msgstr "Κενό ακολουθεί το θέμα."
+
+msgid "Title size"
+msgstr "Μέγεθος τίτλου"
+
+msgid "Empty uses the default."
+msgstr "Κενό χρησιμοποιεί την προεπιλογή."
+
+msgid "Corner radius"
+msgstr "Ακτίνα γωνιών"
+
+msgid "Shadow"
+msgstr "Σκιά"
+
+msgid "Default"
+msgstr "Προεπιλογή"
+
+msgid "None"
+msgstr "Καμία"
+
+msgid "Soft"
+msgstr "Απαλή"
+
+msgid "Medium"
+msgstr "Μεσαία"
+
+msgid "Strong"
+msgstr "Έντονη"
+
+msgid "Spacing"
+msgstr "Αποστάσεις"
+
+msgid "Compact"
+msgstr "Συμπαγείς"
+
+msgid "Normal"
+msgstr "Κανονικές"
+
+msgid "Roomy"
+msgstr "Άνετες"
+
+msgid "Minimal"
+msgstr "Μινιμαλιστικό"
+
+msgid "Black and white, square corners, flat."
+msgstr "Ασπρόμαυρο, τετράγωνες γωνίες, επίπεδο."
+
+msgid "Luxe"
+msgstr "Πολυτελές"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "Ζεστό ιβουάρ, χρυσή έμφαση, γραμματοσειρά με πατούρες."
+
+msgid "Bold"
+msgstr "Τολμηρό"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "Έντονο χρώμα, μεγάλα κουμπιά, καθαρές σκιές."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "Παστέλ τόνοι, στρογγυλές γωνίες, ευάερο."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "Κρατήστε το σύμβολο %s ή %d: αντικαθίσταται με μια τιμή."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Λυπούμαστε, δεν επιτρέπεται να το κάνετε αυτό."
+
+msgid "Home page"
+msgstr "Αρχική σελίδα"
+
+msgid "Shop page"
+msgstr "Σελίδα καταστήματος"
+
+msgid "Product pages"
+msgstr "Σελίδες προϊόντων"
+
+msgid "Product categories and tags"
+msgstr "Κατηγορίες και ετικέτες προϊόντων"
+
+msgid "Cart"
+msgstr "Καλάθι"
+
+msgid "My account"
+msgstr "Ο λογαριασμός μου"
+
+msgid "Other pages"
+msgstr "Άλλες σελίδες"
+
+msgid "Blog posts and archives"
+msgstr "Άρθρα ιστολογίου και αρχεία"
+
+msgid "Search results"
+msgstr "Αποτελέσματα αναζήτησης"
+
+msgid "%s: Design & Texts"
+msgstr "%s: Σχεδίαση και κείμενα"
+
+msgid "Design"
+msgstr "Σχεδίαση"
+
+msgid "Unsaved changes"
+msgstr "Μη αποθηκευμένες αλλαγές"
+
+msgid "All changes saved"
+msgstr "Όλες οι αλλαγές αποθηκεύτηκαν"
+
+msgid "Template applied. Save to keep it."
+msgstr "Το πρότυπο εφαρμόστηκε. Αποθηκεύστε για να το κρατήσετε."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"Επαναφορά όλων των ρυθμίσεων σχεδίασης και των κειμένων αυτού του πρόσθετου "
+"στις προεπιλογές; Δεν μπορεί να αναιρεθεί."
+
+msgid "Updating preview…"
+msgstr "Ενημέρωση προεπισκόπησης…"
+
+msgid "customized"
+msgstr "προσαρμοσμένο"
+
+msgid "No texts match your search."
+msgstr "Κανένα κείμενο δεν ταιριάζει με την αναζήτηση."
+
+msgid "You have unsaved changes."
+msgstr "Έχετε μη αποθηκευμένες αλλαγές."
+
+msgid "Clear %s"
+msgstr "Εκκαθάριση %s"
+
+msgid "Auto"
+msgstr "Αυτόματο"
+
+msgid "Templates"
+msgstr "Πρότυπα"
+
+msgid "Colors & type"
+msgstr "Χρώματα και γραμματοσειρά"
+
+msgid "Position"
+msgstr "Θέση"
+
+msgid "Display rules"
+msgstr "Κανόνες εμφάνισης"
+
+msgid "Texts"
+msgstr "Κείμενα"
+
+msgid "Import & export"
+msgstr "Εισαγωγή και εξαγωγή"
+
+msgid "Design and texts saved."
+msgstr "Η σχεδίαση και τα κείμενα αποθηκεύτηκαν."
+
+msgid "Everything is back to the defaults."
+msgstr "Όλα επέστρεψαν στις προεπιλογές."
+
+msgid "Settings imported."
+msgstr "Οι ρυθμίσεις εισήχθησαν."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr ""
+"Αυτό το αρχείο δεν είναι έγκυρη εξαγωγή για αυτό το πρόσθετο. Δεν άλλαξε "
+"τίποτα."
+
+msgid "Design & Texts"
+msgstr "Σχεδίαση και κείμενα"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr ""
+"Ταιριάξτε το με οποιοδήποτε θέμα. Οι αλλαγές φαίνονται ζωντανά στην "
+"προεπισκόπηση και δημοσιεύονται μόνο όταν αποθηκεύσετε."
+
+msgid "Other settings"
+msgstr "Άλλες ρυθμίσεις"
+
+msgid "Design sections"
+msgstr "Ενότητες σχεδίασης"
+
+msgid "Start from a template"
+msgstr "Ξεκινήστε από πρότυπο"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"Ένα πρότυπο ορίζει χρώματα, γραμματοσειρά, γωνίες, σκιά και αποστάσεις με "
+"ένα κλικ. Ρυθμίστε έπειτα λεπτομερώς στο «Χρώματα και γραμματοσειρά». Τίποτα"
+" δεν δημοσιεύεται πριν αποθηκεύσετε."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"Συμβουλή: οι γραμματοσειρές «Από το θέμα» και τα κενά χρώματα κάνουν το "
+"πρόσθετο να ακολουθεί αυτόματα το θέμα σας."
+
+msgid "Colors"
+msgstr "Χρώματα"
+
+msgid "Typography"
+msgstr "Τυπογραφία"
+
+msgid "Shape and depth"
+msgstr "Σχήμα και βάθος"
+
+msgid "Side offset"
+msgstr "Πλευρική απόσταση"
+
+msgid "Distance from the screen edge."
+msgstr "Απόσταση από την άκρη της οθόνης."
+
+msgid "Vertical offset"
+msgstr "Κατακόρυφη απόσταση"
+
+msgid "Distance from the top or bottom edge."
+msgstr "Απόσταση από το πάνω ή το κάτω άκρο."
+
+msgid "Stacking order (z-index)"
+msgstr "Σειρά επικάλυψης (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"Αυξήστε την αν η κεφαλίδα του θέματος ή ένα widget συνομιλίας καλύπτει αυτό "
+"το στοιχείο. Κενό χρησιμοποιεί την προεπιλογή."
+
+msgid "Pages"
+msgstr "Σελίδες"
+
+msgid "Show on"
+msgstr "Εμφάνιση σε"
+
+msgid "Every page"
+msgstr "Κάθε σελίδα"
+
+msgid "Only these"
+msgstr "Μόνο αυτές"
+
+msgid "All except these"
+msgstr "Όλες εκτός από αυτές"
+
+msgid "Page types"
+msgstr "Τύποι σελίδων"
+
+msgid "Specific page, post or product IDs"
+msgstr "Συγκεκριμένα ID σελίδων, άρθρων ή προϊόντων"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "Χωρισμένα με κόμμα, για παράδειγμα 12, 48."
+
+msgid "Product categories"
+msgstr "Κατηγορίες προϊόντων"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"Ισχύει σε σελίδες προϊόντων και κατηγοριών. Αφήστε όλα ασημείωτα για κάθε "
+"κατηγορία."
+
+msgid "Ticked categories are"
+msgstr "Οι επιλεγμένες κατηγορίες είναι"
+
+msgid "The only ones shown"
+msgstr "Οι μόνες που εμφανίζονται"
+
+msgid "Hidden"
+msgstr "Κρυφές"
+
+msgid "Visitors and devices"
+msgstr "Επισκέπτες και συσκευές"
+
+msgid "Show to"
+msgstr "Εμφάνιση σε"
+
+msgid "Everyone"
+msgstr "Όλους"
+
+msgid "Logged-in customers"
+msgstr "Συνδεδεμένους πελάτες"
+
+msgid "Guests"
+msgstr "Επισκέπτες χωρίς λογαριασμό"
+
+msgid "Devices"
+msgstr "Συσκευές"
+
+msgid "Desktop"
+msgstr "Υπολογιστής"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Mobile"
+msgstr "Κινητό"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr ""
+"Οι κανόνες συσκευών χρησιμοποιούν το πλάτος οθόνης, οπότε λειτουργούν και με"
+" προσωρινή αποθήκευση σελίδων."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"Η προεπισκόπηση δείχνει πάντα το πρόσθετο, ώστε να συνεχίσετε τη σχεδίαση. "
+"Οι κανόνες ισχύουν για τους επισκέπτες μετά την αποθήκευση."
+
+msgid "Search texts"
+msgstr "Αναζήτηση κειμένων"
+
+msgid "Search texts…"
+msgstr "Αναζήτηση κειμένων…"
+
+msgid "Only changed"
+msgstr "Μόνο αλλαγμένα"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"Κάθε λέξη που βλέπουν οι πελάτες. Αφήστε ένα πεδίο κενό για την προεπιλογή, "
+"που ακολουθεί τη γλώσσα του ιστότοπου."
+
+msgid "General"
+msgstr "Γενικά"
+
+msgid "Export"
+msgstr "Εξαγωγή"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr ""
+"Κατεβάστε τη σχεδίαση, τις θέσεις, τους κανόνες και τα κείμενα ως αρχείο "
+"JSON για να τα αντιγράψετε σε άλλον ιστότοπο."
+
+msgid "Download JSON"
+msgstr "Λήψη JSON"
+
+msgid "Import"
+msgstr "Εισαγωγή"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr ""
+"Επιλέξτε ένα εξαγόμενο αρχείο ή επικολλήστε το περιεχόμενό του. Αλλάζει μόνο"
+" ό,τι περιέχει το αρχείο."
+
+msgid "JSON file"
+msgstr "Αρχείο JSON"
+
+msgid "Or paste JSON"
+msgstr "Ή επικολλήστε JSON"
+
+msgid "Reset"
+msgstr "Επαναφορά"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"Επαναφέρει στις προεπιλογές κάθε ρύθμιση σχεδίασης, θέση, κανόνα και κείμενο"
+" αυτής της σελίδας. Οι άλλες ρυθμίσεις του πρόσθετου δεν αλλάζουν."
+
+msgid "Reset to defaults"
+msgstr "Επαναφορά προεπιλογών"
+
+msgid "Save changes"
+msgstr "Αποθήκευση αλλαγών"
+
+msgid "Live preview"
+msgstr "Ζωντανή προεπισκόπηση"
+
+msgid "Preview page"
+msgstr "Σελίδα προεπισκόπησης"
+
+msgid "Preview width"
+msgstr "Πλάτος προεπισκόπησης"
+
+msgid "Refresh"
+msgstr "Ανανέωση"
+
+msgid "Live preview of your store"
+msgstr "Ζωντανή προεπισκόπηση του καταστήματός σας"
+
+msgid "Layout"
+msgstr "Διάταξη"
+
+msgid "Layout template"
+msgstr "Πρότυπο διάταξης"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"Κάθε διάταξη τοποθετεί διαφορετικά τα μέρη στη σελίδα, όχι μόνο τα χρώματα. "
+"Επιλέξτε μία και δείτε την προεπισκόπηση· δημοσιεύεται μόνο όταν "
+"αποθηκεύσετε."
+
+msgid "Color and type presets"
+msgstr "Προκαθορισμένα χρώματα και γραμματοσειρές"
+
+msgid "A product page"
+msgstr "Μια σελίδα προϊόντος"
+
+msgid "(one)"
+msgstr "(ένα)"
+
+msgid "(several)"
+msgstr "(πολλά)"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Analytics"
+msgstr "Αναλυτικά"
+
+msgid "Insights"
+msgstr "Insights"
+
+msgid "Pro features"
+msgstr "Λειτουργίες Pro"
+
+msgid "Widgets & placement"
+msgstr "Widgets & θέση"

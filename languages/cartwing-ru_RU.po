@@ -1,0 +1,513 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: ru_RU\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Primary color"
+msgstr "Основной цвет"
+
+msgid "Main buttons and highlights."
+msgstr "Главные кнопки и выделения."
+
+msgid "Text on primary"
+msgstr "Текст на основном цвете"
+
+msgid "Text and icons on primary buttons."
+msgstr "Текст и значки на основных кнопках."
+
+msgid "Accent color"
+msgstr "Акцентный цвет"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "Значки, сердечки, прогресс и небольшие выделения."
+
+msgid "Text color"
+msgstr "Цвет текста"
+
+msgid "Secondary text"
+msgstr "Второстепенный текст"
+
+msgid "Background"
+msgstr "Фон"
+
+msgid "Panels, drawers and popups."
+msgstr "Панели, выдвижные окна и всплывающие окна."
+
+msgid "Borders and dividers"
+msgstr "Рамки и разделители"
+
+msgid "Font"
+msgstr "Шрифт"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr ""
+"«Как в теме» использует шрифт вашей темы, чтобы плагин выглядел органично."
+
+msgid "Inherit from theme"
+msgstr "Как в теме"
+
+msgid "System UI"
+msgstr "Системный"
+
+msgid "Serif"
+msgstr "С засечками"
+
+msgid "Rounded"
+msgstr "Скруглённая"
+
+msgid "Custom font stack"
+msgstr "Свой набор шрифтов"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"Например: \"Heebo\", Arial, sans-serif. Шрифт уже должен загружаться вашей "
+"темой."
+
+msgid "Base text size"
+msgstr "Базовый размер текста"
+
+msgid "Empty follows the theme."
+msgstr "Пусто — как в теме."
+
+msgid "Title size"
+msgstr "Размер заголовка"
+
+msgid "Empty uses the default."
+msgstr "Пусто — значение по умолчанию."
+
+msgid "Corner radius"
+msgstr "Радиус углов"
+
+msgid "Shadow"
+msgstr "Тень"
+
+msgid "Default"
+msgstr "По умолчанию"
+
+msgid "None"
+msgstr "Нет"
+
+msgid "Soft"
+msgstr "Мягкий"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Strong"
+msgstr "Сильная"
+
+msgid "Spacing"
+msgstr "Отступы"
+
+msgid "Compact"
+msgstr "Компактные"
+
+msgid "Normal"
+msgstr "Обычные"
+
+msgid "Roomy"
+msgstr "Просторные"
+
+msgid "Minimal"
+msgstr "Минимальный"
+
+msgid "Black and white, square corners, flat."
+msgstr "Чёрно-белый, прямые углы, плоский."
+
+msgid "Luxe"
+msgstr "Люкс"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "Тёплая слоновая кость, золотой акцент, шрифт с засечками."
+
+msgid "Bold"
+msgstr "Жирный"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "Насыщенный цвет, крупные кнопки, чёткие тени."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "Пастельные тона, скруглённые углы, воздушно."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "Сохраните заполнитель %s или %d: он заменяется значением."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Извините, у вас нет прав на это действие."
+
+msgid "Home page"
+msgstr "Главная страница"
+
+msgid "Shop page"
+msgstr "Страница магазина"
+
+msgid "Product pages"
+msgstr "Страницы товаров"
+
+msgid "Product categories and tags"
+msgstr "Категории и метки товаров"
+
+msgid "Cart"
+msgstr "Корзина"
+
+msgid "My account"
+msgstr "Мой аккаунт"
+
+msgid "Other pages"
+msgstr "Другие страницы"
+
+msgid "Blog posts and archives"
+msgstr "Записи блога и архивы"
+
+msgid "Search results"
+msgstr "Результаты поиска"
+
+msgid "%s: Design & Texts"
+msgstr "%s: Дизайн и тексты"
+
+msgid "Design"
+msgstr "Дизайн"
+
+msgid "Unsaved changes"
+msgstr "Несохранённые изменения"
+
+msgid "All changes saved"
+msgstr "Все изменения сохранены"
+
+msgid "Template applied. Save to keep it."
+msgstr "Шаблон применён. Сохраните, чтобы оставить его."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"Сбросить все настройки дизайна и тексты этого плагина к значениям по "
+"умолчанию? Это действие нельзя отменить."
+
+msgid "Updating preview…"
+msgstr "Обновление предпросмотра…"
+
+msgid "customized"
+msgstr "изменено"
+
+msgid "No texts match your search."
+msgstr "Нет текстов, соответствующих поиску."
+
+msgid "You have unsaved changes."
+msgstr "У вас есть несохранённые изменения."
+
+msgid "Clear %s"
+msgstr "Очистить %s"
+
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Templates"
+msgstr "Шаблоны"
+
+msgid "Colors & type"
+msgstr "Цвета и шрифт"
+
+msgid "Position"
+msgstr "Положение"
+
+msgid "Display rules"
+msgstr "Правила показа"
+
+msgid "Texts"
+msgstr "Тексты"
+
+msgid "Import & export"
+msgstr "Импорт и экспорт"
+
+msgid "Design and texts saved."
+msgstr "Дизайн и тексты сохранены."
+
+msgid "Everything is back to the defaults."
+msgstr "Всё возвращено к значениям по умолчанию."
+
+msgid "Settings imported."
+msgstr "Настройки импортированы."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr ""
+"Этот файл не является корректным экспортом для этого плагина. Ничего не "
+"изменено."
+
+msgid "Design & Texts"
+msgstr "Дизайн и тексты"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr ""
+"Подстройте под любую тему. Изменения сразу видны в предпросмотре и "
+"становятся публичными только после сохранения."
+
+msgid "Other settings"
+msgstr "Другие настройки"
+
+msgid "Design sections"
+msgstr "Разделы дизайна"
+
+msgid "Start from a template"
+msgstr "Начать с шаблона"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"Шаблон задаёт цвета, шрифт, углы, тень и отступы одним кликом. Затем "
+"донастройте в разделе «Цвета и шрифт». Ничего не публикуется, пока вы не "
+"сохраните."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"Совет: шрифт «Как в теме» и пустые цвета заставляют плагин автоматически "
+"следовать вашей теме."
+
+msgid "Colors"
+msgstr "Цвета"
+
+msgid "Typography"
+msgstr "Типографика"
+
+msgid "Shape and depth"
+msgstr "Форма и глубина"
+
+msgid "Side offset"
+msgstr "Отступ сбоку"
+
+msgid "Distance from the screen edge."
+msgstr "Расстояние от края экрана."
+
+msgid "Vertical offset"
+msgstr "Вертикальный отступ"
+
+msgid "Distance from the top or bottom edge."
+msgstr "Расстояние от верхнего или нижнего края."
+
+msgid "Stacking order (z-index)"
+msgstr "Порядок наложения (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"Увеличьте, если шапка темы или виджет чата перекрывает этот элемент. Пусто —"
+" значение по умолчанию."
+
+msgid "Pages"
+msgstr "Страницы"
+
+msgid "Show on"
+msgstr "Показывать на"
+
+msgid "Every page"
+msgstr "Всех страницах"
+
+msgid "Only these"
+msgstr "Только этих"
+
+msgid "All except these"
+msgstr "Всех, кроме этих"
+
+msgid "Page types"
+msgstr "Типы страниц"
+
+msgid "Specific page, post or product IDs"
+msgstr "ID конкретных страниц, записей или товаров"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "Через запятую, например 12, 48."
+
+msgid "Product categories"
+msgstr "Категории товаров"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"Действует на страницах товаров и категорий. Не отмечайте ничего, чтобы "
+"показывать во всех категориях."
+
+msgid "Ticked categories are"
+msgstr "Отмеченные категории"
+
+msgid "The only ones shown"
+msgstr "Единственные показанные"
+
+msgid "Hidden"
+msgstr "Скрыто"
+
+msgid "Visitors and devices"
+msgstr "Посетители и устройства"
+
+msgid "Show to"
+msgstr "Показывать"
+
+msgid "Everyone"
+msgstr "Всем"
+
+msgid "Logged-in customers"
+msgstr "Вошедшим покупателям"
+
+msgid "Guests"
+msgstr "Гостям"
+
+msgid "Devices"
+msgstr "Устройства"
+
+msgid "Desktop"
+msgstr "Компьютер"
+
+msgid "Tablet"
+msgstr "Планшет"
+
+msgid "Mobile"
+msgstr "Мобильный"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr ""
+"Правила устройств используют ширину экрана, поэтому работают и при "
+"кешировании страниц."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"Предпросмотр всегда показывает плагин, чтобы вы могли продолжать оформление."
+" Правила применяются к посетителям после сохранения."
+
+msgid "Search texts"
+msgstr "Поиск текстов"
+
+msgid "Search texts…"
+msgstr "Поиск текстов…"
+
+msgid "Only changed"
+msgstr "Только изменённые"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"Каждое слово, которое видят покупатели. Оставьте поле пустым, чтобы "
+"использовать значение по умолчанию на языке сайта."
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Export"
+msgstr "Экспорт"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr ""
+"Скачайте сохранённый дизайн, положения, правила и тексты в виде JSON-файла, "
+"чтобы перенести их на другой сайт."
+
+msgid "Download JSON"
+msgstr "Скачать JSON"
+
+msgid "Import"
+msgstr "Импорт"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr ""
+"Выберите экспортированный файл или вставьте его содержимое. Изменится только"
+" то, что есть в файле."
+
+msgid "JSON file"
+msgstr "JSON-файл"
+
+msgid "Or paste JSON"
+msgstr "Или вставьте JSON"
+
+msgid "Reset"
+msgstr "Сброс"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"Возвращает к значениям по умолчанию все настройки дизайна, положения, "
+"правила и тексты на этой странице. Другие настройки плагина не "
+"затрагиваются."
+
+msgid "Reset to defaults"
+msgstr "Сбросить к умолчаниям"
+
+msgid "Save changes"
+msgstr "Сохранить изменения"
+
+msgid "Live preview"
+msgstr "Живой предпросмотр"
+
+msgid "Preview page"
+msgstr "Страница предпросмотра"
+
+msgid "Preview width"
+msgstr "Ширина превью"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Live preview of your store"
+msgstr "Живой предпросмотр вашего магазина"
+
+msgid "Layout"
+msgstr "Макет"
+
+msgid "Layout template"
+msgstr "Шаблон макета"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"Каждый макет по-своему располагает элементы на странице, а не только меняет "
+"цвета. Выберите один и смотрите предпросмотр; он станет публичным только "
+"после сохранения."
+
+msgid "Color and type presets"
+msgstr "Наборы цветов и шрифтов"
+
+msgid "A product page"
+msgstr "Страница товара"
+
+msgid "(one)"
+msgstr "(один)"
+
+msgid "(several)"
+msgstr "(несколько)"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Analytics"
+msgstr "Аналитика"
+
+msgid "Insights"
+msgstr "Инсайты"
+
+msgid "Pro features"
+msgstr "Функции Pro"
+
+msgid "Widgets & placement"
+msgstr "Виджеты и размещение"

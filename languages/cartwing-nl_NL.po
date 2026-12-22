@@ -1,0 +1,512 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: nl_NL\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Primary color"
+msgstr "Primaire kleur"
+
+msgid "Main buttons and highlights."
+msgstr "Hoofdknoppen en accenten."
+
+msgid "Text on primary"
+msgstr "Tekst op primaire kleur"
+
+msgid "Text and icons on primary buttons."
+msgstr "Tekst en pictogrammen op primaire knoppen."
+
+msgid "Accent color"
+msgstr "Accentkleur"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "Badges, hartjes, voortgang en kleine accenten."
+
+msgid "Text color"
+msgstr "Tekstkleur"
+
+msgid "Secondary text"
+msgstr "Secundaire tekst"
+
+msgid "Background"
+msgstr "Achtergrond"
+
+msgid "Panels, drawers and popups."
+msgstr "Panelen, laden en pop-ups."
+
+msgid "Borders and dividers"
+msgstr "Randen en scheidingslijnen"
+
+msgid "Font"
+msgstr "Lettertype"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr ""
+"‘Overnemen van thema’ gebruikt het lettertype van je thema, zodat de plugin "
+"opgaat in het ontwerp."
+
+msgid "Inherit from theme"
+msgstr "Overnemen van thema"
+
+msgid "System UI"
+msgstr "Systeem-UI"
+
+msgid "Serif"
+msgstr "Schreef"
+
+msgid "Rounded"
+msgstr "Afgerond"
+
+msgid "Custom font stack"
+msgstr "Eigen lettertypestack"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"Bijvoorbeeld: \"Heebo\", Arial, sans-serif. Het lettertype moet al door je "
+"thema worden geladen."
+
+msgid "Base text size"
+msgstr "Basistekstgrootte"
+
+msgid "Empty follows the theme."
+msgstr "Leeg volgt het thema."
+
+msgid "Title size"
+msgstr "Titelgrootte"
+
+msgid "Empty uses the default."
+msgstr "Leeg gebruikt de standaard."
+
+msgid "Corner radius"
+msgstr "Hoekradius"
+
+msgid "Shadow"
+msgstr "Schaduw"
+
+msgid "Default"
+msgstr "Standaard"
+
+msgid "None"
+msgstr "Geen"
+
+msgid "Soft"
+msgstr "Zacht"
+
+msgid "Medium"
+msgstr "Gemiddeld"
+
+msgid "Strong"
+msgstr "Sterk"
+
+msgid "Spacing"
+msgstr "Ruimte"
+
+msgid "Compact"
+msgstr "Compact"
+
+msgid "Normal"
+msgstr "Normaal"
+
+msgid "Roomy"
+msgstr "Ruim"
+
+msgid "Minimal"
+msgstr "Minimaal"
+
+msgid "Black and white, square corners, flat."
+msgstr "Zwart-wit, rechte hoeken, vlak."
+
+msgid "Luxe"
+msgstr "Luxe"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "Warm ivoor, gouden accent, schreeflettertype."
+
+msgid "Bold"
+msgstr "Vet"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "Sterke kleur, grote knoppen, duidelijke schaduwen."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "Pasteltinten, ronde hoeken, luchtig."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "Behoud de plaatshouder %s of %d: die wordt vervangen door een waarde."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Sorry, je mag dat niet doen."
+
+msgid "Home page"
+msgstr "Startpagina"
+
+msgid "Shop page"
+msgstr "Winkelpagina"
+
+msgid "Product pages"
+msgstr "Productpagina’s"
+
+msgid "Product categories and tags"
+msgstr "Productcategorieën en -tags"
+
+msgid "Cart"
+msgstr "Winkelwagen"
+
+msgid "My account"
+msgstr "Mijn account"
+
+msgid "Other pages"
+msgstr "Andere pagina’s"
+
+msgid "Blog posts and archives"
+msgstr "Blogberichten en archieven"
+
+msgid "Search results"
+msgstr "Zoekresultaten"
+
+msgid "%s: Design & Texts"
+msgstr "%s: Ontwerp & teksten"
+
+msgid "Design"
+msgstr "Ontwerp"
+
+msgid "Unsaved changes"
+msgstr "Niet-opgeslagen wijzigingen"
+
+msgid "All changes saved"
+msgstr "Alle wijzigingen opgeslagen"
+
+msgid "Template applied. Save to keep it."
+msgstr "Sjabloon toegepast. Sla op om het te behouden."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"Alle ontwerpinstellingen en teksten van deze plugin terugzetten naar de "
+"standaard? Dit kan niet ongedaan worden gemaakt."
+
+msgid "Updating preview…"
+msgstr "Voorbeeld bijwerken…"
+
+msgid "customized"
+msgstr "aangepast"
+
+msgid "No texts match your search."
+msgstr "Geen teksten komen overeen met je zoekopdracht."
+
+msgid "You have unsaved changes."
+msgstr "Je hebt niet-opgeslagen wijzigingen."
+
+msgid "Clear %s"
+msgstr "%s wissen"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Templates"
+msgstr "Sjablonen"
+
+msgid "Colors & type"
+msgstr "Kleuren & lettertype"
+
+msgid "Position"
+msgstr "Positie"
+
+msgid "Display rules"
+msgstr "Weergaveregels"
+
+msgid "Texts"
+msgstr "Teksten"
+
+msgid "Import & export"
+msgstr "Importeren & exporteren"
+
+msgid "Design and texts saved."
+msgstr "Ontwerp en teksten opgeslagen."
+
+msgid "Everything is back to the defaults."
+msgstr "Alles staat weer op de standaard."
+
+msgid "Settings imported."
+msgstr "Instellingen geïmporteerd."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr ""
+"Dat bestand is geen geldige export voor deze plugin. Er is niets gewijzigd."
+
+msgid "Design & Texts"
+msgstr "Ontwerp & teksten"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr ""
+"Laat het passen bij elk thema. Wijzigingen zie je direct in het voorbeeld en"
+" worden pas openbaar als je opslaat."
+
+msgid "Other settings"
+msgstr "Overige instellingen"
+
+msgid "Design sections"
+msgstr "Ontwerpsecties"
+
+msgid "Start from a template"
+msgstr "Begin met een sjabloon"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"Een sjabloon stelt kleuren, lettertype, hoeken, schaduw en ruimte in met één"
+" klik. Verfijn daarna onder ‘Kleuren & lettertype’. Niets is openbaar tot je"
+" opslaat."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"Tip: lettertypen ‘Overnemen van thema’ en lege kleuren laten de plugin "
+"automatisch je thema volgen."
+
+msgid "Colors"
+msgstr "Kleuren"
+
+msgid "Typography"
+msgstr "Typografie"
+
+msgid "Shape and depth"
+msgstr "Vorm en diepte"
+
+msgid "Side offset"
+msgstr "Zijafstand"
+
+msgid "Distance from the screen edge."
+msgstr "Afstand tot de schermrand."
+
+msgid "Vertical offset"
+msgstr "Verticale afstand"
+
+msgid "Distance from the top or bottom edge."
+msgstr "Afstand tot de boven- of onderrand."
+
+msgid "Stacking order (z-index)"
+msgstr "Stapelvolgorde (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"Verhoog dit als een themaheader of chatwidget dit element bedekt. Leeg "
+"gebruikt de standaard."
+
+msgid "Pages"
+msgstr "Pagina’s"
+
+msgid "Show on"
+msgstr "Tonen op"
+
+msgid "Every page"
+msgstr "Elke pagina"
+
+msgid "Only these"
+msgstr "Alleen deze"
+
+msgid "All except these"
+msgstr "Alle behalve deze"
+
+msgid "Page types"
+msgstr "Paginatypen"
+
+msgid "Specific page, post or product IDs"
+msgstr "Specifieke pagina-, bericht- of product-ID’s"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "Kommagescheiden, bijvoorbeeld 12, 48."
+
+msgid "Product categories"
+msgstr "Productcategorieën"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"Geldt op productpagina’s en categoriepagina’s. Laat alles uitgevinkt voor "
+"elke categorie."
+
+msgid "Ticked categories are"
+msgstr "Aangevinkte categorieën zijn"
+
+msgid "The only ones shown"
+msgstr "De enige die worden getoond"
+
+msgid "Hidden"
+msgstr "Verborgen"
+
+msgid "Visitors and devices"
+msgstr "Bezoekers en apparaten"
+
+msgid "Show to"
+msgstr "Tonen aan"
+
+msgid "Everyone"
+msgstr "Iedereen"
+
+msgid "Logged-in customers"
+msgstr "Ingelogde klanten"
+
+msgid "Guests"
+msgstr "Gasten"
+
+msgid "Devices"
+msgstr "Apparaten"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Mobile"
+msgstr "Mobiel"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr ""
+"Apparaatregels gebruiken de schermbreedte, dus ze blijven werken met "
+"paginacaching."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"Het voorbeeld toont de plugin altijd, zodat je kunt blijven ontwerpen. "
+"Regels gelden voor bezoekers nadat je hebt opgeslagen."
+
+msgid "Search texts"
+msgstr "Teksten zoeken"
+
+msgid "Search texts…"
+msgstr "Teksten zoeken…"
+
+msgid "Only changed"
+msgstr "Alleen gewijzigd"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"Elk woord dat klanten zien. Laat een veld leeg om de standaard te gebruiken,"
+" die de taal van je site volgt."
+
+msgid "General"
+msgstr "Algemeen"
+
+msgid "Export"
+msgstr "Exporteren"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr ""
+"Download het opgeslagen ontwerp, posities, regels en teksten als JSON-"
+"bestand om ze naar een andere site te kopiëren."
+
+msgid "Download JSON"
+msgstr "JSON downloaden"
+
+msgid "Import"
+msgstr "Importeren"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr ""
+"Kies een geëxporteerd bestand of plak de inhoud. Alleen wat in het bestand "
+"staat, wordt gewijzigd."
+
+msgid "JSON file"
+msgstr "JSON-bestand"
+
+msgid "Or paste JSON"
+msgstr "Of plak JSON"
+
+msgid "Reset"
+msgstr "Resetten"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"Zet elke ontwerpinstelling, positie, regel en tekst op deze pagina terug "
+"naar de standaard. Andere plugininstellingen blijven ongewijzigd."
+
+msgid "Reset to defaults"
+msgstr "Standaard herstellen"
+
+msgid "Save changes"
+msgstr "Wijzigingen opslaan"
+
+msgid "Live preview"
+msgstr "Live preview"
+
+msgid "Preview page"
+msgstr "Voorbeeldpagina"
+
+msgid "Preview width"
+msgstr "Previewbreedte"
+
+msgid "Refresh"
+msgstr "Vernieuwen"
+
+msgid "Live preview of your store"
+msgstr "Live voorbeeld van je winkel"
+
+msgid "Layout"
+msgstr "Lay-out"
+
+msgid "Layout template"
+msgstr "Lay-outsjabloon"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"Elke lay-out rangschikt de onderdelen anders op de pagina, niet alleen de "
+"kleuren. Kies er een en bekijk het voorbeeld; het wordt pas openbaar als je "
+"opslaat."
+
+msgid "Color and type presets"
+msgstr "Kleur- en lettertypevoorinstellingen"
+
+msgid "A product page"
+msgstr "Een productpagina"
+
+msgid "(one)"
+msgstr "(één)"
+
+msgid "(several)"
+msgstr "(meerdere)"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Analytics"
+msgstr "Statistieken"
+
+msgid "Insights"
+msgstr "Inzichten"
+
+msgid "Pro features"
+msgstr "Pro-functies"
+
+msgid "Widgets & placement"
+msgstr "Widgets & plaatsing"

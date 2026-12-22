@@ -1,0 +1,510 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: ro_RO\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+
+msgid "Primary color"
+msgstr "Culoare principală"
+
+msgid "Main buttons and highlights."
+msgstr "Butoane principale și evidențieri."
+
+msgid "Text on primary"
+msgstr "Text pe culoarea principală"
+
+msgid "Text and icons on primary buttons."
+msgstr "Text și pictograme pe butoanele principale."
+
+msgid "Accent color"
+msgstr "Culoare de accent"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "Insigne, inimi, progres și mici evidențieri."
+
+msgid "Text color"
+msgstr "Culoarea textului"
+
+msgid "Secondary text"
+msgstr "Text secundar"
+
+msgid "Background"
+msgstr "Fundal"
+
+msgid "Panels, drawers and popups."
+msgstr "Panouri, sertare și ferestre pop-up."
+
+msgid "Borders and dividers"
+msgstr "Margini și separatoare"
+
+msgid "Font"
+msgstr "Font"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr ""
+"„Moștenește din temă” folosește fontul temei, ca modulul să se integreze."
+
+msgid "Inherit from theme"
+msgstr "Moștenește din temă"
+
+msgid "System UI"
+msgstr "Interfața sistemului"
+
+msgid "Serif"
+msgstr "Cu serife"
+
+msgid "Rounded"
+msgstr "Rotunjit"
+
+msgid "Custom font stack"
+msgstr "Set de fonturi personalizat"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"De exemplu: \"Heebo\", Arial, sans-serif. Fontul trebuie să fie deja "
+"încărcat de temă."
+
+msgid "Base text size"
+msgstr "Mărimea de bază a textului"
+
+msgid "Empty follows the theme."
+msgstr "Gol urmează tema."
+
+msgid "Title size"
+msgstr "Mărimea titlului"
+
+msgid "Empty uses the default."
+msgstr "Gol folosește valoarea implicită."
+
+msgid "Corner radius"
+msgstr "Raza colțurilor"
+
+msgid "Shadow"
+msgstr "Umbră"
+
+msgid "Default"
+msgstr "Implicit"
+
+msgid "None"
+msgstr "Fără"
+
+msgid "Soft"
+msgstr "Discretă"
+
+msgid "Medium"
+msgstr "Medie"
+
+msgid "Strong"
+msgstr "Puternică"
+
+msgid "Spacing"
+msgstr "Spațiere"
+
+msgid "Compact"
+msgstr "Compactă"
+
+msgid "Normal"
+msgstr "Normală"
+
+msgid "Roomy"
+msgstr "Aerisită"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Black and white, square corners, flat."
+msgstr "Alb-negru, colțuri drepte, plat."
+
+msgid "Luxe"
+msgstr "Lux"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "Fildeș cald, accent auriu, font cu serife."
+
+msgid "Bold"
+msgstr "Îndrăzneț"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "Culoare puternică, butoane mari, umbre clare."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "Tonuri pastelate, colțuri rotunde, aerisit."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "Păstrează substituentul %s sau %d: este înlocuit cu o valoare."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Ne pare rău, nu ai permisiunea să faci asta."
+
+msgid "Home page"
+msgstr "Pagina principală"
+
+msgid "Shop page"
+msgstr "Pagina magazinului"
+
+msgid "Product pages"
+msgstr "Pagini de produs"
+
+msgid "Product categories and tags"
+msgstr "Categorii și etichete de produse"
+
+msgid "Cart"
+msgstr "Coș"
+
+msgid "My account"
+msgstr "Contul meu"
+
+msgid "Other pages"
+msgstr "Alte pagini"
+
+msgid "Blog posts and archives"
+msgstr "Articole de blog și arhive"
+
+msgid "Search results"
+msgstr "Rezultatele căutării"
+
+msgid "%s: Design & Texts"
+msgstr "%s: Design și texte"
+
+msgid "Design"
+msgstr "Design"
+
+msgid "Unsaved changes"
+msgstr "Modificări nesalvate"
+
+msgid "All changes saved"
+msgstr "Toate modificările au fost salvate"
+
+msgid "Template applied. Save to keep it."
+msgstr "Șablon aplicat. Salvează pentru a-l păstra."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"Resetezi toate setările de design și textele acestui modul la valorile "
+"implicite? Acțiunea nu poate fi anulată."
+
+msgid "Updating preview…"
+msgstr "Se actualizează previzualizarea…"
+
+msgid "customized"
+msgstr "personalizat"
+
+msgid "No texts match your search."
+msgstr "Niciun text nu corespunde căutării."
+
+msgid "You have unsaved changes."
+msgstr "Ai modificări nesalvate."
+
+msgid "Clear %s"
+msgstr "Golește %s"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Templates"
+msgstr "Șabloane"
+
+msgid "Colors & type"
+msgstr "Culori și font"
+
+msgid "Position"
+msgstr "Poziție"
+
+msgid "Display rules"
+msgstr "Reguli de afișare"
+
+msgid "Texts"
+msgstr "Texte"
+
+msgid "Import & export"
+msgstr "Import și export"
+
+msgid "Design and texts saved."
+msgstr "Design și texte salvate."
+
+msgid "Everything is back to the defaults."
+msgstr "Totul a revenit la valorile implicite."
+
+msgid "Settings imported."
+msgstr "Setări importate."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr ""
+"Fișierul nu este un export valid pentru acest modul. Nu s-a modificat nimic."
+
+msgid "Design & Texts"
+msgstr "Design și texte"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr ""
+"Potrivește-l cu orice temă. Modificările apar live în previzualizare și "
+"devin publice doar când salvezi."
+
+msgid "Other settings"
+msgstr "Alte setări"
+
+msgid "Design sections"
+msgstr "Secțiuni de design"
+
+msgid "Start from a template"
+msgstr "Pornește de la un șablon"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"Un șablon setează culori, font, colțuri, umbră și spațiere dintr-un clic. "
+"Ajustează apoi în „Culori și font”. Nimic nu e public până nu salvezi."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"Sfat: fonturile „Moștenește din temă” și culorile goale fac modulul să "
+"urmeze automat tema."
+
+msgid "Colors"
+msgstr "Culori"
+
+msgid "Typography"
+msgstr "Tipografie"
+
+msgid "Shape and depth"
+msgstr "Formă și adâncime"
+
+msgid "Side offset"
+msgstr "Distanță laterală"
+
+msgid "Distance from the screen edge."
+msgstr "Distanța față de marginea ecranului."
+
+msgid "Vertical offset"
+msgstr "Distanță verticală"
+
+msgid "Distance from the top or bottom edge."
+msgstr "Distanța față de marginea de sus sau de jos."
+
+msgid "Stacking order (z-index)"
+msgstr "Ordinea de suprapunere (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"Mărește-o dacă antetul temei sau un widget de chat acoperă acest element. "
+"Gol folosește valoarea implicită."
+
+msgid "Pages"
+msgstr "Pagini"
+
+msgid "Show on"
+msgstr "Afișează pe"
+
+msgid "Every page"
+msgstr "Toate paginile"
+
+msgid "Only these"
+msgstr "Doar acestea"
+
+msgid "All except these"
+msgstr "Toate în afară de acestea"
+
+msgid "Page types"
+msgstr "Tipuri de pagini"
+
+msgid "Specific page, post or product IDs"
+msgstr "ID-uri specifice de pagini, articole sau produse"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "Separate prin virgulă, de exemplu 12, 48."
+
+msgid "Product categories"
+msgstr "Categorii de produse"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"Se aplică pe paginile de produs și de categorie. Lasă totul nebifat pentru "
+"toate categoriile."
+
+msgid "Ticked categories are"
+msgstr "Categoriile bifate sunt"
+
+msgid "The only ones shown"
+msgstr "Singurele afișate"
+
+msgid "Hidden"
+msgstr "Ascunse"
+
+msgid "Visitors and devices"
+msgstr "Vizitatori și dispozitive"
+
+msgid "Show to"
+msgstr "Afișează pentru"
+
+msgid "Everyone"
+msgstr "Toată lumea"
+
+msgid "Logged-in customers"
+msgstr "Clienți autentificați"
+
+msgid "Guests"
+msgstr "Vizitatori neautentificați"
+
+msgid "Devices"
+msgstr "Dispozitive"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Tablet"
+msgstr "Tabletă"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr ""
+"Regulile pentru dispozitive folosesc lățimea ecranului, deci funcționează și"
+" cu cache-ul paginilor."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"Previzualizarea arată mereu modulul, ca să poți continua designul. Regulile "
+"se aplică vizitatorilor după ce salvezi."
+
+msgid "Search texts"
+msgstr "Caută texte"
+
+msgid "Search texts…"
+msgstr "Caută texte…"
+
+msgid "Only changed"
+msgstr "Doar modificate"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"Fiecare cuvânt pe care îl văd clienții. Lasă un câmp gol pentru a folosi "
+"valoarea implicită, care urmează limba site-ului."
+
+msgid "General"
+msgstr "General"
+
+msgid "Export"
+msgstr "Exportă"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr ""
+"Descarcă designul, pozițiile, regulile și textele salvate ca fișier JSON "
+"pentru a le copia pe alt site."
+
+msgid "Download JSON"
+msgstr "Descarcă JSON"
+
+msgid "Import"
+msgstr "Importă"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr ""
+"Alege un fișier exportat sau lipește conținutul lui. Se modifică doar ce "
+"conține fișierul."
+
+msgid "JSON file"
+msgstr "Fișier JSON"
+
+msgid "Or paste JSON"
+msgstr "Sau lipește JSON"
+
+msgid "Reset"
+msgstr "Resetare"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"Readuce la valorile implicite toate setările de design, pozițiile, regulile "
+"și textele de pe această pagină. Celelalte setări ale modulului nu sunt "
+"atinse."
+
+msgid "Reset to defaults"
+msgstr "Resetează la valorile implicite"
+
+msgid "Save changes"
+msgstr "Salvează modificările"
+
+msgid "Live preview"
+msgstr "Previzualizare live"
+
+msgid "Preview page"
+msgstr "Pagina de previzualizare"
+
+msgid "Preview width"
+msgstr "Lățimea previzualizării"
+
+msgid "Refresh"
+msgstr "Reîmprospătează"
+
+msgid "Live preview of your store"
+msgstr "Previzualizare live a magazinului"
+
+msgid "Layout"
+msgstr "Aspect"
+
+msgid "Layout template"
+msgstr "Șablon de aspect"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"Fiecare aspect aranjează altfel părțile pe pagină, nu doar culorile. Alege "
+"unul și urmărește previzualizarea; devine public doar când salvezi."
+
+msgid "Color and type presets"
+msgstr "Presetări de culori și font"
+
+msgid "A product page"
+msgstr "O pagină de produs"
+
+msgid "(one)"
+msgstr "(unul)"
+
+msgid "(several)"
+msgstr "(mai multe)"
+
+msgid "Settings"
+msgstr "Setări"
+
+msgid "Analytics"
+msgstr "Statistici"
+
+msgid "Insights"
+msgstr "Analize"
+
+msgid "Pro features"
+msgstr "Funcții Pro"
+
+msgid "Widgets & placement"
+msgstr "Widgeturi și poziționare"

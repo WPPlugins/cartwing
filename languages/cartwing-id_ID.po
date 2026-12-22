@@ -1,0 +1,508 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: id_ID\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Primary color"
+msgstr "Warna utama"
+
+msgid "Main buttons and highlights."
+msgstr "Tombol utama dan sorotan."
+
+msgid "Text on primary"
+msgstr "Teks di atas warna utama"
+
+msgid "Text and icons on primary buttons."
+msgstr "Teks dan ikon pada tombol utama."
+
+msgid "Accent color"
+msgstr "Warna aksen"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "Lencana, hati, progres, dan sorotan kecil."
+
+msgid "Text color"
+msgstr "Warna teks"
+
+msgid "Secondary text"
+msgstr "Teks sekunder"
+
+msgid "Background"
+msgstr "Latar belakang"
+
+msgid "Panels, drawers and popups."
+msgstr "Panel, laci, dan popup."
+
+msgid "Borders and dividers"
+msgstr "Garis tepi dan pemisah"
+
+msgid "Font"
+msgstr "Font"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr "\"Ikuti tema\" memakai font tema Anda agar plugin menyatu."
+
+msgid "Inherit from theme"
+msgstr "Ikuti tema"
+
+msgid "System UI"
+msgstr "UI sistem"
+
+msgid "Serif"
+msgstr "Serif"
+
+msgid "Rounded"
+msgstr "Membulat"
+
+msgid "Custom font stack"
+msgstr "Susunan font kustom"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"Contoh: \"Heebo\", Arial, sans-serif. Font harus sudah dimuat oleh tema "
+"Anda."
+
+msgid "Base text size"
+msgstr "Ukuran teks dasar"
+
+msgid "Empty follows the theme."
+msgstr "Kosong mengikuti tema."
+
+msgid "Title size"
+msgstr "Ukuran judul"
+
+msgid "Empty uses the default."
+msgstr "Kosong memakai bawaan."
+
+msgid "Corner radius"
+msgstr "Radius sudut"
+
+msgid "Shadow"
+msgstr "Bayangan"
+
+msgid "Default"
+msgstr "Bawaan"
+
+msgid "None"
+msgstr "Tidak ada"
+
+msgid "Soft"
+msgstr "Lembut"
+
+msgid "Medium"
+msgstr "Sedang"
+
+msgid "Strong"
+msgstr "Kuat"
+
+msgid "Spacing"
+msgstr "Jarak"
+
+msgid "Compact"
+msgstr "Rapat"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Roomy"
+msgstr "Lega"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Black and white, square corners, flat."
+msgstr "Hitam putih, sudut siku, datar."
+
+msgid "Luxe"
+msgstr "Mewah"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "Gading hangat, aksen emas, huruf serif."
+
+msgid "Bold"
+msgstr "Berani"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "Warna kuat, tombol besar, bayangan jelas."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "Nada pastel, sudut bulat, lapang."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "Pertahankan placeholder %s atau %d: akan diganti dengan sebuah nilai."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Maaf, Anda tidak diizinkan melakukan itu."
+
+msgid "Home page"
+msgstr "Beranda"
+
+msgid "Shop page"
+msgstr "Halaman toko"
+
+msgid "Product pages"
+msgstr "Halaman produk"
+
+msgid "Product categories and tags"
+msgstr "Kategori dan tag produk"
+
+msgid "Cart"
+msgstr "Keranjang"
+
+msgid "My account"
+msgstr "Akun saya"
+
+msgid "Other pages"
+msgstr "Halaman lain"
+
+msgid "Blog posts and archives"
+msgstr "Artikel blog dan arsip"
+
+msgid "Search results"
+msgstr "Hasil pencarian"
+
+msgid "%s: Design & Texts"
+msgstr "%s: Desain & Teks"
+
+msgid "Design"
+msgstr "Desain"
+
+msgid "Unsaved changes"
+msgstr "Perubahan belum disimpan"
+
+msgid "All changes saved"
+msgstr "Semua perubahan tersimpan"
+
+msgid "Template applied. Save to keep it."
+msgstr "Template diterapkan. Simpan untuk mempertahankannya."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"Setel ulang semua pengaturan desain dan teks plugin ini ke bawaan? Tindakan "
+"ini tidak dapat dibatalkan."
+
+msgid "Updating preview…"
+msgstr "Memperbarui pratinjau…"
+
+msgid "customized"
+msgstr "diubah"
+
+msgid "No texts match your search."
+msgstr "Tidak ada teks yang cocok dengan pencarian Anda."
+
+msgid "You have unsaved changes."
+msgstr "Ada perubahan yang belum disimpan."
+
+msgid "Clear %s"
+msgstr "Hapus %s"
+
+msgid "Auto"
+msgstr "Otomatis"
+
+msgid "Templates"
+msgstr "Template"
+
+msgid "Colors & type"
+msgstr "Warna & huruf"
+
+msgid "Position"
+msgstr "Posisi"
+
+msgid "Display rules"
+msgstr "Aturan tampilan"
+
+msgid "Texts"
+msgstr "Teks"
+
+msgid "Import & export"
+msgstr "Impor & ekspor"
+
+msgid "Design and texts saved."
+msgstr "Desain dan teks tersimpan."
+
+msgid "Everything is back to the defaults."
+msgstr "Semua kembali ke bawaan."
+
+msgid "Settings imported."
+msgstr "Pengaturan diimpor."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr ""
+"File itu bukan ekspor yang valid untuk plugin ini. Tidak ada yang diubah."
+
+msgid "Design & Texts"
+msgstr "Desain & Teks"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr ""
+"Sesuaikan dengan tema apa pun. Perubahan tampil langsung di pratinjau dan "
+"baru dipublikasikan saat Anda menyimpan."
+
+msgid "Other settings"
+msgstr "Pengaturan lain"
+
+msgid "Design sections"
+msgstr "Bagian desain"
+
+msgid "Start from a template"
+msgstr "Mulai dari template"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"Template mengatur warna, font, sudut, bayangan, dan jarak dengan sekali "
+"klik. Sempurnakan kemudian di \"Warna & huruf\". Tidak ada yang publik "
+"sampai Anda menyimpan."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"Tips: font \"Ikuti tema\" dan warna kosong membuat plugin mengikuti tema "
+"Anda secara otomatis."
+
+msgid "Colors"
+msgstr "Warna"
+
+msgid "Typography"
+msgstr "Tipografi"
+
+msgid "Shape and depth"
+msgstr "Bentuk dan kedalaman"
+
+msgid "Side offset"
+msgstr "Jarak samping"
+
+msgid "Distance from the screen edge."
+msgstr "Jarak dari tepi layar."
+
+msgid "Vertical offset"
+msgstr "Jarak vertikal"
+
+msgid "Distance from the top or bottom edge."
+msgstr "Jarak dari tepi atas atau bawah."
+
+msgid "Stacking order (z-index)"
+msgstr "Urutan tumpukan (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"Naikkan jika header tema atau widget chat menutupi elemen ini. Kosong "
+"memakai bawaan."
+
+msgid "Pages"
+msgstr "Halaman"
+
+msgid "Show on"
+msgstr "Tampilkan di"
+
+msgid "Every page"
+msgstr "Setiap halaman"
+
+msgid "Only these"
+msgstr "Hanya ini"
+
+msgid "All except these"
+msgstr "Semua kecuali ini"
+
+msgid "Page types"
+msgstr "Jenis halaman"
+
+msgid "Specific page, post or product IDs"
+msgstr "ID halaman, artikel, atau produk tertentu"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "Dipisahkan koma, contoh 12, 48."
+
+msgid "Product categories"
+msgstr "Kategori produk"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"Berlaku di halaman produk dan halaman kategori. Biarkan semua tidak "
+"dicentang untuk semua kategori."
+
+msgid "Ticked categories are"
+msgstr "Kategori yang dicentang"
+
+msgid "The only ones shown"
+msgstr "Satu-satunya yang ditampilkan"
+
+msgid "Hidden"
+msgstr "Disembunyikan"
+
+msgid "Visitors and devices"
+msgstr "Pengunjung dan perangkat"
+
+msgid "Show to"
+msgstr "Tampilkan untuk"
+
+msgid "Everyone"
+msgstr "Semua orang"
+
+msgid "Logged-in customers"
+msgstr "Pelanggan yang masuk"
+
+msgid "Guests"
+msgstr "Tamu"
+
+msgid "Devices"
+msgstr "Perangkat"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Mobile"
+msgstr "Seluler"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr ""
+"Aturan perangkat memakai lebar layar, jadi tetap berfungsi dengan cache "
+"halaman."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"Pratinjau selalu menampilkan plugin agar Anda bisa terus mendesain. Aturan "
+"berlaku bagi pengunjung setelah Anda menyimpan."
+
+msgid "Search texts"
+msgstr "Cari teks"
+
+msgid "Search texts…"
+msgstr "Cari teks…"
+
+msgid "Only changed"
+msgstr "Hanya yang diubah"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"Setiap kata yang dilihat pembeli. Biarkan kosong untuk memakai bawaan, yang "
+"mengikuti bahasa situs Anda."
+
+msgid "General"
+msgstr "Umum"
+
+msgid "Export"
+msgstr "Ekspor"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr ""
+"Unduh desain, posisi, aturan, dan teks tersimpan sebagai file JSON untuk "
+"menyalinnya ke situs lain."
+
+msgid "Download JSON"
+msgstr "Unduh JSON"
+
+msgid "Import"
+msgstr "Impor"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr "Pilih file ekspor atau tempel isinya. Hanya isi file yang diubah."
+
+msgid "JSON file"
+msgstr "File JSON"
+
+msgid "Or paste JSON"
+msgstr "Atau tempel JSON"
+
+msgid "Reset"
+msgstr "Setel ulang"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"Kembalikan setiap pengaturan desain, posisi, aturan, dan teks di halaman ini"
+" ke bawaan. Pengaturan plugin lainnya tidak tersentuh."
+
+msgid "Reset to defaults"
+msgstr "Setel ulang ke bawaan"
+
+msgid "Save changes"
+msgstr "Simpan perubahan"
+
+msgid "Live preview"
+msgstr "Pratinjau langsung"
+
+msgid "Preview page"
+msgstr "Halaman pratinjau"
+
+msgid "Preview width"
+msgstr "Lebar pratinjau"
+
+msgid "Refresh"
+msgstr "Muat ulang"
+
+msgid "Live preview of your store"
+msgstr "Pratinjau langsung toko Anda"
+
+msgid "Layout"
+msgstr "Tata letak"
+
+msgid "Layout template"
+msgstr "Template tata letak"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"Setiap tata letak menyusun bagian halaman secara berbeda, bukan hanya "
+"warnanya. Pilih satu dan lihat pratinjaunya; baru dipublikasikan saat Anda "
+"menyimpan."
+
+msgid "Color and type presets"
+msgstr "Preset warna dan huruf"
+
+msgid "A product page"
+msgstr "Halaman produk"
+
+msgid "(one)"
+msgstr "(satu)"
+
+msgid "(several)"
+msgstr "(beberapa)"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Analytics"
+msgstr "Analitik"
+
+msgid "Insights"
+msgstr "Wawasan"
+
+msgid "Pro features"
+msgstr "Fitur Pro"
+
+msgid "Widgets & placement"
+msgstr "Widget & penempatan"

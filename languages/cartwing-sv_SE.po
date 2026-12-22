@@ -1,0 +1,506 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Go Top Design 1.0.0\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: Go Top <support@gotopplugins.com>\n"
+"Language-Team: sv_SE\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Primary color"
+msgstr "Primärfärg"
+
+msgid "Main buttons and highlights."
+msgstr "Huvudknappar och markeringar."
+
+msgid "Text on primary"
+msgstr "Text på primärfärg"
+
+msgid "Text and icons on primary buttons."
+msgstr "Text och ikoner på primära knappar."
+
+msgid "Accent color"
+msgstr "Accentfärg"
+
+msgid "Badges, hearts, progress and small highlights."
+msgstr "Märken, hjärtan, förlopp och små markeringar."
+
+msgid "Text color"
+msgstr "Textfärg"
+
+msgid "Secondary text"
+msgstr "Sekundär text"
+
+msgid "Background"
+msgstr "Bakgrund"
+
+msgid "Panels, drawers and popups."
+msgstr "Paneler, lådor och popup-fönster."
+
+msgid "Borders and dividers"
+msgstr "Kanter och avdelare"
+
+msgid "Font"
+msgstr "Typsnitt"
+
+msgid "Inherit uses your theme font, so the plugin blends in."
+msgstr "”Ärv från tema” använder temats typsnitt så att tillägget smälter in."
+
+msgid "Inherit from theme"
+msgstr "Ärv från tema"
+
+msgid "System UI"
+msgstr "System-UI"
+
+msgid "Serif"
+msgstr "Serif"
+
+msgid "Rounded"
+msgstr "Rundat"
+
+msgid "Custom font stack"
+msgstr "Egen typsnittsstack"
+
+msgid ""
+"For example: \"Heebo\", Arial, sans-serif. The font must already be loaded "
+"by your theme."
+msgstr ""
+"Till exempel: \"Heebo\", Arial, sans-serif. Typsnittet måste redan laddas av"
+" ditt tema."
+
+msgid "Base text size"
+msgstr "Grundtextstorlek"
+
+msgid "Empty follows the theme."
+msgstr "Tomt följer temat."
+
+msgid "Title size"
+msgstr "Rubrikstorlek"
+
+msgid "Empty uses the default."
+msgstr "Tomt använder standard."
+
+msgid "Corner radius"
+msgstr "Hörnradie"
+
+msgid "Shadow"
+msgstr "Skugga"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "Soft"
+msgstr "Mjuk"
+
+msgid "Medium"
+msgstr "Medel"
+
+msgid "Strong"
+msgstr "Stark"
+
+msgid "Spacing"
+msgstr "Avstånd"
+
+msgid "Compact"
+msgstr "Kompakt"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Roomy"
+msgstr "Luftig"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Black and white, square corners, flat."
+msgstr "Svartvitt, raka hörn, platt."
+
+msgid "Luxe"
+msgstr "Lyx"
+
+msgid "Warm ivory, gold accent, serif type."
+msgstr "Varm elfenben, guldaccent, serif-typsnitt."
+
+msgid "Bold"
+msgstr "Djärv"
+
+msgid "Strong color, large buttons, clear shadows."
+msgstr "Stark färg, stora knappar, tydliga skuggor."
+
+msgid "Pastel tones, round corners, airy."
+msgstr "Pastelltoner, runda hörn, luftigt."
+
+msgid "Keep the %s or %d placeholder: it is replaced with a value."
+msgstr "Behåll platshållaren %s eller %d: den ersätts med ett värde."
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Du har tyvärr inte behörighet att göra det."
+
+msgid "Home page"
+msgstr "Startsida"
+
+msgid "Shop page"
+msgstr "Butikssida"
+
+msgid "Product pages"
+msgstr "Produktsidor"
+
+msgid "Product categories and tags"
+msgstr "Produktkategorier och etiketter"
+
+msgid "Cart"
+msgstr "Varukorg"
+
+msgid "My account"
+msgstr "Mitt konto"
+
+msgid "Other pages"
+msgstr "Andra sidor"
+
+msgid "Blog posts and archives"
+msgstr "Blogginlägg och arkiv"
+
+msgid "Search results"
+msgstr "Sökresultat"
+
+msgid "%s: Design & Texts"
+msgstr "%s: Design och texter"
+
+msgid "Design"
+msgstr "Design"
+
+msgid "Unsaved changes"
+msgstr "Osparade ändringar"
+
+msgid "All changes saved"
+msgstr "Alla ändringar sparade"
+
+msgid "Template applied. Save to keep it."
+msgstr "Mallen har tillämpats. Spara för att behålla den."
+
+msgid ""
+"Reset every design setting and text of this plugin to the defaults? This "
+"cannot be undone."
+msgstr ""
+"Återställa alla designinställningar och texter för detta tillägg till "
+"standard? Detta kan inte ångras."
+
+msgid "Updating preview…"
+msgstr "Uppdaterar förhandsvisning…"
+
+msgid "customized"
+msgstr "anpassad"
+
+msgid "No texts match your search."
+msgstr "Inga texter matchar din sökning."
+
+msgid "You have unsaved changes."
+msgstr "Du har osparade ändringar."
+
+msgid "Clear %s"
+msgstr "Rensa %s"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Templates"
+msgstr "Mallar"
+
+msgid "Colors & type"
+msgstr "Färger och typsnitt"
+
+msgid "Position"
+msgstr "Position"
+
+msgid "Display rules"
+msgstr "Visningsregler"
+
+msgid "Texts"
+msgstr "Texter"
+
+msgid "Import & export"
+msgstr "Import och export"
+
+msgid "Design and texts saved."
+msgstr "Design och texter sparade."
+
+msgid "Everything is back to the defaults."
+msgstr "Allt är tillbaka till standard."
+
+msgid "Settings imported."
+msgstr "Inställningar importerade."
+
+msgid "That file is not a valid export for this plugin. Nothing was changed."
+msgstr "Filen är ingen giltig export för detta tillägg. Inget har ändrats."
+
+msgid "Design & Texts"
+msgstr "Design och texter"
+
+msgid ""
+"Make it match any theme. Changes show live in the preview and go public only"
+" when you save."
+msgstr ""
+"Anpassa det till vilket tema som helst. Ändringar syns direkt i "
+"förhandsvisningen och blir offentliga först när du sparar."
+
+msgid "Other settings"
+msgstr "Övriga inställningar"
+
+msgid "Design sections"
+msgstr "Designsektioner"
+
+msgid "Start from a template"
+msgstr "Börja från en mall"
+
+msgid ""
+"A template sets colors, font, corners, shadow and spacing in one click. "
+"Fine-tune afterwards in \"Colors & type\". Nothing is public until you save."
+msgstr ""
+"En mall ställer in färger, typsnitt, hörn, skugga och avstånd med ett klick."
+" Finjustera sedan under ”Färger och typsnitt”. Inget är offentligt förrän du"
+" sparar."
+
+msgid ""
+"Tip: \"Inherit from theme\" fonts and empty colors make the plugin follow "
+"your theme automatically."
+msgstr ""
+"Tips: typsnittet ”Ärv från tema” och tomma färger får tillägget att följa "
+"ditt tema automatiskt."
+
+msgid "Colors"
+msgstr "Färger"
+
+msgid "Typography"
+msgstr "Typografi"
+
+msgid "Shape and depth"
+msgstr "Form och djup"
+
+msgid "Side offset"
+msgstr "Sidoavstånd"
+
+msgid "Distance from the screen edge."
+msgstr "Avstånd från skärmkanten."
+
+msgid "Vertical offset"
+msgstr "Vertikalt avstånd"
+
+msgid "Distance from the top or bottom edge."
+msgstr "Avstånd från över- eller underkanten."
+
+msgid "Stacking order (z-index)"
+msgstr "Staplingsordning (z-index)"
+
+msgid ""
+"Raise it if a theme header or chat widget covers this element. Empty uses "
+"the default."
+msgstr ""
+"Höj den om ett temahuvud eller en chattwidget täcker elementet. Tomt "
+"använder standard."
+
+msgid "Pages"
+msgstr "Sidor"
+
+msgid "Show on"
+msgstr "Visa på"
+
+msgid "Every page"
+msgstr "Alla sidor"
+
+msgid "Only these"
+msgstr "Bara dessa"
+
+msgid "All except these"
+msgstr "Alla utom dessa"
+
+msgid "Page types"
+msgstr "Sidtyper"
+
+msgid "Specific page, post or product IDs"
+msgstr "Specifika sid-, inläggs- eller produkt-ID:n"
+
+msgid "Comma separated, for example 12, 48."
+msgstr "Kommaseparerade, till exempel 12, 48."
+
+msgid "Product categories"
+msgstr "Produktkategorier"
+
+msgid ""
+"Applies on product pages and category pages. Leave all unticked for every "
+"category."
+msgstr ""
+"Gäller på produktsidor och kategorisidor. Lämna allt omarkerat för alla "
+"kategorier."
+
+msgid "Ticked categories are"
+msgstr "Markerade kategorier är"
+
+msgid "The only ones shown"
+msgstr "De enda som visas"
+
+msgid "Hidden"
+msgstr "Dolda"
+
+msgid "Visitors and devices"
+msgstr "Besökare och enheter"
+
+msgid "Show to"
+msgstr "Visa för"
+
+msgid "Everyone"
+msgstr "Alla"
+
+msgid "Logged-in customers"
+msgstr "Inloggade kunder"
+
+msgid "Guests"
+msgstr "Gäster"
+
+msgid "Devices"
+msgstr "Enheter"
+
+msgid "Desktop"
+msgstr "Dator"
+
+msgid "Tablet"
+msgstr "Surfplatta"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Device rules use screen width, so they keep working with page caching."
+msgstr "Enhetsregler använder skärmbredden, så de fungerar även med sidcache."
+
+msgid ""
+"The preview always shows the plugin, so you can keep designing. Rules apply "
+"to visitors after you save."
+msgstr ""
+"Förhandsvisningen visar alltid tillägget så att du kan fortsätta designa. "
+"Reglerna gäller besökare efter att du sparat."
+
+msgid "Search texts"
+msgstr "Sök texter"
+
+msgid "Search texts…"
+msgstr "Sök texter…"
+
+msgid "Only changed"
+msgstr "Endast ändrade"
+
+msgid ""
+"Every word shoppers see. Leave a field empty to use the default, which "
+"follows your site language."
+msgstr ""
+"Varje ord som kunderna ser. Lämna ett fält tomt för att använda standard, "
+"som följer webbplatsens språk."
+
+msgid "General"
+msgstr "Allmänt"
+
+msgid "Export"
+msgstr "Exportera"
+
+msgid ""
+"Download the saved design, positions, rules and texts as a JSON file to copy"
+" them to another site."
+msgstr ""
+"Ladda ner sparad design, positioner, regler och texter som en JSON-fil för "
+"att kopiera dem till en annan webbplats."
+
+msgid "Download JSON"
+msgstr "Ladda ner JSON"
+
+msgid "Import"
+msgstr "Importera"
+
+msgid ""
+"Choose an exported file, or paste its contents. Only what the file contains "
+"is changed."
+msgstr ""
+"Välj en exporterad fil eller klistra in dess innehåll. Bara det som finns i "
+"filen ändras."
+
+msgid "JSON file"
+msgstr "JSON-fil"
+
+msgid "Or paste JSON"
+msgstr "Eller klistra in JSON"
+
+msgid "Reset"
+msgstr "Återställ"
+
+msgid ""
+"Return every design setting, position, rule and text on this page to the "
+"defaults. Other plugin settings are not touched."
+msgstr ""
+"Återställer alla designinställningar, positioner, regler och texter på den "
+"här sidan till standard. Andra tilläggsinställningar påverkas inte."
+
+msgid "Reset to defaults"
+msgstr "Återställ till standard"
+
+msgid "Save changes"
+msgstr "Spara ändringar"
+
+msgid "Live preview"
+msgstr "Liveförhandsvisning"
+
+msgid "Preview page"
+msgstr "Förhandsvisningssida"
+
+msgid "Preview width"
+msgstr "Förhandsvisningens bredd"
+
+msgid "Refresh"
+msgstr "Uppdatera"
+
+msgid "Live preview of your store"
+msgstr "Live-förhandsvisning av din butik"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "Layout template"
+msgstr "Layoutmall"
+
+msgid ""
+"Each layout arranges the parts differently on the page, not just the colors."
+" Pick one and watch the preview; it goes public only when you save."
+msgstr ""
+"Varje layout ordnar delarna olika på sidan, inte bara färgerna. Välj en och "
+"titta på förhandsvisningen; den blir offentlig först när du sparar."
+
+msgid "Color and type presets"
+msgstr "Förinställningar för färg och typsnitt"
+
+msgid "A product page"
+msgstr "En produktsida"
+
+msgid "(one)"
+msgstr "(en)"
+
+msgid "(several)"
+msgstr "(flera)"
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Analytics"
+msgstr "Statistik"
+
+msgid "Insights"
+msgstr "Insikter"
+
+msgid "Pro features"
+msgstr "Pro-funktioner"
+
+msgid "Widgets & placement"
+msgstr "Widgetar och placering"
